@@ -426,8 +426,11 @@ init_db()
 # ============================================================
 
 def setting(key, default=""):
-    row = one("SELECT value FROM settings WHERE key=?", (key,))
-    return row["value"] if row else default
+    try:
+        row = one("SELECT value FROM settings WHERE key=?", (key,))
+        return row["value"] if row else default
+    except sqlite3.OperationalError:
+        return default
 
 
 def save_setting(key, value):
