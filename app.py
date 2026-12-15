@@ -563,10 +563,10 @@ def healthz():
 
 
 
-
 # ============================================================
 # CI INTERVIEW ROOM
 # HONG KONG CUSTOMS INSPECTOR QUESTION BANK
+# TOTAL: 150 QUESTIONS
 # ============================================================
 
 def q(
@@ -589,3117 +589,3127 @@ def q(
     }
 
 
-BANK = [{'section': 'intro',
-  'question': '請用廣東話介紹自己，並分享一段令你決定投考海關督察嘅經歷。',
-  'answer': '各位長官早晨，我叫［姓名］，畢業於［大學及學系］，\n'
-            '現時從事［工作］，主要負責［具體職責］。\n'
-            '\n'
-            '過去嘅工作令我培養咗一個習慣，就係遇到問題時，\n'
-            '唔會急於接受表面解釋，而係先了解事實，再作判斷。\n'
-            '\n'
-            '例如有一次［真實事件］，當時我負責［責任］。\n'
-            '我發現［問題］，於是主動核對相關資料，\n'
-            '同其他同事協調，並向主管提出處理建議。\n'
-            '最後［真實結果］。\n'
-            '\n'
-            '呢次經歷令我明白，做一個負責任嘅人，\n'
-            '除咗要完成自己嘅工作，亦要考慮決定對其他人嘅影響。\n'
-            '\n'
-            '我選擇投考香港海關，係因為部門嘅工作由邊境管制、\n'
-            '保障稅收，到保障消費者及知識產權，\n'
-            '都直接影響香港市民同守法商戶。\n'
-            '\n'
-            '至於選擇督察職位，係因為我希望除咗參與前線工作，\n'
-            '亦可以承擔管理團隊、培訓同事同作出判斷嘅責任。\n'
-            '\n'
-            '如果有機會加入海關，我會由基本功學起，\n'
-            '尊重有經驗嘅同事，透過持續學習建立專業能力，\n'
-            '逐步成為一位公平、可靠、有承擔嘅海關督察。\n'
-            '\n'
-            '多謝各位長官。',
-  'follow': ['你所講嘅經歷，邊個決定係你自己作出？', '你認為自己仲欠缺邊項督察能力？', '點解呢段經歷令你選擇海關，而唔係其他部門？'],
-  'framework': '【四段式自我介紹】\n1. 個人背景及工作職責\n2. 真實經歷及個人貢獻\n3. 香港海關的工作及投考動機\n4. 督察責任及長遠發展',
-  'published': '',
-  'source': ''},
- {'section': 'intro',
-  'question': 'Please introduce yourself and explain why you want to become an Inspector of '
-              'Customs and Excise.',
-  'answer': 'Good morning, members of the interview panel.\n'
-            '\n'
-            'My name is [name]. I graduated from [university]\n'
-            'with a degree in [subject], and I currently work\n'
-            'as a [position].\n'
-            '\n'
-            'My experience has taught me the importance of\n'
-            'checking facts, communicating clearly and taking\n'
-            'responsibility for decisions.\n'
-            '\n'
-            'For example, during [real situation], I was responsible\n'
-            'for [task]. When I discovered [problem], I reviewed\n'
-            'the available information, consulted the appropriate\n'
-            'people and recommended [action].\n'
-            '\n'
-            'The outcome was [actual result]. More importantly,\n'
-            'I learned that effective leadership involves listening\n'
-            'to others while remaining accountable for the final decision.\n'
-            '\n'
-            'I am interested in Hong Kong Customs because its work\n'
-            'connects public safety with the integrity of international\n'
-            'trade. Protecting consumers and legitimate businesses\n'
-            'is a responsibility that I find particularly meaningful.\n'
-            '\n'
-            'I am applying for the Inspector position because I want\n'
-            'to develop the ability to supervise a team, support\n'
-            'colleagues and maintain professional standards.\n'
-            '\n'
-            'I understand that I still have a great deal to learn.\n'
-            'If selected, I will approach my training with discipline,\n'
-            'humility and a willingness to improve.\n'
-            '\n'
-            'Thank you.',
-  'follow': ['What was the most difficult part of your decision?',
-             'How would your colleagues describe your leadership?',
-             'Which Customs responsibility interests you most?'],
-  'framework': '【Introduction Framework】\n'
-               'Background → Evidence → Motivation → Leadership → Commitment',
-  'published': '',
-  'source': ''},
- {'section': 'intro',
-  'question': '請用普通話介紹自己，並說明你希望加入香港海關的原因。',
-  'answer': '各位考官，早上好。我叫［姓名］，\n'
-            '目前從事［工作］，主要負責［工作內容］。\n'
-            '\n'
-            '過去的學習和工作經歷，讓我逐漸建立了\n'
-            '分析問題、核實資料和協調團隊的能力。\n'
-            '\n'
-            '其中一次令我印象深刻的經歷是［真實事例］。\n'
-            '當時，我需要在有限的時間內處理［問題］。\n'
-            '我首先確認了相關資料，然後與同事商討可行方案，\n'
-            '並主動承擔［個人責任］，最終［實際結果］。\n'
-            '\n'
-            '這次經歷讓我體會到，良好的判斷力不僅在於\n'
-            '迅速作出決定，更在於決定是否有充分的事實依據。\n'
-            '\n'
-            '香港海關肩負保障社會利益、維護公平營商環境\n'
-            '及便利合法貿易等責任。\n'
-            '我希望能夠將自己的分析和溝通能力應用在公共服務上。\n'
-            '\n'
-            '我選擇投考海關督察，是因為我願意承擔團隊管理、\n'
-            '工作監督和人員培訓方面的責任。\n'
-            '\n'
-            '如果有機會加入香港海關，\n'
-            '我會認真接受培訓，虛心向同事學習，\n'
-            '並以誠信和專業態度服務市民。\n'
-            '\n'
-            '謝謝各位考官。',
-  'follow': ['你認為自己最大的優勢是甚麼？', '你如何適應紀律部隊的工作環境？', '請分享一次你需要承擔責任的經歷。'],
-  'framework': '【普通話自我介紹】\n個人背景 → 工作經歷 → 個人能力 → 投考動機 → 發展目標',
-  'published': '',
-  'source': ''},
- {'section': 'intro',
-  'question': '如果只得一分鐘，你會點樣向我哋介紹自己？',
-  'answer': '長官，我叫［姓名］，現時係［職位］，\n'
-            '主要負責［工作內容］。\n'
-            '\n'
-            '我認為自己最適合海關督察嘅特質，\n'
-            '係能夠喺時間壓力下保持冷靜同有條理。\n'
-            '\n'
-            '例如［真實事例］，我透過［具體行動］，\n'
-            '協助團隊完成［結果］。\n'
-            '\n'
-            '我希望加入香港海關，因為我認同部門\n'
-            '保障社會利益同維護公平商貿環境嘅工作。\n'
-            '\n'
-            '我亦希望透過督察崗位，\n'
-            '逐步建立帶領團隊同承擔決策責任嘅能力。',
-  'follow': ['一分鐘版本你刻意刪走咗啲咩？', '你最想考官記得你邊個特點？', '有咩例子可以支持你嘅講法？'],
-  'framework': '背景15秒 → 事例25秒 → 動機及展望20秒',
-  'published': '',
-  'source': ''},
- {'section': 'intro',
-  'question': 'Introduce yourself without mentioning your academic qualifications.',
-  'answer': 'Good morning. My name is [name].\n'
-            '\n'
-            'I would describe myself as someone who takes ownership\n'
-            'of problems and enjoys helping a team work more effectively.\n'
-            '\n'
-            'During [real experience], I noticed that [problem].\n'
-            'Rather than waiting for someone else to resolve it,\n'
-            'I took responsibility for [action] and coordinated\n'
-            'with [people involved].\n'
-            '\n'
-            'This resulted in [actual outcome].\n'
-            '\n'
-            'The experience strengthened my interest in a career\n'
-            'where sound judgement, integrity and teamwork are essential.\n'
-            '\n'
-            'I believe the Inspector role in Hong Kong Customs\n'
-            'would allow me to develop these qualities while\n'
-            'contributing to the community.',
-  'follow': ['What did you personally contribute?',
-             'What would you do differently?',
-             'Why is integrity particularly important in Customs?'],
-  'framework': 'Personal qualities → Evidence → Reflection → Customs motivation',
-  'published': '',
-  'source': ''},
- {'section': 'personal',
-  'question': '點解你想加入香港海關？點解要做督察？',
-  'answer': '長官，我投考香港海關主要有兩個原因。\n'
-            '\n'
-            '第一，我認同海關嘅工作價值。\n'
-            '例如打擊冒牌貨品，既可以保障消費者，\n'
-            '亦可以保障正當經營嘅商戶。\n'
-            '而便利合法貿易，亦有助維持香港嘅商貿競爭力。\n'
-            '\n'
-            '第二，我希望承擔團隊管理責任。\n'
-            '過去我曾經喺［真實經驗］負責協調同事，\n'
-            '當時我需要了解各人能力、安排工作，\n'
-            '並跟進最終結果。\n'
-            '\n'
-            '呢段經歷令我發現，我對帶領團隊、\n'
-            '處理分歧同改善工作流程有興趣。\n'
-            '\n'
-            '我明白投考督察並唔代表一開始就具備所有能力。\n'
-            '相反，我需要接受專業培訓，\n'
-            '學習部門程序同管理技巧，\n'
-            '先可以有效履行督察嘅責任。',
-  'follow': ['如果只可以揀一個原因，你會揀邊個？', '你對海關邊項工作最有興趣？', '你認為自己有咩領導潛質？'],
-  'framework': '部門使命 → 個人經歷 → 督察責任 → 學習計劃',
-  'published': '',
-  'source': ''},
- {'section': 'personal',
-  'question': '你有冇投考其他紀律部隊？如果同時獲聘，你會點揀？',
-  'answer': '長官，我有［按實際情況回答］。\n'
-            '\n'
-            '我認為考慮唔同公共服務職位，\n'
-            '可以令自己更加清楚了解各部門嘅工作，\n'
-            '亦有助作出負責任嘅職業選擇。\n'
-            '\n'
-            '對我而言，香港海關最吸引嘅地方，\n'
-            '係工作同時涉及邊境管制、知識產權、\n'
-            '消費者保障同商貿發展。\n'
-            '\n'
-            '如果同時獲得不同聘任，\n'
-            '我會根據自己真正嘅職業方向作決定。\n'
-            '如果海關督察係我嘅首選，\n'
-            '原因會係［個人原因及真實經歷］，\n'
-            '而唔係單純比較薪酬。',
-  'follow': ['其他部隊有咩地方吸引你？', '你會點樣作出最終決定？', '點樣證明你對海關有長遠承諾？'],
-  'framework': '如實回答 → 尊重其他職位 → 個人選擇準則 → 明確立場',
-  'published': '',
-  'source': ''},
- {'section': 'personal',
-  'question': '點解你報考海關督察，而唔係關員？',
-  'answer': '長官，我認為關員同督察都係海關團隊重要嘅一部分，\n'
-            '兩者嘅分別主要在於工作責任同管理要求。\n'
-            '\n'
-            '我希望投考督察，係因為我對團隊管理、\n'
-            '工作協調同承擔判斷責任有興趣。\n'
-            '\n'
-            '過往我曾經［真實管理或協調經歷］，\n'
-            '當中學識咗點樣聽取意見、\n'
-            '按隊員能力分配工作同跟進進度。\n'
-            '\n'
-            '不過，我明白督察唔可以只識分配工作，\n'
-            '亦需要了解前線實際困難。\n'
-            '所以如果獲聘，我會尊重關員嘅專業經驗，\n'
-            '同團隊一齊完成工作。',
-  'follow': ['如果資深關員比你更加熟悉工作，你點帶領佢？', '你有冇低估前線工作嘅難度？', '督察最重要嘅管理責任係咩？'],
-  'framework': '尊重兩個職級 → 比較責任 → 個人能力 → 謙虛學習',
-  'published': '',
-  'source': ''},
- {'section': 'personal',
-  'question': '如果海關督察同關員都取錄你，你會點選擇？',
-  'answer': '長官，如果兩個職位都獲聘，\n'
-            '而我嘅職業目標係督察，我會選擇督察職位。\n'
-            '\n'
-            '原因係我希望參與前線工作之餘，\n'
-            '亦承擔人員管理、工作監督同協調責任。\n'
-            '\n'
-            '我會尊重關員嘅工作，\n'
-            '因為督察嘅決定需要建立喺前線實際情況之上。\n'
-            '如果唔了解同事面對嘅困難，\n'
-            '就好難作出有效嘅工作安排。\n'
-            '\n'
-            '所以我選擇督察，係基於責任同職業方向，\n'
-            '唔係認為其他職級冇價值。',
-  'follow': ['如果只有關員取錄你呢？', '你會唔會由關員做起？', '管理能力可以點樣培養？'],
-  'framework': '選擇 → 理由 → 尊重團隊 → 職業方向',
-  'published': '',
-  'source': ''},
- {'section': 'personal',
-  'question': '你係咪因為政府工穩定、人工高先投考海關？',
-  'answer': '長官，薪酬同工作穩定性係選擇職業時\n'
-            '合理嘅考慮因素，我唔會否認。\n'
-            '\n'
-            '但如果只係追求穩定，\n'
-            '其實都有其他工作可以選擇，\n'
-            '而且未必需要面對輪班、紀律要求同前線壓力。\n'
-            '\n'
-            '我選擇香港海關，\n'
-            '主要係因為［具體投考動機］。\n'
-            '例如我過去接觸過［真實經驗］，\n'
-            '令我對保障消費者同維護公平交易產生興趣。\n'
-            '\n'
-            '我亦明白呢份工作需要承擔相應責任，\n'
-            '所以投考前已經了解工作性質，\n'
-            '並作出［實際準備］。',
-  'follow': ['如果私人市場提供更高薪酬，你會點揀？', '海關工作有咩地方令你卻步？', '你做過咩實際準備？'],
-  'framework': '承認現實因素 → 工作代價 → 真實動機 → 具體準備',
-  'published': '',
-  'source': ''},
- {'section': 'personal',
-  'question': '大時大節有可能需要當值，你會點安排家庭生活？',
-  'answer': '長官，我接受輪班同假日期間當值係工作要求之一。\n'
-            '\n'
-            '如果需要喺重要節日工作，\n'
-            '我會預先同家人商量，\n'
-            '例如改喺其他日子安排聚會，\n'
-            '並事先處理需要我負責嘅家庭事務。\n'
-            '\n'
-            '我亦會根據更表安排休息同運動，\n'
-            '避免因為私人生活安排影響當值表現。\n'
-            '\n'
-            '對我而言，負責任唔係口頭上話自己完全冇困難，\n'
-            '而係預先了解限制，\n'
-            '並且為可能出現嘅情況做好安排。',
-  'follow': ['如果家人唔支持你點算？', '如果臨時需要加班，你點處理？', '如果你係督察，點樣公平安排假期？'],
-  'framework': '接受要求 → 家庭溝通 → 實際安排 → 工作責任',
-  'published': '',
-  'source': ''},
- {'section': 'personal',
-  'question': '你已經有幾年工作經驗，點解依家先轉行做海關？',
-  'answer': '長官，我認為過去幾年工作經驗，\n'
-            '令我更加清楚自己適合咩類型嘅工作。\n'
-            '\n'
-            '喺［工作崗位］期間，\n'
-            '我累積咗［相關能力］，\n'
-            '尤其係處理突發問題同協調不同人士方面。\n'
-            '\n'
-            '我亦發現，比起單純追求業務成果，\n'
-            '我更加希望自己嘅工作可以直接服務社會。\n'
-            '\n'
-            '因此，我開始認真了解香港海關，\n'
-            '並透過［實際準備］評估自己是否適合。\n'
-            '\n'
-            '我知道轉行代表需要重新學習，\n'
-            '但我願意接受呢個過程，\n'
-            '將過往經驗轉化為日後工作嘅基礎。',
-  'follow': ['你會唔會唔適應由頭學起？', '你現時工作有咩值得帶入海關？', '點樣證明呢個決定唔係一時衝動？'],
-  'framework': '過往經驗 → 職業反思 → 海關吸引力 → 轉職準備',
-  'published': '',
-  'source': ''},
- {'section': 'personal',
-  'question': '你大學讀嘅科目同海關冇直接關係，點解我哋要請你？',
-  'answer': '長官，我同意自己嘅學科並唔等於海關專業訓練，\n'
-            '但當中培養嘅能力可以應用喺海關工作。\n'
-            '\n'
-            '例如喺［學術項目］入面，\n'
-            '我需要比較不同資料來源、\n'
-            '分析矛盾資訊同清楚交代結論。\n'
-            '\n'
-            '呢個過程訓練咗我嘅分析能力同表達能力。\n'
-            '\n'
-            '海關督察需要理解複雜資料、\n'
-            '作出有根據嘅判斷同向團隊解釋工作要求，\n'
-            '所以我相信呢啲能力有實際價值。\n'
-            '\n'
-            '至於專業知識方面，\n'
-            '我會透過正式培訓同持續學習補足。',
-  'follow': ['請舉一個更加具體嘅學術例子。', '你覺得自己欠缺咩知識？', '你通常點掌握一個陌生範疇？'],
-  'framework': '承認差距 → 可轉移能力 → 真實事例 → 補足不足',
-  'published': '',
-  'source': ''},
- {'section': 'personal',
-  'question': '你認為自己最大嘅弱點係咩？',
-  'answer': '長官，我以前有一個弱點，\n'
-            '就係太習慣自己完成所有工作，\n'
-            '有時反而未能充分利用團隊嘅能力。\n'
-            '\n'
-            '例如［真實事例］，\n'
-            '我因為擔心工作質素，\n'
-            '將太多任務集中喺自己身上，\n'
-            '結果令整體進度受到影響。\n'
-            '\n'
-            '之後我開始喺工作前訂明完成標準，\n'
-            '將合適工作交俾同事處理，\n'
-            '並設定中途檢視時間。\n'
-            '\n'
-            '呢個改變令我明白，\n'
-            '管理唔係所有工作都由自己完成，\n'
-            '而係確保團隊能夠達到共同標準。',
-  'follow': ['你最近一次重犯呢個問題係幾時？', '如果下屬做得比你慢，你會點？', '你點判斷自己已經改善？'],
-  'framework': '真實弱點 → 影響 → 改善方法 → 成效及反思',
-  'published': '',
-  'source': ''},
- {'section': 'personal',
-  'question': '如果今次海關督察面試唔成功，你有咩打算？',
-  'answer': '長官，如果今次唔成功，\n'
-            '我會先檢討自己可以改善嘅地方，\n'
-            '而唔會假設知道考官作出決定嘅原因。\n'
-            '\n'
-            '我會重新檢視自己嘅部門知識、\n'
-            '中英文表達、體能同情景題表現。\n'
-            '\n'
-            '例如我可以透過錄音比較前後表現，\n'
-            '請其他人指出答案入面唔清晰嘅部分，\n'
-            '並訂立定期練習目標。\n'
-            '\n'
-            '如果重新評估後仍然認為海關督察適合自己，\n'
-            '我會喺下次合適嘅招聘機會再作申請。',
-  'follow': ['你認為今次最弱係邊一部分？', '你會點量度自己嘅進步？', '如果多次失敗，你會點重新評估？'],
-  'framework': '接受結果 → 客觀檢討 → 具體改善 → 下一步',
-  'published': '',
-  'source': ''},
- {'section': 'personal',
-  'question': '講一次你需要帶領比自己更加有經驗嘅同事完成工作。',
-  'answer': '長官，喺［真實情境］入面，\n'
-            '我曾經負責協調幾位工作經驗比我豐富嘅同事。\n'
-            '\n'
-            '我首先向佢哋了解以往做法同實際限制，\n'
-            '再根據工作目標整理出需要完成嘅項目。\n'
-            '\n'
-            '當中有一項安排出現分歧，\n'
-            '我比較咗不同方案嘅時間、資源同影響，\n'
-            '最後決定［真實決定］，\n'
-            '並向團隊解釋原因。\n'
-            '\n'
-            '最終［真實結果］。\n'
-            '\n'
-            '呢次經歷令我明白，\n'
-            '領導者唔需要假裝自己最有經驗，\n'
-            '但需要懂得整合意見、作出決定同承擔責任。',
-  'follow': ['如果對方拒絕接受你嘅決定呢？', '你點樣建立威信？', '你有冇採納過同事嘅反對意見？'],
-  'framework': '背景 → 尊重經驗 → 整合意見 → 決定 → 反思',
-  'published': '',
-  'source': ''},
- {'section': 'personal',
-  'question': 'What makes you suitable for a supervisory role in Customs?',
-  'answer': 'I believe my strongest relevant quality is my ability\n'
-            'to give people clear expectations and follow up\n'
-            'on their work.\n'
-            '\n'
-            'For example, in [real assignment], I was responsible\n'
-            'for coordinating [team or task]. I agreed on the\n'
-            'required standard, assigned responsibilities and\n'
-            'reviewed progress before the deadline.\n'
-            '\n'
-            'When a colleague encountered a difficulty, I helped\n'
-            'identify the problem rather than simply taking\n'
-            'over the task.\n'
-            '\n'
-            'The result was [actual outcome].\n'
-            '\n'
-            'I learned that supervision is not only about checking\n'
-            'whether work has been completed. It also involves\n'
-            'helping people understand their responsibilities\n'
-            "and improving the quality of the team's work.",
-  'follow': ['How would you deal with poor performance?',
-             'How would you earn the trust of experienced officers?',
-             'What is the difference between supervision and control?'],
-  'framework': 'Quality → Real example → Supervisory action → Result → Reflection',
-  'published': '',
-  'source': ''},
- {'section': 'personal',
-  'question': '你會點樣形容自己嘅領導風格？',
-  'answer': '長官，我嘅領導風格係先聽取意見，\n'
-            '再清楚作出決定，最後跟進結果。\n'
-            '\n'
-            '如果工作涉及不同專業範疇，\n'
-            '我會先向相關同事了解實際困難，\n'
-            '避免因為自己掌握資料不足而作出錯誤安排。\n'
-            '\n'
-            '但當方向已經確定，\n'
-            '我會清楚交代各人責任同完成時間，\n'
-            '並主動跟進。\n'
-            '\n'
-            '我認為海關督察需要保持開放態度，\n'
-            '但同時唔可以因為擔心有人唔滿意，\n'
-            '而逃避作出必要決定。',
-  'follow': ['你係咪太重視其他人意見？', '如果時間唔夠你會點？', '你有咩例子證明自己果斷？'],
-  'framework': '聆聽 → 判斷 → 明確指示 → 跟進',
-  'published': '',
-  'source': ''},
- {'section': 'situation',
-  'question': '你係新調任嘅海關督察，一位資深總關員經常公開質疑你嘅工作安排，你會點處理？',
-  'answer': '長官，我會先分辨對方提出嘅係專業意見，\n'
-            '定係已經影響團隊正常運作嘅行為。\n'
-            '\n'
-            '如果佢指出工作安排有實際問題，\n'
-            '我會認真聽取，並且喺需要時修正自己嘅決定。\n'
-            '我唔會因為對方職級較低，\n'
-            '就忽略佢多年累積嘅經驗。\n'
-            '\n'
-            '但如果佢多次喺公開場合以不恰當方式表達不滿，\n'
-            '我會安排私下面談，引用具體事例，\n'
-            '了解佢對安排有咩顧慮。\n'
-            '\n'
-            '我會清楚表明，團隊歡迎專業意見，\n'
-            '但亦需要保持互相尊重，\n'
-            '並按合法及適當嘅工作指示履行職責。\n'
-            '\n'
-            '之後我會訂明工作要求及跟進時間，\n'
-            '觀察合作情況有冇改善。\n'
-            '\n'
-            '如果問題持續，或者已經涉及嚴重紀律問題，\n'
-            '我會按部門程序向上級匯報。\n'
-            '\n'
-            '我認為建立威信唔係依靠職級，\n'
-            '而係透過公平、一致同願意承擔責任嘅表現。',
-  'follow': ['如果佢當眾話你冇經驗，你會點回應？', '如果事後證明佢係啱嘅，你會點處理？', '你點樣避免其他隊員選邊站？'],
-  'framework': '【管理成熟度框架】\n1. 分辨專業分歧和紀律問題\n2. 尊重同事經驗\n3. 私下了解及溝通\n4. 明確工作標準\n5. 持續跟進及按需要上報',
-  'published': '',
-  'source': ''},
- {'section': 'situation',
-  'question': '兩名關員長期不和，交更時互相推卸責任，已經影響其他同事。你會點做？',
-  'answer': '長官，我會優先確保當前工作有人負責，\n'
-            '避免因為人事問題令服務受到影響。\n'
-            '\n'
-            '之後，我會分別同兩位關員面談，\n'
-            '了解最近幾次交更出現咩問題，\n'
-            '並核對相關工作紀錄。\n'
-            '\n'
-            '如果原因係分工唔清晰，\n'
-            '我會重新訂明交接內容、\n'
-            '負責人同確認方式。\n'
-            '\n'
-            '如果原因涉及私人矛盾，\n'
-            '我會提醒雙方唔需要成為朋友，\n'
-            '但必須保持專業合作。\n'
-            '\n'
-            '我亦會設定一段跟進期，\n'
-            '檢視交接質素同其他隊員嘅意見。\n'
-            '\n'
-            '若涉及欺凌、騷擾或者持續違反紀律，\n'
-            '我會按正式程序處理，\n'
-            '唔會單靠私人調解解決。',
-  'follow': ['如果其中一位係你嘅朋友呢？', '如果雙方都認為自己冇錯呢？', '你點證明改善措施有效？'],
-  'framework': '維持工作 → 分別了解 → 核對紀錄 → 明確分工 → 跟進',
-  'published': '',
-  'source': ''},
- {'section': 'situation',
-  'question': '有下屬近期經常請病假，其他同事認為佢濫用病假，要求你處分佢。',
-  'answer': '長官，我唔會單憑請假次數或者其他同事嘅猜測，\n'
-            '就認定有人濫用病假。\n'
-            '\n'
-            '首先，我會處理人手安排，\n'
-            '確保團隊工作可以正常運作，\n'
-            '同時避免工作長期集中喺少數同事身上。\n'
-            '\n'
-            '其次，我會喺權限範圍內了解相關出勤資料，\n'
-            '並安排私下面談，\n'
-            '了解同事有冇需要支援嘅地方。\n'
-            '\n'
-            '我會尊重佢嘅個人私隱，\n'
-            '唔會要求佢向其他隊員公開健康資料。\n'
-            '\n'
-            '如果有客觀資料顯示可能涉及違規，\n'
-            '我會按照人事管理程序交由適當人員跟進。\n'
-            '\n'
-            '最後，我會向團隊交代工作安排，\n'
-            '但唔會披露個別同事嘅私人情況。',
-  'follow': ['如果有人認為你偏幫佢呢？', '如果同事唔願意透露健康情況呢？', '你點平衡人手需要同員工權益？'],
-  'framework': '客觀事實 → 人手安排 → 關懷私隱 → 正式程序 → 團隊公平',
-  'published': '',
-  'source': ''},
- {'section': 'situation',
-  'question': '另一更同事多次投訴你嘅隊員交更資料唔完整，你會點改善？',
-  'answer': '長官，我會先向接更同事了解具體例子，\n'
-            '例如欠缺咗邊項資料、\n'
-            '造成咩影響及問題出現嘅頻率。\n'
-            '\n'
-            '對於仍然未完成嘅工作，\n'
-            '我會即時安排核實同補充，\n'
-            '唔會等到調查完成先處理。\n'
-            '\n'
-            '然後，我會私下同涉事隊員討論，\n'
-            '了解係工作量、理解不足，\n'
-            '定係程序本身有改善空間。\n'
-            '\n'
-            '我會考慮使用清晰嘅交更清單，\n'
-            '列明未完成事項、負責人、\n'
-            '重要期限同下一步安排。\n'
-            '\n'
-            '之後我會定期了解接更同事嘅意見，\n'
-            '確認問題係咪真正改善。\n'
-            '\n'
-            '如果隊員明白要求後仍然反覆忽略，\n'
-            '我會按管理程序跟進。',
-  'follow': ['如果下屬話冇時間交更呢？', '你會唔會當眾批評佢？', '你會用咩指標評估成效？'],
-  'framework': '了解事例 → 即時補救 → 分析原因 → 改善工具 → 監督成效',
-  'published': '',
-  'source': ''},
- {'section': 'situation',
-  'question': '旅客投訴關員態度惡劣，並表示會將片段上載社交平台，你會點處理？',
-  'answer': '長官，我會先表明自己係負責跟進嘅主管，\n'
-            '並以平靜態度邀請旅客喺合適地方說明情況。\n'
-            '\n'
-            '我會聆聽事件經過，\n'
-            '了解佢認為受到不公平對待嘅具體原因，\n'
-            '並對佢不愉快嘅經歷表示理解。\n'
-            '\n'
-            '我唔會未了解事實就認定同事有錯，\n'
-            '亦唔會因為對方提及社交媒體而拒絕處理投訴。\n'
-            '\n'
-            '如果旅客有相關片段，\n'
-            '我會向佢說明正式提交資料嘅方法，\n'
-            '同時提醒佢注意其他人士嘅私隱。\n'
-            '\n'
-            '之後我會按投訴程序作出紀錄及匯報，\n'
-            '確保相關資料得到妥善保存，\n'
-            '並向旅客交代可以跟進嘅渠道。\n'
-            '\n'
-            '事後如發現服務有不足，\n'
-            '我會安排適當改善，\n'
-            '包括溝通技巧同服務態度方面嘅培訓。',
-  'follow': ['你會唔會即場要求關員道歉？', '如果旅客話你哋歧視佢呢？', '如果片段已經公開，你點回應傳媒？'],
-  'framework': '尊重 → 聆聽 → 不預判 → 正式投訴渠道 → 跟進改善',
-  'published': '',
-  'source': ''},
- {'section': 'situation',
-  'question': '一名旅客表示唔識中文同英文，亦聽唔明有關申報要求，你會點協助？',
-  'answer': '長官，我會先確認旅客能夠使用嘅語言，\n'
-            '並安排合適翻譯或傳譯支援。\n'
-            '\n'
-            '喺等候期間，我會使用簡單圖示、\n'
-            '已核實嘅多語言資料同清晰短句，\n'
-            '協助旅客了解目前情況。\n'
-            '\n'
-            '我唔會單憑對方點頭就假設佢已經明白，\n'
-            '而係會請佢用自己嘅說話講返下一步。\n'
-            '\n'
-            '如果內容涉及重要權利或正式程序，\n'
-            '我會確保有合適嘅語言支援，\n'
-            '避免因誤解影響個案處理。\n'
-            '\n'
-            '整個過程會保持耐性同尊重，\n'
-            '並按需要記錄已提供嘅協助。',
-  'follow': ['如果旅客趕時間呢？', '可唔可以叫另一名陌生旅客翻譯？', '點確認對方真正理解？'],
-  'framework': '確認語言 → 合適支援 → 簡單解釋 → 確認理解 → 紀錄',
-  'published': '',
-  'source': ''},
- {'section': 'situation',
-  'question': '有商戶送禮俾你，話只係多謝你之前提供協助，你會點做？',
-  'answer': '長官，我會清楚而有禮貌咁拒絕接受禮物。\n'
-            '\n'
-            '我會向對方解釋，\n'
-            '提供合適嘅公共服務係我嘅職責，\n'
-            '唔需要任何私人回報。\n'
-            '\n'
-            '即使對方聲稱冇其他目的，\n'
-            '接受禮物亦可能令人質疑我日後處理相關事務\n'
-            '是否能夠保持公平。\n'
-            '\n'
-            '我會按照部門誠信及利益申報要求，\n'
-            '記錄有關情況並向適當主管匯報。\n'
-            '\n'
-            '如果對方堅持送禮，\n'
-            '或者情況涉及不當要求，\n'
-            '我會透過正式渠道處理。',
-  'follow': ['如果只係一盒餅呢？', '如果對方係你認識多年嘅朋友呢？', '如果禮物已經寄到辦公室呢？'],
-  'framework': '拒絕 → 解釋 → 避免利益衝突 → 紀錄及匯報',
-  'published': '',
-  'source': ''},
- {'section': 'situation',
-  'question': '你收到一宗懷疑冒牌貨投訴，但涉事攤位由學生經營，你會點樣處理？',
-  'answer': '長官，我會以客觀事實為基礎，\n'
-            '唔會因為參與者係學生而忽略投訴，\n'
-            '亦唔會未經核實就認定所有參與者有責任。\n'
-            '\n'
-            '我會先了解投訴內容及相關資料，\n'
-            '按部門程序交由合適人員核實。\n'
-            '\n'
-            '由於涉及未成年人，\n'
-            '我會特別注意保障私隱、\n'
-            '適齡溝通同相關程序要求，\n'
-            '避免公開指責或令學生受到不必要嘅標籤。\n'
-            '\n'
-            '我亦會區分實際負責採購、\n'
-            '管理同一般協助嘅人士，\n'
-            '避免將所有責任簡單歸於同一群人。\n'
-            '\n'
-            '後續應根據證據及適用程序處理，\n'
-            '而唔係預先承諾任何結果。\n'
-            '\n'
-            '長遠而言，我會建議加強校園知識產權教育，\n'
-            '協助學生了解採購及使用原創作品時嘅責任。',
-  'follow': ['如果校方要求低調處理呢？', '如果學生表示完全唔知情呢？', '你點樣平衡教育同公平執法？'],
-  'framework': '客觀核實 → 未成年人保障 → 區分責任 → 公平處理 → 預防教育',
-  'published': '',
-  'source': ''},
- {'section': 'situation',
-  'question': '一間健身中心突然結業，大批會員要求海關即時幫佢哋取回全部款項。',
-  'answer': '長官，我會先理解會員蒙受損失嘅感受，\n'
-            '並清楚說明海關能夠處理嘅範圍。\n'
-            '\n'
-            '商戶結業本身唔代表一定涉及刑事罪行，\n'
-            '需要根據實際交易情況及相關證據作判斷。\n'
-            '\n'
-            '我會建議會員妥善保存合約、收據、\n'
-            '付款紀錄、廣告及同商戶嘅通訊，\n'
-            '並透過正式渠道提交資料。\n'
-            '\n'
-            '同時，我會解釋海關跟進懷疑不良營商手法，\n'
-            '同消費者追討私人款項係不同程序。\n'
-            '\n'
-            '我唔會向會員保證一定能夠退款，\n'
-            '但會協助佢哋了解可以尋求協助嘅途徑。\n'
-            '\n'
-            '最後，我會將共通問題整理及匯報，\n'
-            '以便相關部門進一步跟進。',
-  'follow': ['商戶結業係咪一定違反商品說明條例？', '如果會員情緒非常激動呢？', '你會點向傳媒解釋海關角色？'],
-  'framework': '理解損失 → 澄清職權 → 保存資料 → 正式跟進 → 不作不實承諾',
-  'published': '',
-  'source': ''},
- {'section': 'situation',
-  'question': '你發現一名關員將含有市民個人資料嘅文件留喺公共地方，你會點做？',
-  'answer': '長官，我會即時安排妥善保管文件，\n'
-            '避免更多未獲授權人士接觸。\n'
-            '\n'
-            '之後我會確認文件性質及可能受影響範圍，\n'
-            '按照資料事故處理程序通知上級及相關人員。\n'
-            '\n'
-            '我唔會因為同事話應該冇人睇到，\n'
-            '就自行認定事件毋須跟進。\n'
-            '\n'
-            '我亦會私下了解事件原因，\n'
-            '例如交接安排、工作環境或保管習慣，\n'
-            '並提出具體改善措施。\n'
-            '\n'
-            '如果需要進一步處理，\n'
-            '我會配合正式調查及紀錄要求。',
-  'follow': ['如果涉事同事係你上司呢？', '如果文件已經被人拍攝呢？', '你會點改善團隊保密意識？'],
-  'framework': '控制影響 → 確認事實 → 正式匯報 → 檢討原因 → 預防重犯',
-  'published': '',
-  'source': ''},
- {'section': 'situation',
-  'question': 'Several members of your team are deliberately delaying routine assignments. How '
-              'would you respond?',
-  'answer': 'I would first establish whether the delays are deliberate\n'
-            'or whether there are problems with workload, resources\n'
-            'or communication.\n'
-            '\n'
-            'My immediate responsibility would be to ensure that\n'
-            'essential duties continue without disruption.\n'
-            '\n'
-            'I would then speak to the officers individually and\n'
-            'review specific examples of delayed work.\n'
-            '\n'
-            'If my instructions were unclear, I would correct them\n'
-            'and explain the expected standard. If the problem\n'
-            'involved a lack of training, I would arrange support.\n'
-            '\n'
-            'However, if there were evidence of deliberate\n'
-            'non-compliance, I would document the facts and follow\n'
-            'the appropriate management procedures.\n'
-            '\n'
-            'I would also review progress with the team and report\n'
-            'significant developments to my supervisor.\n'
-            '\n'
-            'My aim would be to restore effective cooperation without\n'
-            'compromising fairness or discipline.',
-  'follow': ['What if the team believes your workload allocation is unfair?',
-             'How would you maintain morale?',
-             'When would you involve senior management?'],
-  'framework': 'Maintain service → Establish facts → Listen → Set standards → Follow up',
-  'published': '',
-  'source': ''},
- {'section': 'situation',
-  'question': '海關電子服務突然出現故障，大量業界人士未能提交文件，你會點處理？',
-  'answer': '長官，我會先確認影響範圍，\n'
-            '通知上級同技術支援，\n'
-            '並安排同事向受影響人士提供一致資訊。\n'
-            '\n'
-            '如果部門有正式應變安排，\n'
-            '我會按已批准嘅程序協助業界處理，\n'
-            '而唔會自行免除必要要求。\n'
-            '\n'
-            '我會安排指定同事負責更新資訊、\n'
-            '記錄查詢同跟進緊急個案，\n'
-            '避免多人同時提供矛盾答案。\n'
-            '\n'
-            '如果未有確實恢復時間，\n'
-            '我會如實說明，\n'
-            '並提供下一次更新安排。\n'
-            '\n'
-            '系統恢復後，\n'
-            '我會跟進未完成事項，\n'
-            '避免重複提交或漏處理，\n'
-            '再檢討今次應變安排。',
-  'follow': ['如果業界要求你保證唔會延誤呢？', '如果技術支援未能提供恢復時間呢？', '你會點處理重複提交嘅情況？'],
-  'framework': '確認影響 → 通知支援 → 正式應變 → 一致溝通 → 恢復及檢討',
-  'published': '',
-  'source': ''},
- {'section': 'department',
-  'question': '你可唔可以介紹香港海關嘅主要職能？',
-  'answer': '長官，我會將香港海關嘅主要工作分為四個範疇。\n'
-            '\n'
-            '第一，保障社會安全，包括反走私、\n'
-            '緝毒及維護國家安全等職責。\n'
-            '\n'
-            '第二，保障政府收入，\n'
-            '包括應課稅品嘅稅收保障及徵收工作。\n'
-            '\n'
-            '第三，維護市場秩序，\n'
-            '例如保障知識產權、消費者權益，\n'
-            '以及監管指定行業。\n'
-            '\n'
-            '第四，便利合法商貿，\n'
-            '包括改善清關服務、推動貿易數字化，\n'
-            '以及加強同其他海關機構嘅合作。\n'
-            '\n'
-            '我認為香港海關嘅特色，\n'
-            '係需要同時兼顧公共安全、經濟發展同市民利益。\n'
-            '\n'
-            '作為督察，\n'
-            '除咗要了解各項工作，\n'
-            '亦需要確保團隊以專業同公平嘅態度履行責任。',
-  'follow': ['邊一項工作最容易被市民忽略？', '點解便利商貿都係海關嘅工作？', '你最希望接觸邊個範疇？'],
-  'framework': '社會安全 → 稅收保障 → 市場秩序 → 便利商貿 → 督察角色',
-  'published': '',
-  'source': ''},
- {'section': 'department',
-  'question': '海關督察嘅主要職責係咩？',
-  'answer': '長官，海關督察嘅工作可以分為前線職責、\n'
-            '人員監督及行政管理三方面。\n'
-            '\n'
-            '前線方面，\n'
-            '督察需要帶領及參與相關執法工作，\n'
-            '例如保障稅收、反走私、緝毒同保護知識產權。\n'
-            '\n'
-            '管理方面，\n'
-            '需要監督轄下同事嘅工作，\n'
-            '確保工作質素、紀律同專業標準。\n'
-            '\n'
-            '行政方面，\n'
-            '需要協助高級督察處理人事及辦公室事務。\n'
-            '\n'
-            '我亦明白呢個職位涉及不定時工作，\n'
-            '需要具備適應能力同承擔精神。\n'
-            '\n'
-            '我認為督察最重要嘅責任，\n'
-            '係令團隊清楚知道工作目標，\n'
-            '並對自己作出嘅決定負責。',
-  'follow': ['行政工作點解重要？', '督察同關員嘅責任有咩分別？', '你覺得最難適應係邊一方面？'],
-  'framework': '前線工作 → 人員監督 → 行政管理 → 工作要求 → 個人理解',
-  'published': '',
-  'source': 'https://www.customs.gov.hk/tc/about-us/recruitment-information/inspector/index.html'},
- {'section': 'department',
-  'question': 'What are the main responsibilities of an Inspector of Customs and Excise?',
-  'answer': 'An Inspector is responsible for both frontline duties\n'
-            'and supervision.\n'
-            '\n'
-            'The role includes leading and participating in work\n'
-            'related to revenue protection, anti-smuggling,\n'
-            'anti-narcotics and intellectual property protection.\n'
-            '\n'
-            'Inspectors also supervise the work of their team\n'
-            'and assist Senior Inspectors with personnel matters\n'
-            'and office administration.\n'
-            '\n'
-            'In my view, these responsibilities are closely connected.\n'
-            'An Inspector must understand frontline difficulties\n'
-            'before making decisions about staffing and workload.\n'
-            '\n'
-            'The position therefore requires integrity, communication,\n'
-            'sound judgement and the ability to remain accountable\n'
-            'for the performance of a team.',
-  'follow': ['Why is administrative work important?',
-             'Which responsibility would be most challenging for you?',
-             'How would you support an inexperienced officer?'],
-  'framework': 'Frontline duties → Supervision → Administration → Leadership',
-  'published': '',
-  'source': 'https://www.customs.gov.hk/tc/about-us/recruitment-information/inspector/index.html'},
- {'section': 'department',
-  'question': '香港海關嘅抱負、使命同信念有咩分別？',
-  'answer': '長官，我理解抱負係部門希望達到嘅長遠方向，\n'
-            '使命係部門需要履行嘅具體責任，\n'
-            '而信念就係同事履行職責時應該遵守嘅價值觀。\n'
-            '\n'
-            '例如維護國家安全、\n'
-            '保障社會利益同促進合法貿易，\n'
-            '反映海關嘅整體發展方向。\n'
-            '\n'
-            '而保障稅收、知識產權同消費者權益，\n'
-            '就係實際工作例子。\n'
-            '\n'
-            '至於信念，\n'
-            '包括愛國和忠誠、專業和尊重、\n'
-            '合法和公正、問責和誠信、\n'
-            '遠見和創新。\n'
-            '\n'
-            '如果我成為督察，\n'
-            '我會將呢啲價值觀落實喺日常工作，\n'
-            '例如公平分配工作、\n'
-            '如實記錄問題同尊重不同服務對象。',
-  'follow': ['你覺得邊一項信念最難實踐？', '點解遠見同創新對海關重要？', '如果效率同公平出現張力，你點處理？'],
-  'framework': '抱負＝方向 → 使命＝責任 → 信念＝行事原則 → 實際例子',
-  'published': '',
-  'source': ''},
- {'section': 'department',
-  'question': '香港海關同入境事務處有咩分別？',
-  'answer': '長官，簡單而言，\n'
-            '香港海關喺口岸主要處理貨物、\n'
-            '行李同相關物品嘅清關及管制事宜，\n'
-            '而入境事務處主要處理人員出入境、\n'
-            '旅行證件同逗留資格等事宜。\n'
-            '\n'
-            '例如一名旅客抵港，\n'
-            '入境處負責處理佢嘅入境手續，\n'
-            '海關就負責相關物品嘅申報及清關事宜。\n'
-            '\n'
-            '不過，兩個部門嘅職責並唔只限於口岸。\n'
-            '香港海關亦負責消費者保障、\n'
-            '知識產權同多項商貿監管工作。\n'
-            '\n'
-            '我認為前線人員需要清楚自己嘅職權，\n'
-            '亦要懂得將查詢轉介俾適當部門。',
-  'follow': ['海關有冇市區工作？', '旅客問你簽證問題，你會點回答？', '兩個部門可以點樣改善協作？'],
-  'framework': '主要職能 → 旅客例子 → 口岸以外工作 → 跨部門合作',
-  'published': '',
-  'source': ''},
- {'section': 'department',
-  'question': '點解香港係自由港，但係仍然需要香港海關？',
-  'answer': '長官，自由港並唔代表完全冇進出口規管。\n'
-            '\n'
-            '香港一般唔對進出口貨物徵收關稅，\n'
-            '但仍然有應課稅品制度，\n'
-            '亦有不同類別貨物需要遵守相關規定。\n'
-            '\n'
-            '海關除咗保障稅收，\n'
-            '亦負責反走私、緝毒、\n'
-            '保障知識產權同消費者權益等工作。\n'
-            '\n'
-            '對國際貿易中心而言，\n'
-            '有效嘅監管有助建立一個公平、\n'
-            '可靠同可預期嘅營商環境。\n'
-            '\n'
-            '所以我認為自由貿易同有效監管\n'
-            '係可以互相配合嘅。',
-  'follow': ['關稅同應課稅品稅款有咩分別？', '香港有邊幾類應課稅品？', '如果取消海關，會有咩影響？'],
-  'framework': '自由港概念 → 規管需要 → 海關職能 → 商貿信譽',
-  'published': '',
-  'source': ''},
- {'section': 'department',
-  'question': '香港有邊四類應課稅品？',
-  'answer': '長官，香港四類應課稅品分別係：\n'
-            '\n'
-            '第一，酒類；\n'
-            '第二，煙草；\n'
-            '第三，若干碳氫油類；\n'
-            '第四，甲醇。\n'
-            '\n'
-            '海關負責相關稅收保障及徵收工作。\n'
-            '\n'
-            '需要注意，屬於應課稅品類別，\n'
-            '唔代表所有相關產品都適用相同稅率，\n'
-            '部分產品可以有零稅率或其他適用安排。\n'
-            '\n'
-            '因此，向市民提供資料時，\n'
-            '我會以最新官方稅率表及適用規定為準。',
-  'follow': ['點解應課稅品唔等於所有商品？', '邊啲酒類可以適用零稅率？', '保障稅收對守法商戶有咩意義？'],
-  'framework': '四類貨品 → 稅收職責 → 稅率差異 → 官方核實',
-  'published': '',
-  'source': ''},
- {'section': 'department',
-  'question': '你點樣向第一次來港嘅旅客解釋紅綠通道？',
-  'answer': '長官，我會用簡單語言解釋，\n'
-            '紅通道係申報通道，\n'
-            '綠通道係毋須申報通道。\n'
-            '\n'
-            '如果旅客攜有需要申報嘅物品，\n'
-            '例如受管制物品、\n'
-            '不符合免稅優惠或超出豁免數量嘅應課稅品，\n'
-            '就應該按要求使用紅通道。\n'
-            '\n'
-            '另外，經指明管制站抵港，\n'
-            '如果攜有總值高於十二萬港元或等值外幣\n'
-            '嘅現金類物品，亦需要按規定申報。\n'
-            '\n'
-            '如果旅客唔肯定自己嘅情況，\n'
-            '我會鼓勵佢主動向海關人員查詢，\n'
-            '而唔係自行猜測。',
-  'follow': ['紅通道係咪代表旅客已經犯法？', '申報係咪等於一定可以攜帶有關物品？', '你點樣協助唔熟悉香港規定嘅旅客？'],
-  'framework': '通道用途 → 申報情況 → 現金類物品 → 主動查詢',
-  'published': '',
-  'source': 'https://www.customs.gov.hk/tc/service-enforcement-information/passenger-clearance/red-green-channel-system/index.html'},
- {'section': 'department',
-  'question': '十二萬港元係咪旅客可以攜帶現金入境嘅最高限額？',
-  'answer': '長官，十二萬港元係相關申報制度嘅門檻，\n'
-            '唔應該簡單理解為攜帶現金嘅最高限額。\n'
-            '\n'
-            '經指明管制站抵達香港嘅人士，\n'
-            '如果管有總值高於十二萬港元\n'
-            '或等值外幣嘅現金類物品，\n'
-            '需要按照規定作出申報。\n'
-            '\n'
-            '制度涉及嘅物品亦唔只係紙幣，\n'
-            '仲包括符合相關定義嘅不記名可轉讓票據。\n'
-            '\n'
-            '我認為向旅客解釋時，\n'
-            '最重要係分清楚申報責任同禁止攜帶嘅分別，\n'
-            '避免令人誤以為申報本身代表違法。',
-  'follow': ['現金類物品包括啲咩？', '外幣應唔應該計算在內？', '點解香港需要呢個制度？'],
-  'framework': '門檻並非上限 → 適用情況 → 物品範圍 → 制度目的',
-  'published': '',
-  'source': 'https://www.customs.gov.hk/tc/service-enforcement-information/passenger-clearance/red-green-channel-system/index.html'},
- {'section': 'department',
-  'question': '咩係香港認可經濟營運商計劃（AEO）？',
-  'answer': '長官，AEO 即係 Authorized Economic Operator。\n'
-            '\n'
-            '香港認可經濟營運商計劃係一項自願參與嘅認證制度，\n'
-            '鼓勵參與國際供應鏈嘅企業\n'
-            '建立良好嘅管理及安全標準。\n'
-            '\n'
-            '符合相關要求嘅企業，\n'
-            '可以獲得認證及享有相應嘅貿易便利。\n'
-            '\n'
-            '我認為計劃嘅重要性，\n'
-            '係將海關同業界由單純監管關係，\n'
-            '發展成共同維護合法貿易嘅合作夥伴。\n'
-            '\n'
-            '對香港而言，\n'
-            '呢種合作有助提高物流效率，\n'
-            '亦有助維持國際商貿信譽。',
-  'follow': ['中小企參與有咩困難？', 'AEO互認安排係咩意思？', '你會點樣向業界推廣呢項計劃？'],
-  'framework': '英文全寫 → 自願認證 → 企業效益 → 香港競爭力',
-  'published': '',
-  'source': ''},
- {'section': 'department',
-  'question': '咩係內地與香港貨物「一單兩報」？',
-  'answer': '長官，「一單兩報」係便利內地同香港\n'
-            '跨境貨運資料提交嘅安排。\n'
-            '\n'
-            '企業可以透過相關服務重用道路貨物資料，\n'
-            '減少兩地申報時重複輸入相同內容嘅需要。\n'
-            '\n'
-            '對業界而言，\n'
-            '可以節省行政時間，\n'
-            '減少重複輸入造成嘅錯誤，\n'
-            '亦有助降低處理文件嘅成本。\n'
-            '\n'
-            '不過，便利措施唔代表取消申報責任，\n'
-            '企業仍然需要確保資料準確，\n'
-            '並遵守兩地適用要求。\n'
-            '\n'
-            '我認為呢項安排體現咗\n'
-            '兩地透過制度銜接改善物流效率。',
-  'follow': ['一單兩報同貿易單一窗口有咩分別？', '點解數據準確性仍然重要？', '對大灣區中小企有咩好處？'],
-  'framework': '安排目的 → 減少重複 → 企業效益 → 合規責任',
-  'published': '',
-  'source': 'https://www.customs.gov.hk/tc/service-enforcement-information/trade-facilitation/single-submission-for-dual-declaration/index.html'},
- {'section': 'department',
-  'question': '你可唔可以解釋『中轉易』對香港物流業嘅作用？',
-  'answer': '長官，「中轉易」係自由貿易協定中轉貨物便利計劃。\n'
-            '\n'
-            '部分自由貿易協定對經第三地中轉嘅貨物，\n'
-            '設有特定運輸及未再加工要求。\n'
-            '\n'
-            '香港海關透過相關服務，\n'
-            '協助符合條件嘅貿易商取得中轉確認書，\n'
-            '以支持佢哋向有關進口地申請關稅優惠。\n'
-            '\n'
-            '呢項安排嘅價值，\n'
-            '係令企業選擇香港作為中轉地時，\n'
-            '仍然有機會符合相關優惠要求。\n'
-            '\n'
-            '我認為有助提升香港作為物流樞紐嘅吸引力，\n'
-            '但最終優惠資格仍然要視乎適用協定及進口地規定。',
-  'follow': ['中轉確認書有咩作用？', '點解貨物有冇再加工咁重要？', '係咪取得確認書就一定享有優惠？'],
-  'framework': '協定背景 → 中轉服務 → 確認書 → 經濟效益 → 限制',
-  'published': '',
-  'source': 'https://www.customs.gov.hk/tc/service-enforcement-information/trade-facilitation/fta/index.html'},
- {'section': 'department',
-  'question': '咩係貿易單一窗口？點解對香港重要？',
-  'answer': '長官，貿易單一窗口（Trade Single Window）\n'
-            '係一個方便業界向政府提交貿易文件嘅電子平台。\n'
-            '\n'
-            '傳統上，企業可能需要透過不同渠道處理文件，\n'
-            '增加行政時間同重複輸入資料嘅機會。\n'
-            '\n'
-            '透過一站式電子服務，\n'
-            '可以改善文件提交同處理流程，\n'
-            '亦有助企業掌握進度。\n'
-            '\n'
-            '我認為推動數字化除咗要考慮效率，\n'
-            '亦要重視系統穩定、資料保障、\n'
-            '用戶培訓同中小企嘅適應能力。\n'
-            '\n'
-            '作為督察，我會重視前線使用者嘅意見，\n'
-            '協助將實際問題反映俾相關單位。',
-  'follow': ['如果中小企唔熟悉電子服務呢？', '電子化最大挑戰係咩？', '你會點衡量平台有冇改善效率？'],
-  'framework': '平台定位 → 傳統困難 → 改善 → 風險 → 督察角色',
-  'published': '',
-  'source': ''},
- {'section': 'department',
-  'question': '《商品說明條例》涉及邊六類主要不良營商手法？',
-  'answer': '長官，相關六類不良營商手法包括：\n'
-            '\n'
-            '一、就服務作出虛假商品說明；\n'
-            '二、誤導性遺漏；\n'
-            '三、具威嚇性的營業行為；\n'
-            '四、餌誘式廣告宣傳；\n'
-            '五、先誘後轉銷售行為；\n'
-            '六、不當地接受付款。\n'
-            '\n'
-            '例如商戶推廣服務時，\n'
-            '將重要限制隱藏喺消費者難以留意嘅位置，\n'
-            '就可能引起誤導性遺漏方面嘅問題。\n'
-            '\n'
-            '不過，實際個案需要根據完整事實、\n'
-            '證據同法例要求作出判斷，\n'
-            '唔可以單憑消費者不滿就認定商戶違法。\n'
-            '\n'
-            '我認為海關除咗依法跟進，\n'
-            '亦需要透過宣傳教育及合規推廣，\n'
-            '減少市民受到不良營商手法影響。',
-  'follow': ['餌誘式廣告同先誘後轉有咩分別？', '健身中心結業係咪一定違法？', '點解消費者教育都重要？'],
-  'framework': '六類行為 → 生活例子 → 證據要求 → 預防措施',
-  'published': '',
-  'source': 'https://www.customs.gov.hk/tc/service-enforcement-information/consumer-protection/trade-desc/unfair/index.html'},
- {'section': 'department',
-  'question': '海關可以點樣保障預繳式消費嘅市民？',
-  'answer': '長官，我認為可以從三方面理解。\n'
-            '\n'
-            '第一，依法跟進懷疑不良營商手法，\n'
-            '例如有關商戶接受付款時嘅實際情況。\n'
-            '\n'
-            '第二，向業界推廣合規經營，\n'
-            '鼓勵商戶清楚交代合約期限、\n'
-            '服務內容、收費及退款安排。\n'
-            '\n'
-            '第三，加強消費者教育，\n'
-            '提醒市民唔好單純因為折扣而購買\n'
-            '超出自己需要嘅長期服務。\n'
-            '\n'
-            '我亦認為需要分清楚刑事執法同私人追討。\n'
-            '即使海關跟進投訴，\n'
-            '亦唔代表消費者一定可以取回款項。\n'
-            '\n'
-            '長遠而言，提升交易透明度，\n'
-            '對消費者同守法商戶都有好處。',
-  'follow': ['你贊唔贊成設立冷靜期？', '第三方託管有咩好處同限制？', '點平衡消費者保障同商戶營運需要？'],
-  'framework': '執法 → 合規推廣 → 消費教育 → 制度限制',
-  'published': '',
-  'source': ''},
- {'section': 'department',
-  'question': '知識產權同版權有咩分別？',
-  'answer': '長官，知識產權係一個較廣泛嘅概念，\n'
-            '包括版權、商標、專利及外觀設計等不同權利。\n'
-            '\n'
-            '版權係知識產權其中一種，\n'
-            '主要保障符合條件嘅原創作品，\n'
-            '例如文章、音樂、圖片及電腦程式。\n'
-            '\n'
-            '商標就主要涉及用作識別商品或服務來源嘅標記。\n'
-            '\n'
-            '例如一件球衣，\n'
-            '上面嘅品牌標誌可能涉及商標，\n'
-            '而印刷圖案亦可能涉及版權。\n'
-            '\n'
-            '我認為保障知識產權可以鼓勵創作，\n'
-            '亦可以避免守法商戶受到不公平競爭。',
-  'follow': ['網上圖片係咪可以隨便使用？', '二次創作係咪一定侵權？', '侵權活動對香港商貿有咩影響？'],
-  'framework': '上位概念 → 版權 → 商標 → 生活例子 → 公共利益',
-  'published': '',
-  'source': ''},
- {'section': 'department',
-  'question': '咩係智慧海關？你認為科技可以完全取代海關人員嗎？',
-  'answer': '長官，我理解智慧海關係利用數碼科技\n'
-            '改善海關服務、行政管理、\n'
-            '案件管理同便利商貿等工作。\n'
-            '\n'
-            '例如電子文件提交同虛擬服務大使，\n'
-            '可以令市民更方便取得一般資訊，\n'
-            '亦減少同事重複處理相同查詢。\n'
-            '\n'
-            '不過，我唔認為科技可以完全取代海關人員。\n'
-            '\n'
-            '涉及複雜個案、查詢人特殊需要、\n'
-            '公平判斷同管理責任時，\n'
-            '仍然需要有經過培訓嘅人員負責。\n'
-            '\n'
-            '我認為科技應該協助人員提升工作質素，\n'
-            '而唔係成為逃避責任嘅理由。',
-  'follow': ['如果人工智能提供錯誤答案呢？', '點樣保障市民個人資料？', '你認為邊類公共服務最值得電子化？'],
-  'framework': '智慧海關概念 → 服務例子 → 科技限制 → 人員問責',
-  'published': '',
-  'source': ''},
- {'section': 'department',
-  'question': '你認識香港海關青年發展計劃 Customs YES 嗎？',
-  'answer': '長官，Customs YES 係香港海關推動青年發展嘅計劃。\n'
-            '\n'
-            '計劃透過同海關工作相關嘅活動，\n'
-            '協助青年建立守法意識、團隊精神、\n'
-            '社會責任同更廣闊嘅視野。\n'
-            '\n'
-            '其中四個發展方向包括\n'
-            'Calibre、Customs、Community 同 Country，\n'
-            '分別涉及個人發展、海關、社會同國家。\n'
-            '\n'
-            '如果由我設計活動，\n'
-            '我會考慮安排模擬消費者投訴工作坊，\n'
-            '等青年學習分辨事實同意見，\n'
-            '並了解如何保障自己及尊重他人權益。\n'
-            '\n'
-            '我認為青年工作嘅價值，\n'
-            '唔單止係介紹海關職業，\n'
-            '亦係培養負責任嘅公民。',
-  'follow': ['你有冇參加過相關活動？', '如果冇參加，點解？', '你會點樣吸引更多青年參加？'],
-  'framework': '計劃目的 → 四個方向 → 活動建議 → 社會價值',
-  'published': '',
-  'source': ''},
- {'section': 'department',
-  'question': '香港海關點解需要參與國際合作？',
-  'answer': '長官，香港係國際貿易同物流中心，\n'
-            '好多貨物同商業活動涉及多個司法管轄區。\n'
-            '\n'
-            '如果每個地方只考慮自己嘅程序，\n'
-            '企業可能需要面對大量重複行政工作，\n'
-            '亦較難有效處理跨境問題。\n'
-            '\n'
-            '因此，我認為海關可以透過國際交流、\n'
-            '人員培訓、合規合作同互認安排，\n'
-            '促進不同海關機構之間嘅理解。\n'
-            '\n'
-            '例如認可經濟營運商互認安排，\n'
-            '可以令符合要求嘅企業\n'
-            '喺不同地區享有相應便利。\n'
-            '\n'
-            '同時，國際合作需要尊重各地法律、\n'
-            '資料保密同授權範圍。',
-  'follow': ['世界海關組織有咩作用？', '互認安排對中小企有咩幫助？', '如果兩地規定不同，你會點處理？'],
-  'framework': '跨境背景 → 合作需要 → 合作例子 → 法律及保密界線',
-  'published': '',
-  'source': ''},
- {'section': 'national',
-  'question': '香港海關可以點樣配合粵港澳大灣區發展？',
-  'answer': '長官，我認為香港海關可以從三方面配合大灣區發展。\n'
-            '\n'
-            '第一，便利跨境物流。\n'
-            '例如改善貿易文件提交安排，\n'
-            '減少業界重複處理相同資料嘅時間。\n'
-            '\n'
-            '第二，加強兩地及三地海關之間嘅溝通，\n'
-            '令企業同旅客更加容易了解不同地方嘅要求。\n'
-            '\n'
-            '第三，維護公平及可靠嘅商貿環境，\n'
-            '確保便利措施同合規責任可以同時落實。\n'
-            '\n'
-            '我認為大灣區發展唔單止係增加交通基建，\n'
-            '更加需要改善制度同服務之間嘅銜接。\n'
-            '\n'
-            '海關作為連接業界同政府嘅其中一個部門，\n'
-            '可以透過前線經驗提出改善建議。',
-  'follow': ['一單兩報點樣配合大灣區發展？', '你認為制度銜接最大困難係咩？', '點樣避免中小企被忽略？'],
-  'framework': '物流便利 → 區域合作 → 合規要求 → 制度銜接',
-  'published': '',
-  'source': ''},
- {'section': 'national',
-  'question': '你點樣理解『一國兩制』下香港維持單獨關稅區嘅意義？',
-  'answer': '長官，我認為單獨關稅區嘅安排，\n'
-            '令香港能夠按照自身嘅經濟及貿易制度，\n'
-            '處理相關對外商貿事務。\n'
-            '\n'
-            '呢個安排有助香港維持國際貿易中心嘅角色，\n'
-            '亦令香港可以發揮連接內地同海外市場嘅優勢。\n'
-            '\n'
-            '對香港海關而言，\n'
-            '重要嘅地方係既要準確執行香港適用嘅規定，\n'
-            '亦需要同內地及海外合作夥伴保持溝通。\n'
-            '\n'
-            '我認為制度上嘅差異唔一定係障礙，\n'
-            '只要有清晰安排同有效合作，\n'
-            '就可以為守法企業提供更便利嘅服務。',
-  'follow': ['單獨關稅區同自由港有咩分別？', '點解香港同內地仍然需要貨物申報？', '你會點向海外商人解釋？'],
-  'framework': '制度定位 → 國際貿易 → 海關責任 → 合作價值',
-  'published': '',
-  'source': ''},
- {'section': 'national',
-  'question': '香港海關可以點樣配合國家『一帶一路』倡議？',
-  'answer': '長官，我認為香港海關可以透過便利商貿、\n'
-            '國際合作同專業交流三方面作出貢獻。\n'
-            '\n'
-            '首先，可以協助企業了解不同市場嘅貿易要求，\n'
-            '減少因資料不足而造成嘅行政困難。\n'
-            '\n'
-            '其次，可以同合適嘅海關合作夥伴\n'
-            '探討互認安排及其他貿易便利措施。\n'
-            '\n'
-            '第三，可以透過培訓及專業交流，\n'
-            '加強不同地區之間嘅互信。\n'
-            '\n'
-            '我認為香港嘅優勢係擁有國際商貿經驗，\n'
-            '亦同內地市場有密切聯繫。\n'
-            '海關可以協助合法貨物更加順暢流動，\n'
-            '同時維持香港嘅商貿信譽。',
-  'follow': ['你點理解香港嘅超級聯繫人角色？', '國際合作有咩實際困難？', '中轉易可以發揮咩作用？'],
-  'framework': '國家發展 → 香港優勢 → 海關措施 → 實際效益',
-  'published': '',
-  'source': ''},
- {'section': 'national',
-  'question': '十五五規劃下，香港海關可以點支持經濟發展？',
-  'answer': '長官，我認為可以從貿易數字化、\n'
-            '區域合作同經濟安全三個角度分析。\n'
-            '\n'
-            '貿易數字化方面，\n'
-            '香港可以透過電子貿易服務\n'
-            '降低企業處理文件所需嘅行政成本。\n'
-            '\n'
-            '區域合作方面，\n'
-            '可以進一步改善大灣區不同地方之間\n'
-            '嘅商貿資訊銜接。\n'
-            '\n'
-            '經濟安全方面，\n'
-            '保障知識產權、消費者權益同公平交易，\n'
-            '有助建立可靠嘅營商環境。\n'
-            '\n'
-            '我認為前線督察可以透過準確執行工作、\n'
-            '了解業界困難同反映改善建議，\n'
-            '將宏觀發展方向落實到日常公共服務。',
-  'follow': ['你認為最值得優先推動邊一方面？', '點樣衡量貿易數字化成效？', '經濟發展同有效監管有冇矛盾？'],
-  'framework': '國家方向 → 香港定位 → 海關工作 → 督察貢獻',
-  'published': '',
-  'source': ''},
- {'section': 'national',
-  'question': '維護國家安全同保障香港經濟安全有咩關係？',
-  'answer': '長官，我理解經濟安全涉及市場穩定、\n'
-            '公平競爭、金融秩序同供應鏈可靠性等方面。\n'
-            '\n'
-            '例如冒牌貨品會損害品牌信譽，\n'
-            '亦會令正當商戶面對不公平競爭。\n'
-            '\n'
-            '而洗錢活動可能削弱市場誠信，\n'
-            '影響香港作為國際金融中心嘅信譽。\n'
-            '\n'
-            '香港海關可以喺自身職責範圍內，\n'
-            '透過依法履行監管責任、\n'
-            '保障知識產權同推動業界合規，\n'
-            '為維持穩定營商環境作出貢獻。\n'
-            '\n'
-            '我認為履行呢啲責任時，\n'
-            '同樣需要重視法律依據、\n'
-            '公平程序同專業操守。',
-  'follow': ['可唔可以用一個生活例子解釋？', '保障知識產權點解同經濟安全有關？', '你認為公務員應該具備咩態度？'],
-  'framework': '經濟安全定義 → 市場例子 → 海關職能 → 專業原則',
-  'published': '',
-  'source': ''},
- {'section': 'national',
-  'question': 'What role can Hong Kong Customs play in the development of the Greater Bay Area?',
-  'answer': 'Hong Kong Customs can contribute by making legitimate\n'
-            'cross-boundary trade more efficient and predictable.\n'
-            '\n'
-            'For example, digital trade services can reduce repeated\n'
-            'data entry and help businesses manage their documentation\n'
-            'more effectively.\n'
-            '\n'
-            'Co-operation between Customs administrations can also\n'
-            'help traders understand requirements in different\n'
-            'jurisdictions.\n'
-            '\n'
-            'At the same time, trade facilitation should not remove\n'
-            'the responsibility of businesses to provide accurate\n'
-            'information and comply with applicable regulations.\n'
-            '\n'
-            'I believe Hong Kong can contribute its experience in\n'
-            'international trade while continuing to improve regional\n'
-            'connectivity and public service.',
-  'follow': ['What difficulties might small businesses encounter?',
-             'How would you measure the success of digital services?',
-             'Why is international trading integrity important?'],
-  'framework': 'Regional development → Facilitation → Cooperation → Compliance → Value',
-  'published': '',
-  'source': ''},
- {'section': 'news',
-  'question': '香港海關於2026年12月公布一宗涉及活龜嘅案件。你點睇海關喺生態保育方面嘅角色？',
-  'answer': '長官，根據2026年12月9日嘅政府新聞公報，\n'
-            '香港海關喺機場檢獲二十隻\n'
-            '懷疑受管制屬瀕危物種嘅活龜，\n'
-            '案件交由漁農自然護理署跟進。\n'
-            '\n'
-            '我認為事件反映海關嘅工作\n'
-            '並唔只涉及傳統商貿同稅收，\n'
-            '亦同生態保育及動物福祉有關。\n'
-            '\n'
-            '香港作為國際物流中心，\n'
-            '需要履行相關保育責任，\n'
-            '同時協助公眾了解購買及運送野生動物\n'
-            '可能涉及嘅規管問題。\n'
-            '\n'
-            '除咗依法跟進，\n'
-            '我亦會建議透過網購平台及學校教育，\n'
-            '提醒市民唔好單憑網上賣家嘅說法\n'
-            '就假設動物來源合法。\n'
-            '\n'
-            '我認為跨部門合作同公眾教育，\n'
-            '對減少相關問題同樣重要。',
-  'follow': ['漁護署同海關可以點樣合作？', '網購平台應該承擔咩責任？', '點解生態安全同香港有關？'],
-  'framework': '新聞事實 → 生態影響 → 部門角色 → 公眾教育 → 建議',
-  'published': '2026-12-09',
-  'source': 'https://www.info.gov.hk/gia/general/202612/09/P2026120900825.htm'},
- {'section': 'news',
-  'question': '香港海關喺2026年12月珠寶展提供現場諮詢服務，呢個安排有咩意義？',
-  'answer': '長官，香港海關於2026年12月9日公布，\n'
-            '會喺香港國際珠寶節設立服務櫃枱，\n'
-            '向業界介紹貴金屬及寶石交易商監管制度，\n'
-            '並為相關交易商提供現場協助。\n'
-            '\n'
-            '我認為呢個安排值得支持，\n'
-            '因為監管工作唔應該只喺問題發生後先處理，\n'
-            '亦可以事先協助業界了解要求。\n'
-            '\n'
-            '對短期來港參展嘅海外商戶而言，\n'
-            '現場諮詢可以減少語言、\n'
-            '資訊同時間方面嘅困難。\n'
-            '\n'
-            '對香港而言，\n'
-            '有效合規有助維持珠寶貿易市場嘅信譽，\n'
-            '亦支持打擊洗錢方面嘅工作。\n'
-            '\n'
-            '如果由我提出改善建議，\n'
-            '我會考慮提供多語言簡介、\n'
-            '常見問題及展覽前網上簡介會，\n'
-            '令更多商戶可以預早準備。',
-  'follow': ['點解珠寶業需要重視打擊洗錢？', '合規推廣同執法有咩關係？', '你會點評估現場服務成效？'],
-  'framework': '事件 → 監管目的 → 業界需要 → 香港利益 → 改善建議',
-  'published': '2026-12-09',
-  'source': 'https://www.info.gov.hk/gia/general/202612/09/P2026120900567.htm'},
- {'section': 'news',
-  'question': '2026年11月香港海關學員結業會操提到智慧口岸發展。你認為新一代督察需要具備咩能力？',
-  'answer': '長官，2026年11月4日政府公布嘅海關學員結業會操消息，\n'
-            '提及大灣區口岸發展、\n'
-            '通關機制改善同科技應用。\n'
-            '\n'
-            '我認為新一代海關督察需要具備三方面能力。\n'
-            '\n'
-            '第一，數碼素養。\n'
-            '需要理解電子服務嘅用途同限制，\n'
-            '亦要懂得向同事提供適當支援。\n'
-            '\n'
-            '第二，跨部門溝通能力。\n'
-            '口岸服務涉及不同政府部門同業界，\n'
-            '督察需要清楚交代工作要求，\n'
-            '避免資訊不一致。\n'
-            '\n'
-            '第三，專業判斷同問責能力。\n'
-            '即使科技令工作更加方便，\n'
-            '人員仍然需要對自己嘅決定負責。\n'
-            '\n'
-            '我會透過持續學習、\n'
-            '實際工作反思同接受同事意見，\n'
-            '逐步建立相關能力。',
-  'follow': ['你認為人工智能有咩限制？', '點樣協助唔熟悉科技嘅同事？', '科技發展會唔會削弱人員判斷力？'],
-  'framework': '新聞背景 → 數碼素養 → 溝通能力 → 問責 → 個人準備',
-  'published': '2026-11-04',
-  'source': 'https://www.info.gov.hk/gia/general/202611/04/P2026110400628.htm'},
- {'section': 'news',
-  'question': '2026年9月香港海關與國家海關總署舉行業務聯繫會議，兩地合作有咩重要性？',
-  'answer': '長官，根據2026年9月24日政府新聞公報，\n'
-            '香港海關同國家海關總署\n'
-            '回顧咗兩地海關合作計劃嘅落實情況，\n'
-            '涉及通關便利、執法合作及培訓交流等範疇。\n'
-            '\n'
-            '我認為兩地合作有三方面重要性。\n'
-            '\n'
-            '第一，可以協助處理跨境商貿需要，\n'
-            '減少制度銜接方面嘅困難。\n'
-            '\n'
-            '第二，可以透過培訓交流，\n'
-            '提升人員對不同工作環境嘅理解。\n'
-            '\n'
-            '第三，可以令業界更加清楚兩地要求，\n'
-            '有助維持穩定同可靠嘅物流服務。\n'
-            '\n'
-            '不過，合作過程亦需要尊重兩地適用規定，\n'
-            '特別係資料使用、授權同責任分工。\n'
-            '\n'
-            '我認為前線督察可以透過收集實際工作意見，\n'
-            '協助部門持續改善合作安排。',
-  'follow': ['你認為兩地合作最大挑戰係咩？', '培訓交流有咩實際價值？', '你會點樣向業界解釋兩地規定嘅差異？'],
-  'framework': '會議背景 → 商貿需要 → 培訓交流 → 合作界線 → 前線角色',
-  'published': '2026-09-24',
-  'source': 'https://www.info.gov.hk/gia/general/202609/24/P2026092200286.htm'}]
+BANK = [
 
-    # ============================================================
-# EXPANSION PACK: 98 ADDITIONAL QUESTIONS
-# APPEND TO EXISTING BANK
+# ============================================================
+# SECTION: INTRO (原 5 题 + 新增 8 题 = 13 题)
 # ============================================================
 
-EXPANSION = [
-
-# ── INTRO (新增 8 题) ──────────────────────────────────────
-
-q("intro",
-  "你點樣用三個詞語形容自己？請舉例說明。",
-  "長官，我會用三個詞語形容自己：有條理、肯承擔、識聽意見。\n\n"
-  "有條理：喺［工作崗位］，我負責［任務］時，會先訂立步驟同時間表，"
-  "確保唔會遺漏重要事項。\n\n"
-  "肯承擔：有一次［真實事件］，雖然唔係我直接造成，"
-  "但我主動跟進同處理，最後［結果］。\n\n"
-  "識聽意見：我曾經［事例］，當時同事提出唔同看法，"
-  "我聽完之後調整咗做法，效果更好。\n\n"
-  "我認為督察需要同時具備呢三種特質。",
-  ["哪個詞語最難證明？", "同事會同意你嘅自我評價嗎？", "有冇例子顯示你唔夠有條理？"],
-  "三個特質 → 各配一個真實例子 → 連結督察角色",
-  "", ""),
-
-q("intro",
-  "請分享一次你喺團隊中唔係領導角色，但仍然發揮影響力嘅經歷。",
-  "長官，我曾經喺［真實情境］中，雖然唔係正式負責人，"
-  "但留意到［問題］。\n\n"
-  "我冇等到有人指示，而是主動向負責同事提出［具體建議］，"
-  "並協助［行動］。\n\n"
-  "最後［結果］。\n\n"
-  "呢次經歷令我明白，影響力唔一定來自職位，"
-  "而係來自願意觀察、提出同協作。\n\n"
-  "我認為督察也需要喺唔同層面發揮影響力，"
-  "而唔係只靠職級指揮。",
-  ["如果負責同事唔接受你嘅建議呢？", "你點判斷幾時應該出聲？", "呢個經驗點樣應用喺督察工作？"],
-  "情境 → 主動觀察 → 具體行動 → 結果 → 反思",
-  "", ""),
-
-q("intro",
-  "Introduce a time you had to learn a new skill quickly. How did you approach it?",
-  "In [real situation], I was asked to [task] within [timeframe],\n"
-  "but I had no prior experience in [skill].\n\n"
-  "I broke the skill down into core components, identified\n"
-  "the most critical part, and sought guidance from [person].\n\n"
-  "I practised [specific method] and reviewed my progress\n"
-  "against [standard].\n\n"
-  "Within [time], I was able to [actual outcome].\n\n"
-  "I learned that rapid learning requires prioritisation,\n"
-  "not trying to master everything at once.\n\n"
-  "I believe this approach would help me during the\n"
-  "Inspector training programme.",
-  ["What was the hardest part to learn?", "How did you know you were ready?", "What would you do differently?"],
-  "Situation → Decomposition → Guidance → Practice → Outcome → Application",
-  "", ""),
-
-q("intro",
-  "你點解認為自己適合做紀律部隊工作？",
-  "長官，我認為紀律部隊工作要求嘅特質，"
-  "同我過去嘅經歷有幾方面吻合。\n\n"
-  "第一，我習慣遵守程序同期限。\n"
-  "喺［工作］中，我需要按［規則/標準］完成任務，"
-  "並對結果負責。\n\n"
-  "第二，我能夠喺壓力下保持冷靜。\n"
-  "例如［真實事件］，當時［壓力來源］，"
-  "我透過［方法］維持工作效率。\n\n"
-  "第三，我重視團隊合作。\n"
-  "我明白紀律部隊嘅工作唔係個人表現，"
-  "而係整體運作。\n\n"
-  "我唔會假設自己已經完全具備所有條件，"
-  "但我願意接受訓練同紀律要求。",
-  ["你最大的不足是什麼？", "你有冇試過喺壓力下判斷失誤？", "紀律部隊最吸引你同最令你卻步嘅分別係咩？"],
-  "特質對應 → 三個例子 → 謙虛態度",
-  "", ""),
-
-q("intro",
-  "請用一分鐘說明你點解唔選擇私人機構，而選擇投考海關督察。",
-  "長官，我唔係否定私人機構嘅價值，"
-  "而係我對自己嘅職業方向有更清晰嘅理解。\n\n"
-  "喺私人機構工作期間，我累積咗［能力］，"
-  "但同時發現自己更希望工作成果直接服務社會。\n\n"
-  "香港海關嘅工作涉及保障消費者、"
-  "維護公平貿易同邊境安全，"
-  "呢啲責任對我而言更有意義。\n\n"
-  "督察職位亦提供團隊管理同決策責任嘅發展空間，"
-  "呢個係我希望長期投入嘅方向。\n\n"
-  "我明白薪酬同穩定係考慮因素，"
-  "但唔係我選擇海關嘅唯一原因。",
-  ["私人機構有咩地方你唔想放棄？", "你點證明自己唔係一時衝動？", "如果私人機構升職加薪，你會點揀？"],
-  "承認私人經驗 → 職業反思 → 海關意義 → 督察發展",
-  "", ""),
-
-q("intro",
-  "What is one misconception people often have about Customs officers, and what is the reality?",
-  "A common misconception is that Customs work is mainly\n"
-  "about checking luggage at the airport.\n\n"
-  "In reality, Hong Kong Customs is responsible for a much\n"
-  "wider range of work, including revenue protection,\n"
-  "anti-smuggling, anti-narcotics, intellectual property\n"
-  "protection and consumer protection.\n\n"
-  "For example, the Department monitors money service\n"
-  "operators and precious metals dealers, and works on\n"
-  "trade facilitation through digital services.\n\n"
-  "I think the misconception exists because frontline\n"
-  "passenger clearance is the most visible part of the work.\n\n"
-  "As an Inspector, I would want my team to understand\n"
-  "the full scope of the Department's responsibilities\n"
-  "so that they can explain it accurately to the public.",
-  ["Why does this misconception matter?", "How would you correct it?", "Which function is most overlooked?"],
-  "Misconception → Reality → Example → Explanation → Inspector role",
-  "", ""),
-
-q("intro",
-  "你過去有冇試過失敗？你點樣處理？",
-  "長官，我有試過失敗。\n\n"
-  "有一次［真實事件］，我負責［任務］，"
-  "但因為［原因］，最終［負面結果］。\n\n"
-  "我冇將責任推俾其他人，"
-  "而係先確認問題出喺邊，"
-  "然後向受影響人士交代，"
-  "並提出補救方案。\n\n"
-  "事後我調整咗［做法］，"
-  "喺之後類似情況中冇再出現同樣問題。\n\n"
-  "我認為失敗本身唔可怕，"
-  "最重要係唔隱瞞、唔重犯，"
-  "並將經驗轉化為改進。",
-  ["你當時有冇即時承認錯誤？", "如果有人因為你嘅失敗受影響呢？", "你點確保唔會重犯？"],
-  "失敗事例 → 承擔 → 補救 → 調整 → 反思",
-  "", ""),
-
-q("intro",
-  "請說明你點樣理解「執法為民」呢個概念。",
-  "長官，我理解「執法為民」唔係口號，"
-  "而係執法工作嘅目的同約束。\n\n"
-  "目的方面，執法係為咗保障市民安全、"
-  "維護公平環境同保護合法權益。\n\n"
-  "約束方面，執法者需要依法行事、"
-  "保持公正同尊重程序，"
-  "唔可以因為擁有權力就隨意決定。\n\n"
-  "例如喺處理旅客申報問題時，"
-  "督察需要確保同事既严格执行规定，"
-  "亦要向對方清楚解釋原因同權利。\n\n"
-  "我認為「為民」同「依法」唔係對立，"
-  "而係相輔相成。",
-  ["如果市民唔理解法例呢？", "執法效率同市民感受有衝突時點處理？", "你點樣確保下屬明白呢個概念？"],
-  "概念拆解 → 目的 → 約束 → 例子 → 統一性",
-  "", ""),
-
-# ── PERSONAL (新增 18 题) ──────────────────────────────────
-
-q("personal",
-  "你點樣處理工作上嘅壓力？請舉一個具體例子。",
-  "長官，我處理壓力嘅方法分為事前同即時兩部分。\n\n"
-  "事前方面，我會將工作按重要同緊急程度排序，"
-  "並預留缓冲時間。\n\n"
-  "即時方面，如果壓力已經出現，"
-  "我會先確認最關鍵嘅任務，"
-  "集中處理，而唔係同時嘗試解決所有問題。\n\n"
-  "例如［真實事件］，當時［壓力來源］，"
-  "我透過［具體方法］，"
-  "最終［結果］。\n\n"
-  "我亦會注意休息同運動，"
-  "避免壓力累積影響判斷。",
-  ["你試過壓力大到影響表現嗎？", "你點知道自己需要求助？", "督察壓力更大，你點準備？"],
-  "事前管理 → 即時應對 → 例子 → 自我照顧",
-  "", ""),
-
-q("personal",
-  "你點樣看待規則同彈性之間嘅關係？",
-  "長官，我認為規則係工作嘅基礎，"
-  "但執行規則時需要理解背後嘅目的。\n\n"
-  "如果規則清晰，我會嚴格遵守，"
-  "因為一致性係公平嘅前提。\n\n"
-  "但如果情況有特殊之處，"
-  "我會先確認自己嘅權限，"
-  "再按程序請示或記錄理由，"
-  "而唔係自行決定豁免。\n\n"
-  "例如［真實事例］，"
-  "當時［特殊情況］，"
-  "我選擇［做法］，"
-  "因為［理由］。\n\n"
-  "我認為彈性唔係繞過規則，"
-  "而係喺規則框架內作出合理判斷。",
-  ["你試過因為守規則而被人話唔靈活嗎？", "如果規則明顯不合理呢？", "督察點平衡執法同彈性？"],
-  "規則基礎 → 一致性 → 特殊情況處理 → 例子 → 彈性定義",
-  "", ""),
-
-q("personal",
-  "請分享一次你需要拒絕別人要求嘅經歷。",
-  "長官，我曾經喺［真實情境］需要拒絕一個要求。\n\n"
-  "當時對方希望我［要求內容］，"
-  "但呢個要求同［規則/原則/工作優先次序］有衝突。\n\n"
-  "我冇直接說「唔得」，"
-  "而係先解釋原因，"
-  "再提出［替代方案］。\n\n"
-  "對方最後［結果］。\n\n"
-  "呢次經歷令我明白，"
-  "拒絕唔等於衝突，"
-  "關鍵係態度同理據。\n\n"
-  "海關督察需要喺唔少情況下拒絕唔合規嘅要求，"
-  "我相信呢種做法可以兼顧原則同關係。",
-  ["如果對方係你上司呢？", "你試過拒絕之後關係變差嗎？", "拒絕同推卸責任點區分？"],
-  "情境 → 衝突 → 解釋 + 替代 → 結果 → 應用",
-  "", ""),
-
-q("personal",
-  "你點樣確保自己嘅判斷唔會受個人偏見影響？",
-  "長官，我唔會假設自己完全冇偏見，"
-  "而係透過方法減少偏見嘅影響。\n\n"
-  "第一，我會刻意尋找相反嘅資訊。\n"
-  "如果初步印象係［判斷］，"
-  "我會問自己：有咩證據可能支持另一個結論？\n\n"
-  "第二，我會同其他人討論。\n"
-  "唔同背景嘅同事可能留意到我忽略嘅角度。\n\n"
-  "第三，我會將事實同推論分開記錄，"
-  "避免將猜測當成證據。\n\n"
-  "例如［真實事例］，"
-  "我透過［方法］，"
-  "避免咗［可能嘅偏見結論］。",
-  ["你試過發現自己有偏見嗎？", "如果團隊所有人都同意呢？", "督察點確保下屬判斷客觀？"],
-  "承認偏見 → 三個方法 → 例子 → 督察應用",
-  "", ""),
-
-q("personal",
-  "What would your previous supervisor say is your biggest area for improvement?",
-  "My previous supervisor would likely say that I sometimes\n"
-  "spend too much time ensuring a task is perfect before\n"
-  "sharing it with others.\n\n"
-  "For example, during [real project], I delayed seeking\n"
-  "feedback because I wanted the work to be complete.\n"
-  "As a result, I missed an opportunity to incorporate\n"
-  "a colleague's perspective earlier.\n\n"
-  "I have since started sharing draft work at defined\n"
-  "checkpoints rather than waiting until the end.\n\n"
-  "This has improved both the quality and speed of\n"
-  "my work.\n\n"
-  "I understand that in a supervisory role, timely\n"
-  "communication is more important than personal\n"
-  "perfection.",
-  ["Why did you want it to be perfect?", "How do you decide when a draft is ready?", "What if your supervisor disagreed with this assessment?"],
-  "Area → Example → Impact → Change → Application",
-  "", ""),
-
-q("personal",
-  "你點樣看待「服從」同「獨立思考」之間嘅平衡？",
-  "長官，我認為兩者唔係對立。\n\n"
-  "服從係紀律部隊嘅基礎。"
-  "上級作出決定後，"
-  "我需要確保自己同團隊按指示執行，"
-  "即使我個人有唔同意見。\n\n"
-  "但獨立思考體現喺執行之前同之後。\n"
-  "執行之前，如果發現指示有明顯問題，"
-  "我應該透過適當渠道提出，"
-  "並提供具體理由。\n\n"
-  "執行之後，如果發現實際情況同預期有出入，"
-  "我應該如實反映，"
-  "而唔係為咗掩飾而調整說法。\n\n"
-  "我認為督察需要同時具備執行力同判斷力。",
-  ["如果上級堅持你認為錯誤嘅決定呢？", "你試過提出意見但被拒絕嗎？", "服從同盲從點區分？"],
-  "服從基礎 → 執行前反映 → 執行後如實 → 督察特質",
-  "", ""),
-
-q("personal",
-  "你點樣建立同事對你嘅信任？",
-  "長官，我認為信任唔係一次過建立，"
-  "而係透過持續一致嘅行為累積。\n\n"
-  "第一，我講嘅同我做嘅要一致。\n"
-  "如果我話會跟進，就一定會交代結果，"
-  "即使結果係未解決。\n\n"
-  "第二，我唔會將同事嘅功勞當成自己嘅。\n"
-  "團隊做得好，我會清楚指出邊個同事貢獻咗咩。\n\n"
-  "第三，如果出錯，我會承擔自己嘅部分，"
-  "而唔係先搵人負責。\n\n"
-  "例如［真實事例］，"
-  "我透過［做法］，"
-  "令同事願意同我合作。",
-  ["你試過失去同事信任嗎？", "如果同事唔信任你，你點修補？", "督察點建立團隊信任？"],
-  "信任累積 → 言行一致 → 共享功勞 → 承擔錯誤 → 例子",
-  "", ""),
-
-q("personal",
-  "你點解認為自己有能力管理比自己年長嘅下屬？",
-  "長官，我唔認為年齡係管理能力嘅唯一標準，"
-  "但係我理解年長同事可能擁有更多前線經驗。\n\n"
-  "我嘅做法係先尊重佢哋嘅經驗。\n"
-  "喺作出安排之前，"
-  "我會了解佢哋對實際情況嘅看法，"
-  "避免因為自己資料不足而作出錯誤決定。\n\n"
-  "同時，我亦會清楚交代工作要求同標準，"
-  "確保雙方對責任有共識。\n\n"
-  "如果出現分歧，"
-  "我會以事實同工作目標為基礎討論，"
-  "而唔係以職級壓人。\n\n"
-  "我認為管理年長下屬嘅關鍵，"
-  "係專業表現同公平態度，而唔係年齡。",
-  ["如果年長下屬公開質疑你嘅決定呢？", "你點處理下屬認為你唔夠經驗？", "尊重經驗同維持權威點平衡？"],
-  "承認經驗差異 → 尊重 → 清晰標準 → 事實導向 → 專業而非年齡",
-  "", ""),
-
-q("personal",
-  "請分享一次你主動改善工作流程嘅經歷。",
-  "長官，我曾經喺［工作崗位］發現［流程問題］，"
-  "例如［具體不便/重複/延誤］。\n\n"
-  "我冇只係抱怨，"
-  "而係先記錄問題出現嘅頻率同影響，"
-  "然後提出［具體改善建議］。\n\n"
-  "我向［負責人］解釋建議嘅好處同可能限制，"
-  "並協助試行。\n\n"
-  "最後［結果］。\n\n"
-  "呢次經歷令我明白，"
-  "改善流程唔一定需要大規模改變，"
-  "有時只需要針對一個具體痛點。\n\n"
-  "我認為督察可以透過類似方式，"
-  "協助團隊提升效率。",
-  ["你嘅建議有冇被拒絕？", "點說服唔想改變嘅同事？", "改善後點衡量成效？"],
-  "發現問題 → 記錄 → 建議 → 試行 → 結果 → 督察應用",
-  "", ""),
-
-q("personal",
-  "你點樣處理同事對你嘅負面評價？",
-  "長官，我會先分清評價係具體定係籠統。\n\n"
-  "如果係具體，例如「你開會時太長氣」，"
-  "我會檢視實際情況，"
-  "了解對方嘅觀察係咪有道理。\n\n"
-  "如果係籠統，例如「你唔得」，"
-  "我會禮貌咁請對方舉例，"
-  "因為冇具體事例嘅評價好難改善。\n\n"
-  "我唔會即時反駁，"
-  "而係先聽完，"
-  "然後判斷邊部分需要跟進。\n\n"
-  "如果評價涉及誤解，"
-  "我會喺適當時候澄清。\n\n"
-  "我認為督察需要能夠接受建設性批評，"
-  "同時唔會因為惡意評價而動搖。",
-  ["你試過收到唔公平嘅評價嗎？", "你會唔會反過來批評對方？", "點區分建設性同惡意批評？"],
-  "具體 vs 籠統 → 檢視 → 請求例子 → 判斷 → 澄清",
-  "", ""),
-
-q("personal",
-  "你點樣看待工作同生活嘅平衡？",
-  "長官，我認為工作同生活平衡唔係指兩者永遠各佔一半，"
-  "而係指長期能夠維持可持續嘅狀態。\n\n"
-  "海關督察需要不定時工作，"
-  "所以我理解某些時期工作會佔據較多時間。\n\n"
-  "我嘅做法係喺可行範圍內預先安排，"
-  "例如提前同家人溝通、"
-  "利用休息時間恢復體力、"
-  "避免將所有私人安排集中在同一時段。\n\n"
-  "我亦會注意自己嘅狀態，"
-  "如果長期感到過度疲勞，"
-  "會主動檢視工作安排同尋求支援。\n\n"
-  "我認為負責任嘅表現包括管理好自己嘅狀態。",
-  ["你試過因為工作忽略家庭嗎？", "如果連續幾個月都很忙呢？", "督察點照顧下屬嘅平衡？"],
-  "可持續定義 → 接受工作要求 → 預先安排 → 自我監察 → 責任",
-  "", ""),
-
-q("personal",
-  "你點解認為誠信對海關督察特別重要？",
-  "長官，我認為誠信對海關督察重要，"
-  "因為督察嘅判斷直接影響他人權利同部門信譽。\n\n"
-  "第一，督察擁有酌情權同管理權。\n"
-  "如果唔誠實，呢啲權力可以被濫用。\n\n"
-  "第二，督察需要監督下屬。\n"
-  "如果自己唔遵守標準，"
-  "就冇立場要求下屬遵守。\n\n"
-  "第三，海關工作涉及敏感資料同執法決定。\n"
-  "公眾對部門嘅信任，"
-  "建立喺人員廉潔嘅基礎上。\n\n"
-  "我認為誠信唔係口號，"
-  "而係體現喺日常細節，"
-  "例如如實記錄、唔隱瞞錯誤、"
-  "唔利用職權獲取私人利益。",
-  ["你試過面對誠信考驗嗎？", "如果同事唔誠實你點處理？", "誠信同服從上級有衝突時點算？"],
-  "權力 → 監督角色 → 公眾信任 → 日常體現",
-  "", ""),
-
-q("personal",
-  "What is the most difficult decision you have had to make?",
-  "The most difficult decision was when I had to choose\n"
-  "between [option A] and [option B] during [situation].\n\n"
-  "Option A offered [benefit] but required [trade-off].\n"
-  "Option B offered [different benefit] but had [different risk].\n\n"
-  "I gathered the relevant facts, considered the impact\n"
-  "on [people affected], and sought advice from [person].\n\n"
-  "I ultimately chose [decision] because [reason].\n\n"
-  "The outcome was [result].\n\n"
-  "I learned that difficult decisions often involve\n"
-  "trade-offs rather than a clearly correct answer.\n"
-  "What matters is making the decision based on available\n"
-  "evidence and being accountable for it.",
-  ["What was the hardest trade-off?", "Did you regret the decision?", "How would you decide differently now?"],
-  "Situation → Options → Trade-offs → Process → Decision → Outcome → Learning",
-  "", ""),
-
-q("personal",
-  "你點樣向一個唔同意你嘅人解釋你嘅決定？",
-  "長官，我會先了解對方唔同意嘅原因。\n\n"
-  "如果對方嘅反對基於誤解，"
-  "我會澄清事實。\n\n"
-  "如果對方有合理顧慮，"
-  "我會將顧慮納入考慮，"
-  "並解釋我嘅決定點樣處理呢啲顧慮。\n\n"
-  "如果最終決定唔變，"
-  "我會清楚說明理由同限制，"
-  "而唔係只講「這是決定」。\n\n"
-  "例如［真實事例］，"
-  "我透過［方法］，"
-  "令對方理解決定嘅依據。\n\n"
-  "我認為解釋決定唔係為咗說服所有人同意，"
-  "而係讓對方知道決定係經過考慮。",
-  ["如果對方仍然不接受呢？", "你試過解釋後改變決定嗎？", "督察點向團隊解釋不受歡迎嘅決定？"],
-  "了解原因 → 澄清/納入 → 說明理由 → 例子 → 解釋目的",
-  "", ""),
-
-q("personal",
-  "你點樣判斷自己係咪適合做督察？",
-  "長官，我唔會單憑感覺判斷，"
-  "而係從幾方面評估。\n\n"
-  "第一，我檢視自己過去有冇類似督察嘅經驗。\n"
-  "例如［事例］，我需要協調他人、"
-  "作出決定同承擔結果。\n\n"
-  "第二，我了解督察嘅實際工作要求。\n"
-  "我透過［途徑］了解督察需要輪班、"
-  "管理團隊同處理紀律事宜。\n\n"
-  "第三，我接受自己仍有不足。\n"
-  "我認為適合唔等於已經完全勝任，"
-  "而係願意學習同接受要求。\n\n"
-  "我亦會請教有經驗嘅人，"
-  "聽取佢哋對我真實嘅評價。",
-  ["如果有人話你唔適合呢？", "你點知自己唔係只係想像中適合？", "你做過咩實際行動去了解督察工作？"],
-  "過去經驗 → 了解要求 → 接受不足 → 外部意見",
-  "", ""),
-
-q("personal",
-  "你點樣處理一個你唔喜歡但必須合作嘅同事？",
-  "長官，我認為工作合作唔需要建立在私人好感之上。\n\n"
-  "首先，我會分清問題係工作表現定係個人風格。\n"
-  "如果係個人風格差異，"
-  "我會提醒自己專注工作目標。\n\n"
-  "如果對方嘅工作方式影響效率，"
-  "我會以具體事例提出，"
-  "而唔係評價對方性格。\n\n"
-  "例如［真實事例］，"
-  "我透過［做法］，"
-  "確保工作順利完成。\n\n"
-  "我認為督察需要能夠同唔同風格嘅人合作，"
-  "並將注意力放在共同目標上。",
-  ["如果對方故意阻礙你呢？", "你會唔會向其他人抱怨？", "督察點處理團隊內嘅人際摩擦？"],
-  "區分問題 → 專注目標 → 具體溝通 → 例子 → 督察應用",
-  "", ""),
-
-q("personal",
-  "你點樣確保自己持續學習同進步？",
-  "長官，我嘅學習方法包括三部分。\n\n"
-  "第一，從工作反思。\n"
-  "每次完成重要任務後，"
-  "我會簡短檢視邊部分做得好、"
-  "邊部分可以改善。\n\n"
-  "第二，主動尋求意見。\n"
-  "我會請同事或上級指出我可以改善嘅地方，"
-  "而唔係只等年度評核。\n\n"
-  "第三，有系統咁學習。\n"
-  "例如［具體行動］，"
-  "我透過閱讀、課程或練習掌握新知識。\n\n"
-  "我認為督察需要帶頭學習，"
-  "因為部門嘅工作要求會隨時間變化。",
-  ["你最近學咗咩新技能？", "你點知自己嘅學習方法有效？", "如果工作太忙點維持學習？"],
-  "工作反思 → 外部意見 → 系統學習 → 督察角色",
-  "", ""),
-
-q("personal",
-  "請說明一次你喺資源不足嘅情況下完成任務嘅經歷。",
-  "長官，我曾經喺［真實情境］面對［資源限制］，"
-  "例如時間、人手或預算不足。\n\n"
-  "我首先確認任務嘅核心要求，"
-  "分清必須完成同可以簡化嘅部分。\n\n"
-  "然後我重新分配資源，"
-  "並向［相關人士］解釋調整原因。\n\n"
-  "最後［結果］。\n\n"
-  "呢次經歷令我明白，"
-  "資源不足唔代表質素一定下降，"
-  "關鍵係優先次序同透明溝通。\n\n"
-  "我認為督察經常需要喺限制下作決定，"
-  "呢種思維有實際價值。",
-  ["你試過因為資源不足而失敗嗎？", "點說服他人接受簡化方案？", "督察點樣喺人手不足時維持士氣？"],
-  "限制 → 核心要求 → 重新分配 → 溝通 → 結果 → 督察應用",
-  "", ""),
-
-# ── SITUATION (新增 22 题) ─────────────────────────────────
-
-q("situation",
-  "你發現一名下屬經常遲到，但佢嘅工作表現好好。你會點處理？",
-  "長官，我會分開處理表現同紀律兩件事。\n\n"
-  "工作表現好值得肯定，"
-  "但準時出勤係基本紀律要求，"
-  "唔可以因為表現好就忽略。\n\n"
-  "我會私下同佢了解遲到原因。\n"
-  "如果係交通、家庭或健康問題，"
-  "我會睇下有冇可行嘅支援或調整空間。\n\n"
-  "如果冇合理原因，"
-  "我會清楚說明出勤要求同團隊影響，"
-  "並訂明改善期限。\n\n"
-  "之後我會記錄同跟進。\n\n"
-  "如果情況持續，"
-  "我會按管理程序處理，"
-  "確保對其他準時同事公平。",
-  ["如果佢話因為工作太累呢？", "其他同事投訴點算？", "你點避免打擊佢嘅積極性？"],
-  "分開處理 → 了解原因 → 支援或要求 → 跟進 → 公平",
-  "", ""),
-
-q("situation",
-  "兩名下屬就工作分配問題發生激烈爭執，你會點處理？",
-  "長官，我會先分開雙方，"
-  "確保工作場所秩序同安全。\n\n"
-  "然後分別了解各自嘅說法，"
-  "並核對工作分配紀錄。\n\n"
-  "如果爭執源於分配唔清晰，"
-  "我會重新訂明各人責任同完成標準。\n\n"
-  "如果涉及態度或溝通問題，"
-  "我會指出具體行為對團隊嘅影響，"
-  "並要求雙方保持專業。\n\n"
-  "我唔會強迫雙方「和好」，"
-  "但會要求佢哋能夠合作完成工作。\n\n"
-  "之後我會觀察一段時間，"
-  "如果持續影響運作，"
-  "會按程序跟進。",
-  ["如果其中一方係你信任嘅人呢？", "如果爭執涉及歧視言論呢？", "你點重建團隊氣氛？"],
-  "分開 → 分別了解 → 核對 → 清晰化 → 專業要求 → 跟進",
-  "", ""),
-
-q("situation",
-  "你嘅團隊有人泄露咗內部工作安排俾外部人士，你會點做？",
-  "長官，我會先確認泄露嘅內容、"
-  "影響範圍同可能嘅來源。\n\n"
-  "如果涉及敏感資料或可能影響執法，"
-  "我會即時向上級匯報，"
-  "並按程序保存相關紀錄。\n\n"
-  "我唔會未經調查就指控任何同事。\n\n"
-  "同時，我會提醒團隊保密要求，"
-  "但唔會披露調查細節。\n\n"
-  "如果上級決定進行正式調查，"
-  "我會配合。\n\n"
-  "事後我會檢視團隊嘅資料處理流程，"
-  "例如文件存放、通訊方式同權限設定，"
-  "減少同類風險。",
-  ["如果泄露嘅係你信任嘅下屬呢？", "如果外界已經報道咗呢？", "點樣唔令團隊互相猜疑？"],
-  "確認事實 → 匯報 → 不預判 → 提醒 → 配合調查 → 流程檢討",
-  "", ""),
-
-q("situation",
-  "一名市民喺海關辦公室情緒激動，大聲投訴，你會點處理？",
-  "長官，我會先確保現場安全同秩序。\n\n"
-  "如果對方情緒激動但冇暴力行為，"
-  "我會以平靜態度邀請佢到一個較安靜嘅地方，"
-  "並表示願意聆聽。\n\n"
-  "我會先讓對方講完，"
-  "唔會中途打斷或即時反駁。\n\n"
-  "然後我會確認佢嘅具體訴求，"
-  "並解釋海關可以處理嘅範圍同程序。\n\n"
-  "如果涉及其他部門，"
-  "我會協助轉介。\n\n"
-  "如果對方出現暴力或威脅行為，"
-  "我會按安全程序處理並尋求支援。",
-  ["如果對方拒絕冷靜呢？", "如果佢開始錄影呢？", "你點保護其他同事？"],
-  "安全 → 平靜態度 → 聆聽 → 確認訴求 → 解釋範圍 → 安全程序",
-  "", ""),
-
-q("situation",
-  "你發現下屬喺社交媒體發表咗可能影響部門形象嘅言論，你會點做？",
-  "長官，我會先確認言論嘅具體內容同公開程度。\n\n"
-  "如果言論涉及泄露內部資料、"
-  "歧視或明顯不當內容，"
-  "我會向上級匯報，"
-  "並按程序處理。\n\n"
-  "如果言論只係個人意見但可能引起誤解，"
-  "我會私下提醒下屬注意公務員身份嘅公開言論要求。\n\n"
-  "我唔會要求佢刪除言論作為掩飾，"
-  "而係了解原因同提醒可能後果。\n\n"
-  "同時我會檢視團隊有冇需要澄清嘅地方。",
-  ["如果言論係針對你嘅管理呢？", "如果已經被傳媒報道呢？", "公務員私人言論嘅界線係咩？"],
-  "確認內容 → 分級處理 → 匯報或提醒 → 不掩飾 → 檢視需要",
-  "", ""),
-
-q("situation",
-  "你被指派處理一宗涉及你認識嘅人嘅個案，你會點做？",
-  "長官，我會即時申報利益衝突。\n\n"
-  "即使我認為自己可以公平處理，"
-  "但外界可能質疑，"
-  "而且個人關係可能影響判斷。\n\n"
-  "我會向上級說明情況，"
-  "並請求安排其他人處理或調整我嘅角色。\n\n"
-  "如果上級決定我仍然可以參與部分工作，"
-  "我會嚴格遵守任何附加條件，"
-  "並確保所有決定有紀錄依據。\n\n"
-  "我認為避免利益衝突唔係不信任自己，"
-  "而係維護程序公正同部門信譽。",
-  ["如果上級話冇問題呢？", "如果只係好疏遠嘅認識呢？", "你點判斷幾時需要申報？"],
-  "即時申報 → 理由 → 請求調整 → 遵守條件 → 程序公正",
-  "", ""),
-
-q("situation",
-  "團隊中有人經常將自己嘅工作推俾其他人，你會點處理？",
-  "長官，我會先確認事實。\n\n"
-  "我會檢視工作分配紀錄同實際完成情況，"
-  "了解係分工唔清晰，"
-  "定係有人刻意逃避責任。\n\n"
-  "如果係分工問題，"
-  "我會重新明確各人責任。\n\n"
-  "如果係個人行為，"
-  "我會私下同該同事討論，"
-  "指出具體事例同團隊影響，"
-  "並要求改善。\n\n"
-  "同時我會關注其他同事嘅負擔，"
-  "避免佢哋因為唔出聲而持續承受額外工作。\n\n"
-  "如果情況持續，"
-  "我會按管理程序跟進。",
-  ["如果佢話自己唔識做呢？", "其他同事唔敢投訴點算？", "你點避免自己變成微管理？"],
-  "確認事實 → 分清原因 → 明確責任 → 私下討論 → 關注團隊 → 程序跟進",
-  "", ""),
-
-q("situation",
-  "你發現一項沿用多年嘅工作程序可能已經過時，但同事都習慣咗。你會點做？",
-  "長官，我會先了解程序嘅原意同實際運作。\n\n"
-  "我會記錄現時程序造成嘅具體問題，"
-  "例如時間、錯誤率或使用者不便。\n\n"
-  "然後我會提出改善建議，"
-  "但唔會假設新方法一定更好。\n\n"
-  "我會搵機會試行，"
-  "並收集同事嘅實際經驗。\n\n"
-  "如果試行結果正面，"
-  "我會按程序建議正式檢討。\n\n"
-  "如果同事反對，"
-  "我會了解佢哋嘅顧慮，"
-  "因為習慣背後可能有用戶未留意嘅理由。",
-  ["如果試行失敗呢？", "點說服唔想改變嘅資深同事？", "你點判斷改變係咪值得？"],
-  "了解原意 → 記錄問題 → 建議 → 試行 → 收集意見 → 正式檢討",
-  "", ""),
-
-q("situation",
-  "你嘅下屬同你嘅上級有私人過節，下屬向你抱怨。你會點處理？",
-  "長官，我會先聆聽下屬嘅說法，"
-  "但唔會介入私人過節。\n\n"
-  "我會區分問題係私人關係定係工作安排。\n"
-  "如果係工作安排問題，"
-  "我會根據實際工作要求處理。\n\n"
-  "如果係私人過節，"
-  "我會提醒下屬工作場合需要保持專業，"
-  "並唔會因為私人關係而偏袒任何一方。\n\n"
-  "我唔會將下屬嘅抱怨直接轉述俾上級，"
-  "除非涉及工作權益或紀律問題。\n\n"
-  "我認為督察需要喺上下級之間保持中立同專業。",
-  ["如果上級確實針對佢呢？", "如果下屬要求你選邊站呢？", "你點保護下屬嘅合理權益？"],
-  "聆聽 → 區分 → 工作要求 → 專業提醒 → 中立 → 權益界線",
-  "", ""),
-
-q("situation",
-  "海關熱線接到大量重複投訴，但每宗都涉及唔同商戶。你會點處理？",
-  "長官，我會先分析投訴嘅共通點。\n\n"
-  "如果重複嘅係同一類手法，"
-  "例如某種不良營商行為，"
-  "我會整理資料，"
-  "協助識別是否需要針對性行動或宣傳教育。\n\n"
-  "如果每宗個案獨立，"
-  "我會確保每宗投訴都按程序記錄同轉介，"
-  "唔會因為數量多而忽略個別差異。\n\n"
-  "我亦會留意熱線同事嘅工作量，"
-  "必要時調整資源或提供支援。\n\n"
-  "同時，我會透過合適渠道向公眾發布共通資訊，"
-  "減少重複查詢。",
-  ["如果投訴涉及同一個集團呢？", "點樣唔令市民覺得被敷衍？", "你點衡量宣傳教育嘅成效？"],
-  "分析共通 → 分類處理 → 個別記錄 → 資源調整 → 公眾資訊",
-  "", ""),
-
-q("situation",
-  "你發現一名同事經常喺工作時間處理私人事務，你會點做？",
-  "長官，我會先觀察一段時間，"
-  "確認情況嘅頻率同影響。\n\n"
-  "如果只係偶爾短時間，"
-  "例如接聽緊急電話，"
-  "我未必需要介入。\n\n"
-  "但如果情況持續並影響工作，"
-  "我會私下提醒對方，"
-  "指出具體觀察同工作要求。\n\n"
-  "我唔會一開始就向上級匯報，"
-  "除非涉及嚴重問題或對方拒絕改善。\n\n"
-  "如果對方有困難，"
-  "我會了解係咪需要支援。\n\n"
-  "我認為管理需要兼顧工作要求同對同事嘅理解。",
-  ["如果佢係你朋友呢？", "如果影響到其他人嘅工作量呢？", "幾時應該升級處理？"],
-  "觀察 → 判斷影響 → 私下提醒 → 支援或要求 → 升級界線",
-  "", ""),
-
-q("situation",
-  "一名市民要求你提供一啲你無權限處理嘅資料，並表示「之前有人都係咁俾我」。你會點回應？",
-  "長官，我會禮貌咁說明我嘅職權範圍。\n\n"
-  "我唔會因為對方話「之前有人咁做」"
-  "就假設自己有權限。\n\n"
-  "我會解釋邊部分我可以協助，"
-  "邊部分需要透過正式渠道申請或由其他部門處理。\n\n"
-  "如果對方堅持，"
-  "我會建議佢提出書面查詢或投訴，"
-  "讓部門正式回覆。\n\n"
-  "我唔會評論「之前有人」嘅做法是否正確，"
-  "而係專注於現行程序同我嘅權限。",
-  ["如果對方話要投訴你呢？", "如果之前確實有人違規呢？", "你點拒絕而唔令對方覺得被刁難？"],
-  "說明職權 → 不假設 → 解釋可協助範圍 → 正式渠道 → 專注程序",
-  "", ""),
-
-q("situation",
-  "你嘅團隊需要喺短時間內完成一項臨時任務，但有人表示唔願意加班。你會點處理？",
-  "長官，我會先了解唔願意加班嘅原因。\n\n"
-  "如果係家庭、健康或其他合理困難，"
-  "我會睇下有冇調整空間，"
-  "例如重新分配工作或調整時段。\n\n"
-  "如果只係意願問題，"
-  "我會說明任務嘅緊急性同團隊影響，"
-  "並請求佢考慮。\n\n"
-  "我唔會強迫，"
-  "但會確保願意加班嘅同事唔會因為其他人唔參與而承受不合理負擔。\n\n"
-  "如果最終人手不足，"
-  "我會向上級反映實際限制。\n\n"
-  "我認為督察需要兼顧任務要求同同事嘅實際情況。",
-  ["如果任務涉及緊急執法呢？", "如果唔願意加班嘅同事平時表現好好呢？", "你點避免團隊分化？"],
-  "了解原因 → 調整空間 → 說明影響 → 保護願意者 → 反映限制",
-  "", ""),
-
-q("situation",
-  "你發現下屬之間流傳一些關於你嘅不實傳言，你會點處理？",
-  "長官，我會先判斷傳言嘅性質同影響。\n\n"
-  "如果只係無傷大雅嘅閒聊，"
-  "我可能唔需要直接回應，"
-  "而係繼續以一致嘅表現建立信任。\n\n"
-  "如果傳言影響團隊運作或涉及嚴重指控，"
-  "我會喺合適場合澄清事實，"
-  "但唔會逐個同事追問來源。\n\n"
-  "如果傳言涉及歧視、騷擾或誠信問題，"
-  "我會按程序處理。\n\n"
-  "我認為督察需要能夠承受一定嘅誤解，"
-  "但同時唔可以放任不實資訊破壞團隊信任。",
-  ["你試過被下屬誤解嗎？", "如果傳言係真嘅一部分呢？", "你點區分閒聊同惡意散播？"],
-  "判斷性質 → 分級回應 → 澄清或程序 → 承受誤解 → 維護信任",
-  "", ""),
-
-q("situation",
-  "你被要求執行一項你個人唔認同嘅政策，你會點做？",
-  "長官，我會先確保自己清楚理解政策嘅內容同理由。\n\n"
-  "如果只係我個人偏好唔同，"
-  "我會按要求執行，"
-  "因為公務員需要服從合法政策。\n\n"
-  "但如果我發現政策執行上有明顯問題，"
-  "例如同現行法例衝突或造成不合理後果，"
-  "我會透過適當渠道向上級反映，"
-  "並提供具體事例。\n\n"
-  "喺政策未改變之前，"
-  "我仍然會專業咁執行，"
-  "唔會因為個人唔認同而消極對待。\n\n"
-  "我認為督察需要區分個人意見同專業責任。",
-  ["如果政策涉及道德爭議呢？", "你試過反映意見但冇改變嗎？", "點樣唔令下屬覺得你唔支持政策？"],
-  "理解政策 → 服從合法要求 → 適當渠道反映 → 專業執行 → 區分個人與責任",
-  "", ""),
-
-q("situation",
-  "你發現一名下屬嘅工作錯誤可能導致市民損失，但錯誤係你之前批准嘅。你會點做？",
-  "長官，我會即時處理市民可能損失嘅問題，"
-  "優先確保影響受到控制。\n\n"
-  "然後我會向上級如實報告，"
-  "包括我批准嘅部分。\n\n"
-  "我唔會將責任全部推俾下屬，"
-  "因為批准係我嘅決定。\n\n"
-  "同時我會同下屬檢視錯誤原因，"
-  "了解係程序問題、溝通問題定係判斷問題，"
-  "並提出改善。\n\n"
-  "我認為督察需要承擔自己嘅決定，"
-  "即使後果唔理想。",
-  ["如果下屬隱瞞咗部分資訊呢？", "市民已經受損點補救？", "你點避免類似錯誤？"],
-  "控制影響 → 如實報告 → 承擔批准責任 → 檢視原因 → 改善",
-  "", ""),
-
-q("situation",
-  "你嘅團隊有人提出一個你認為不可行嘅建議，但佢好堅持。你會點處理？",
-  "長官，我會先讓對方完整說明建議同理由。\n\n"
-  "然後我會指出我認為不可行嘅具體原因，"
-  "例如資源、時間、法規或風險。\n\n"
-  "我唔會只講「唔得」，"
-  "而係會問對方有冇考慮某啲限制，"
-  "或者建議佢修改方案。\n\n"
-  "如果對方仍然堅持，"
-  "我會建議進行小規模試行或收集更多資料，"
-  "讓事實決定。\n\n"
-  "如果最終決定唔採用，"
-  "我會清楚解釋原因，"
-  "並肯定對方提出建議嘅積極性。",
-  ["如果對方越級上報呢？", "如果建議其實有你睇唔到嘅好處呢？", "你點鼓勵團隊繼續提意見？"],
-  "聆聽 → 具體原因 → 對話 → 試行或資料 → 清楚解釋 → 肯定積極性",
-  "", ""),
-
-q("situation",
-  "你發現有同事喺工作場所飲酒後返回崗位，你會點做？",
-  "長官，我會即時處理安全風險。\n\n"
-  "如果同事明顯受酒精影響，"
-  "我會確保佢唔會繼續執行可能涉及安全或執法嘅工作，"
-  "並通知上級。\n\n"
-  "我唔會自行判斷佢是否適合繼續工作，"
-  "而係按程序交由合適人員評估。\n\n"
-  "同時我會留意對方是否需要醫療協助。\n\n"
-  "事後我會按程序記錄同配合跟進。\n\n"
-  "我認為工作場所安全同紀律唔可以妥協，"
-  "但處理方式需要專業同尊重。",
-  ["如果佢係你朋友呢？", "如果佢話只係飲咗少少呢？", "你點保護其他同事？"],
-  "即時安全 → 停止相關工作 → 通知上級 → 醫療考慮 → 記錄配合",
-  "", ""),
-
-q("situation",
-  "你收到匿名投訴，指你嘅團隊有人歧視某類市民。你會點處理？",
-  "長官，我會認真對待投訴，"
-  "但唔會未經調查就認定任何人違規。\n\n"
-  "我會先了解投訴嘅具體內容，"
-  "包括所指嘅行為、時間、對象同頻率。\n\n"
-  "如果投訴涉及嚴重指控，"
-  "我會向上級匯報並按程序處理。\n\n"
-  "同時我會提醒團隊專業操守要求，"
-  "但唔會披露投訴細節或指控任何人。\n\n"
-  "如果調查發現問題屬實，"
-  "我會按要求跟進改善。\n\n"
-  "如果投訴不實，"
-  "我也會檢視有冇制度上需要澄清嘅地方。",
-  ["如果投訴針對你信任嘅下屬呢？", "如果團隊因此氣氛緊張呢？", "點樣保護投訴人同被投訴人？"],
-  "認真對待 → 了解具體 → 匯報程序 → 提醒操守 → 跟進 → 制度檢視",
-  "", ""),
-
-q("situation",
-  "你嘅團隊需要執行一項不受市民歡迎嘅檢查行動，有市民開始圍觀同起哄。你會點做？",
-  "長官，我會優先確保現場安全同秩序。\n\n"
-  "我會指示團隊保持冷靜，"
-  "繼續按程序執行工作，"
-  "但避免同市民發生不必要嘅言語衝突。\n\n"
-  "如果圍觀影響行動，"
-  "我會安排同事設置適當範圍，"
-  "並向上級報告現場情況。\n\n"
-  "如果有市民提出問題，"
-  "我會安排指定同事以簡潔方式解釋行動依據，"
-  "但唔會披露個別個案細節。\n\n"
-  "如果出現暴力或威脅，"
-  "我會按安全程序處理。",
-  ["如果市民開始錄影呢？", "如果團隊有人情緒受影響呢？", "你點決定幾時需要撤退？"],
-  "安全秩序 → 冷靜執行 → 設置範圍 → 報告 → 簡潔解釋 → 安全程序",
-  "", ""),
-
-q("situation",
-  "你發現自己嘅決定係錯誤嘅，但已經向團隊宣布咗。你會點做？",
-  "長官，我會盡快更正。\n\n"
-  "我會向團隊清楚說明之前嘅決定有誤，"
-  "並解釋更正後嘅安排同原因。\n\n"
-  "我唔會因為擔心影響威信而拖延或掩飾，"
-  "因為錯誤嘅決定持續越久，"
-  "影響越大。\n\n"
-  "同時我會承擔責任，"
-  "唔會將錯誤歸咎於其他人或資訊不足。\n\n"
-  "事後我會檢視自己嘅決策過程，"
-  "了解邊個環節可以改善。\n\n"
-  "我認為承認錯誤唔會削弱領導，"
-  "反而建立可信度。",
-  ["你試過因為認錯而被輕視嗎？", "如果更正會造成混亂呢？", "你點避免倉促決定？"],
-  "盡快更正 → 說明原因 → 不掩飾 → 承擔 → 檢視過程 → 可信度",
-  "", ""),
-
-q("situation",
-  "你嘅下屬要求你為佢嘅錯誤保密，唔好向上級報告。你會點做？",
-  "長官，我會視乎錯誤嘅性質同後果。\n\n"
-  "如果係輕微且已經糾正嘅問題，"
-  "而部門程序容許喺管理層面處理，"
-  "我可能會喺適當範圍內處理，"
-  "但唔會承諾完全保密。\n\n"
-  "如果錯誤涉及市民權益、"
-  "執法公正、安全或嚴重紀律問題，"
-  "我必須按程序報告，"
-  "唔可以因為私人關係而隱瞞。\n\n"
-  "我會向對方解釋點解我需要報告，"
-  "並確保報告內容準確同公平。\n\n"
-  "我認為督察嘅責任包括維護制度嘅完整性。",
-  ["如果對方係你最好嘅朋友呢？", "如果錯誤只係一時疏忽呢？", "你點樣喺報告同時支持對方？"],
-  "視乎性質 → 輕微管理處理 → 嚴重必須報告 → 解釋 → 準確公平",
-  "", ""),
-
-# ── DEPARTMENT (新增 20 题) ─────────────────────────────────
-
-q("department",
-  "香港海關點樣監管金錢服務經營者？",
-  "長官，海關負責監管金錢服務經營者，"
-  "包括匯款代理同貨幣兌換商。\n\n"
-  "監管工作包括發牌、"
-  "檢查經營者是否符合法定要求，"
-  "以及打擊無牌經營。\n\n"
-  "我認為呢項工作同打擊洗錢及恐怖分子資金籌集密切相關，"
-  "因為金錢服務可能被利用作資金轉移渠道。\n\n"
-  "對市民而言，"
-  "使用持牌經營者亦有一定保障。\n\n"
-  "如果成為督察，"
-  "我會確保團隊理解監管要求背後嘅目的，"
-  "而唔係只係檢查文件。",
-  ["無牌經營有咩風險？", "點樣識別可疑交易？", "海關點樣向市民宣傳使用持牌經營者？"],
-  "職責範圍 → 發牌檢查 → 打擊無牌 → 洗錢風險 → 市民保障",
-  "", ""),
-
-q("department",
-  "咩係貴金屬及寶石交易商監管制度？",
-  "長官，香港海關負責監管貴金屬及寶石交易商，"
-  "相關制度涉及打擊洗錢及恐怖分子資金籌集。\n\n"
-  "制度要求符合指明交易嘅交易商註冊，"
-  "並遵守客戶盡職審查同紀錄保存等要求。\n\n"
-  "呢項監管嘅背景係貴金屬同寶石具有高價值同易攜帶嘅特點，"
-  "可能被利用作洗錢工具。\n\n"
-  "我認為海關透過監管維護香港珠寶貿易嘅信譽，"
-  "同時支持整體反洗錢工作。",
-  ["點解珠寶業需要特別監管？", "註冊同發牌有咩分別？", "中小型交易商面對咩困難？"],
-  "制度目的 → 要求 → 風險背景 → 香港利益",
-  "", ""),
-
-q("department",
-  "海關點樣打擊洗錢及恐怖分子資金籌集？",
-  "長官，海關喺打擊洗錢方面嘅角色主要透過監管特定行業實現。\n\n"
-  "包括監管金錢服務經營者同貴金屬及寶石交易商，"
-  "要求佢哋進行客戶盡職審查同保存紀錄。\n\n"
-  "海關亦會與其他執法部門合作，"
-  "處理可疑交易報告同相關調查。\n\n"
-  "我認為前線督察需要理解，"
-  "合規檢查唔只係行政工作，"
-  "而係整體反洗錢體系嘅一部分。",
-  ["海關同聯合財富情報組有咩分別？", "點樣平衡監管同業界便利？", "前線點識別可疑情況？"],
-  "角色定位 → 監管行業 → 部門合作 → 督察理解",
-  "", ""),
-
-q("department",
-  "香港海關點樣處理應課稅品嘅「以罰款代替檢控」？",
-  "長官，根據《應課稅品條例》，"
-  "海關關長或獲授權人員有法定酌情權，"
-  "可就特定輕微違例個案收取罰款及應繳稅款，"
-  "以代替正式檢控。\n\n"
-  "呢個安排適用於例如入境旅客攜帶超額免稅煙酒而未申報嘅情況。\n\n"
-  "我認為酌情權嘅行使需要一致同透明，"
-  "唔可以隨意決定。\n\n"
-  "督察需要確保下屬明白何時適用、"
-  "程序要求同紀錄責任。",
-  ["點決定幾時用酌情權？", "以罰款代替檢控會唔會令人覺得執法鬆懈？", "督察點確保下屬一致行使酌情權？"],
-  "法律依據 → 適用情況 → 一致性要求 → 督察監督角色",
-  "Compounding of Offences 概念參考",
-  ""),
-
-q("department",
-  "海關點樣保障消費者喺網購中嘅權益？",
-  "長官，海關可以從執法同教育兩方面保障網購消費者。\n\n"
-  "執法方面，"
-  "《商品說明條例》涵蓋網上交易中嘅虛假商品說明、"
-  "誤導性遺漏等不良營商手法。\n\n"
-  "海關會根據投訴同情報跟進懷疑違規個案。\n\n"
-  "教育方面，"
-  "海關提醒消費者保留交易紀錄、"
-  "留意賣家身份同條款，"
-  "並光顧信譽良好嘅商戶。\n\n"
-  "我認為網購涉及跨境元素，"
-  "消費者需要特別注意賣家所在地同適用法律。",
-  ["跨境網購點監管？", "平台有咩責任？", "點樣令消費者知道舉報渠道？"],
-  "執法依據 → 投訴跟進 → 消費者教育 → 跨境限制",
-  "", ""),
-
-q("department",
-  "咩係「快速行動隊」？",
-  "長官，海關設有快速行動隊處理短期留港旅客嘅緊急投訴，"
-  "特別係涉及不良營商手法嘅個案。\n\n"
-  "行動隊會即時轉介個案俾調查人員作優先處理。\n\n"
-  "我認為呢個安排嘅價值，"
-  "係針對旅客停留時間短嘅特點，"
-  "避免投訴因為程序需時而無法跟進。\n\n"
-  "督察需要確保團隊了解轉介標準同紀錄要求，"
-  "令行動隊同調查人員之間嘅衔接順暢。",
-  ["點決定邊啲個案優先？", "如果投訴唔成立呢？", "行動隊同一般調查有咩分別？"],
-  "功能 → 旅客特殊性 → 轉介機制 → 督察協調角色",
-  "", ""),
-
-q("department",
-  "海關點樣向業界推廣合規？",
-  "長官，我認為合規推廣可以分為事前同事後兩部分。\n\n"
-  "事前方面，"
-  "海關可以透過研討會、指引、"
-  "現場諮詢同網上資訊，"
-  "協助業界了解要求。\n\n"
-  "事後方面，"
-  "當發現常見問題，"
-  "海關可以發布針對性提醒，"
-  "減少同類違規重複出現。\n\n"
-  "例如喺珠寶展設立服務櫃枱，"
-  "就係事前推廣嘅例子。\n\n"
-  "我認為督察可以透過前線經驗，"
-  "反映業界常見困難，"
-  "協助改善推廣內容。",
-  ["合規推廣會唔會削弱執法？", "點衡量推廣成效？", "中小企點樣先願意參與？"],
-  "事前推廣 → 事後提醒 → 例子 → 督察貢獻",
-  "", ""),
-
-q("department",
-  "海關點樣處理瀕危物種走私？",
-  "長官，海關根據《保護瀕危動植物物種條例》"
-  "管制瀕危物種嘅進出口。\n\n"
-  "前線工作包括檢查旅客行李同貨物，"
-  "識別懷疑受管制物種。\n\n"
-  "當發現懷疑個案，"
-  "海關會檢取相關物品，"
-  "並轉交漁農自然護理署跟進。\n\n"
-  "我認為海關嘅角色係邊境把關，"
-  "而跨部門合作同公眾教育同樣重要。\n\n"
-  "督察需要確保團隊了解常見嘅瀕危物種品種同偽裝方式。",
-  ["點樣識別偽裝嘅瀕危物種？", "網購渠道點監管？", "點樣同漁護署協作？"],
-  "法律依據 → 前線檢查 → 轉介漁護署 → 跨部門 → 督察培訓角色",
-  "", ""),
-
-q("department",
-  "海關點樣處理非法進口動物？",
-  "長官，非法進口動物可能涉及《狂犬病規例》等法例。\n\n"
-  "海關喺口岸檢查旅客行李同貨物，"
-  "截查懷疑非法進口嘅動物。\n\n"
-  "發現個案後，"
-  "海關會拘捕相關人士，"
-  "並將動物轉交漁農自然護理署跟進。\n\n"
-  "我認為呢類案件涉及動物福利同公共衛生風險，"
-  "督察需要確保團隊謹慎處理動物，"
-  "同時按程序保存證據。",
-  ["點樣處理動物嘅安全？", "如果動物有病徵呢？", "點樣向旅客解釋規定？"],
-  "法例 → 口岸檢查 → 拘捕轉介 → 動物福利公共衛生 → 督察要求",
-  "", ""),
-
-q("department",
-  "海關點樣參與國際海關組織嘅工作？",
-  "長官，香港海關係世界海關組織嘅成員，"
-  "亦參與亞太經濟合作組織嘅相關事務。\n\n"
-  "香港海關於2024年獲選出任世界海關組織亞太區副主席，"
-  "並於2026年成功連任。\n\n"
-  "參與國際組織嘅工作包括協調區域合作、"
-  "交流最佳做法同推動貿易便利。\n\n"
-  "我認為呢啲工作有助香港維持國際商貿中心地位，"
-  "亦令部門人員接觸到不同海關嘅經驗。",
-  ["副主席角色有咩實際工作？", "國際合作對前線有咩幫助？", "點樣將國際經驗帶回本地？"],
-  "組織成員 → 領導角色 → 工作內容 → 香港利益",
-  "香港海關各地海關合作頁面",
-  ""),
-
-q("department",
-  "海關點樣利用科技改善服務？",
-  "長官，海關運用科技嘅例子包括電子文件驗證平台同影像分析系統。\n\n"
-  "電子服務可以減少業界重複提交資料，"
-  "影像分析可以協助前線識別可疑情況。\n\n"
-  "我認為科技嘅價值在於提升效率同準確性，"
-  "但唔可以取代人員嘅判斷同問責。\n\n"
-  "督察需要確保團隊懂得使用科技工具，"
-  "同時理解其限制同資料保障要求。",
-  ["科技故障點算？", "點樣保障個人資料？", "前線點反映科技工具嘅問題？"],
-  "科技例子 → 效益 → 限制 → 督察角色",
-  "", ""),
-
-q("department",
-  "咩係「慧盾」同「ValidAP」？",
-  "長官，根據香港海關資料，"
-  "「慧盾」係影像分析系統，"
-  "協助前線分析影像資料。\n\n"
-  "「ValidAP」係電子文件驗證平台，"
-  "用於驗證相關文件嘅真確性。\n\n"
-  "我認為呢兩項工具反映海關推動智慧海關嘅方向，"
-  "即利用科技提升查驗效率同可靠性。\n\n"
-  "督察需要了解呢啲工具嘅用途同限制，"
-  "並確保團隊正確使用。",
-  ["呢啲工具取代咗咩人手工作？", "驗證失敗點處理？", "點樣防止系統被濫用？"],
-  "工具功能 → 智慧海關方向 → 督察理解",
-  "香港海關智慧海關會議新聞公報",
-  ""),
-
-q("department",
-  "海關點樣處理貿易單一窗口嘅用戶支援？",
-  "長官，貿易單一窗口係電子平台，"
-  "讓業界提交貿易文件。\n\n"
-  "用戶支援可以包括指引、常見問題、"
-  "技術協助同培訓。\n\n"
-  "我認為支援嘅重點係令不同規模嘅企業都能使用，"
-  "特別係資源較少嘅中小企。\n\n"
-  "督察可以透過前線接觸使用者，"
-  "反映平台嘅實際問題同改善建議。",
-  ["中小企最常遇到咩困難？", "點樣支援唔熟悉科技嘅用戶？", "平台故障時點維持服務？"],
-  "平台功能 → 支援範圍 → 中小企需要 → 督察反饋角色",
-  "", ""),
-
-q("department",
-  "海關點樣處理跨境電商帶嚟嘅執法挑戰？",
-  "長官，跨境電商涉及大量小包裹，"
-  "對海關嘅風險管理同查驗能力帶來挑戰。\n\n"
-  "我認為海關需要以風險為本，"
-  "結合情報同數據分析，"
-  "識別高風險貨物，"
-  "同時便利低風險貿易。\n\n"
-  "平台亦可以提供可辨識資料，"
-  "協助海關區分正常交易同可疑活動。\n\n"
-  "督察需要理解呢種平衡，"
-  "避免一刀切嘅執法思維。",
-  ["點樣決定邊啲包裹查驗？", "平台責任同海關責任點分工？", "低價值貨物點監管？"],
-  "挑戰 → 風險為本 → 平台資料 → 平衡思維 → 督察格局",
-  "跨境電商風險管理討論",
-  ""),
-
-q("department",
-  "海關點樣保障知識產權喺網上市場嘅執法？",
-  "長官，網上市場嘅知識產權執法涉及監察、"
-  "投訴處理同與平台合作。\n\n"
-  "海關可以根據情報同投訴，"
-  "跟進懷疑侵權活動。\n\n"
-  "與平台合作可以包括要求提供資料、"
-  "移除侵權內容或協助調查。\n\n"
-  "我認為督察需要了解網上執法嘅限制，"
-  "例如跨境因素同匿名賣家，"
-  "並確保團隊按程序收集證據。",
-  ["平台唔合作點算？", "網上證據點保存？", "點樣向消費者宣傳正版意識？"],
-  "執法範圍 → 情報投訴 → 平台合作 → 限制 → 督察證據要求",
-  "", ""),
-
-q("department",
-  "海關點樣處理涉及未成年人嘅執法個案？",
-  "長官，處理涉及未成年人嘅個案需要特別謹慎。\n\n"
-  "海關會注意保障未成年人嘅私隱同權益，"
-  "並按適用程序通知適當人士。\n\n"
-  "溝通方式需要適齡，"
-  "避免令未成年人感到過度壓力或不必要嘅標籤。\n\n"
-  "我認為督察需要確保團隊了解相關程序要求，"
-  "並喺執法同時考慮長遠影響。",
-  ["幾時需要通知家長？", "未成年人有冇緘默權？", "點樣避免校園標籤效應？"],
-  "特別謹慎 → 私隱權益 → 程序通知 → 適齡溝通 → 督察監督",
-  "", ""),
-
-q("department",
-  "海關點樣處理涉及精神健康狀況人士嘅個案？",
-  "長官，處理涉及精神健康狀況人士嘅個案，"
-  "需要兼顧執法程序同當事人嘅實際需要。\n\n"
-  "前線人員應該保持冷靜，"
-  "避免刺激對方，"
-  "並在適當時候尋求醫療或專業支援。\n\n"
-  "海關亦需要按程序記錄同轉介。\n\n"
-  "我認為督察需要確保團隊知道幾時應該優先處理安全同醫療需要，"
-  "而唔係只顧程序。",
-  ["點判斷對方有精神健康狀況？", "如果對方拒絕合作呢？", "點樣保障其他在場人士安全？"],
-  "兼顧執法與需要 → 冷靜 → 尋求支援 → 記錄轉介 → 督察判斷",
-  "", ""),
-
-q("department",
-  "海關點樣處理傳媒查詢？",
-  "長官，傳媒查詢需要按部門既定程序處理。\n\n"
-  "前線人員通常唔應該自行回應，"
-  "而係轉交指定發言人或新聞組。\n\n"
-  "如果涉及正在調查嘅個案，"
-  "更加需要避免披露影響調查或侵犯私隱嘅資料。\n\n"
-  "我認為督察需要確保團隊清楚傳媒應對界線，"
-  "並喺需要時協助提供準確事實。",
-  ["如果傳媒已經拍到片段呢？", "點樣回應唔准確嘅報道？", "前線人員可以講咩？"],
-  "既定程序 → 轉交發言人 → 調查保密 → 私隱 → 督察提醒角色",
-  "", ""),
-
-q("department",
-  "海關點樣處理市民嘅表揚或感謝？",
-  "長官，市民表揚可以係對團隊嘅正面反饋，"
-  "但需要按部門程序處理。\n\n"
-  "如果表揚涉及禮物或金錢，"
-  "必須拒絕並按利益申報要求處理。\n\n"
-  "如果只係口頭或書面感謝，"
-  "可以按程序記錄或轉達。\n\n"
-  "我認為督察需要確保團隊明白，"
-  "接受表揚唔等於可以接受利益，"
-  "界線需要清晰。",
-  ["表揚信應唔應該公開？", "如果市民堅持送禮呢？", "點樣用表揚鼓勵團隊？"],
-  "正面反饋 → 程序處理 → 禮物拒絕 → 界線清晰",
-  "", ""),
-
-q("department",
-  "海關點樣確保前線人員嘅安全？",
-  "長官，前線安全涉及裝備、培訓、程序同風險評估。\n\n"
-  "海關會提供必要裝備同訓練，"
-  "並訂明不同情況嘅安全程序。\n\n"
-  "督察嘅角色係確保團隊了解程序、"
-  "唔會因為趕時間或習慣而忽略安全步驟。\n\n"
-  "我認為安全唔係阻止執法，"
-  "而係令執法可以持續同專業咁進行。",
-  ["如果安全程序影響效率呢？", "點樣鼓勵人員報告安全隱患？", "督察點處理違反安全程序嘅行為？"],
-  "裝備培訓程序 → 督察確保 → 安全與效率 → 報告文化",
-  "", ""),
-
-# ── NATIONAL (新增 12 题) ─────────────────────────────────
-
-q("national",
-  "香港海關點樣維護國家安全？",
-  "長官，根據海關嘅抱負使命信念，"
-  "維護國家安全係部門嘅重要職責。\n\n"
- "具體工作包括喺口岸堵截槍械武器及煽動物品流入香港"
-  "打擊販運危險藥物，"
-  "以及配合其他部門制止有害廢品同瀕危物種走私。\n\n"
-  "海關亦透過保障知識產權同消費者權益，"
-  "鞏固經濟安全。\n\n"
-  "我認為督察需要確保團隊理解日常工作同國家安全嘅聯繫，"
-  "而唔係將國家安全視為抽象概念。",
-  ["前線點識別危害國家安全嘅物品？", "經濟安全同國家安全有咩關係？", "督察點培訓團隊嘅國家安全意識？"],
-  "部門職責 → 具體工作 → 經濟安全 → 督察培訓角色",
-  "香港海關抱負使命信念",
-  ""),
-
-q("national",
-  "香港海關嘅抱負、使命同信念新增咗咩元素？",
-  "長官，香港海關近年修訂咗抱負、使命同信念。\n\n"
-  "抱負新增咗「致力維護國家安全」。\n\n"
-  "使命新增咗「維護國家安全」作為獨立項目。\n\n"
-  "信念新增咗「愛國和忠誠」。\n\n"
-  "我認為呢啲修訂反映部門對國家安全同國民身份認同嘅重視，"
-  "亦令前線人員更清楚工作嘅價值基礎。",
-  ["點解要將國家安全放入抱負？", "愛國同專業有冇衝突？", "督察點將呢啲價值觀落實到日常工作？"],
-  "修訂內容 → 意義 → 前線落實",
-  "香港海關期刊部門新修訂抱負使命信念",
-  ""),
-
-q("national",
-  "你點理解香港海關喺「十五五」規劃下嘅角色？",
-  "長官，根據香港海關新聞公報，"
-  "國家「十五五」規劃下嘅口岸發展賦予香港海關新使命。\n\n"
-  "包括皇崗口岸智慧化升級、"
-  "大灣區口岸「軟硬聯通」同通關機制優化，"
-  "以及人工智能、大數據同智慧裝備嘅應用。\n\n"
-  "我認為香港海關嘅角色係喺維護安全嘅同時，"
-  "透過科技同制度銜接提升通關效率。\n\n"
-  "督察需要確保團隊適應新科技同新流程，"
-  "並反映前線實際問題。",
-  ["智慧口岸對前線有咩影響？", "點樣平衡效率同安全？", "督察點帶領團隊適應變化？"],
-  "規劃背景 → 口岸發展 → 科技應用 → 督察適應角色",
-  "香港海關學員結業會操新聞公報",
-  ""),
-
-q("national",
-  "香港海關點樣支持香港融入大灣區？",
-  "長官，香港海關可以透過貿易便利、"
-  "資訊互通同執法合作支持大灣區融合。\n\n"
-  "例如「一單兩報」減少企業重複提交資料，"
-  "「中轉易」協助企業利用香港中轉優勢。\n\n"
-  "海關亦可以同大灣區其他海關機構交流培訓同最佳做法。\n\n"
-  "我認為督察可以透過前線經驗，"
-  "反映跨境運作嘅實際困難，"
-  "協助改善制度銜接。",
-  ["大灣區融合最大挑戰係咩？", "中小企點受惠？", "點樣避免規則差異造成混亂？"],
-  "貿易便利 → 資訊互通 → 執法合作 → 督察反饋",
-  "", ""),
-
-q("national",
-  "你點理解「國家所需、香港所長」喺海關工作嘅體現？",
-  "長官，我理解「國家所需、香港所長」"
-  "係指香港發揮自身優勢配合國家發展方向。\n\n"
-  "香港嘅優勢包括國際商貿經驗、"
-  "法治環境同連接內地與海外市場嘅角色。\n\n"
-  "海關可以透過貿易便利、"
-  "國際合作同專業培訓貢獻國家所需。\n\n"
-  "例如香港海關擔任世界海關組織亞太區副主席，"
-  "就係發揮國際聯繫優勢嘅例子。\n\n"
-  "我認為督察需要理解本地工作同國家發展嘅聯繫。",
-  ["香港海關有咩獨特優勢？", "點樣將優勢轉化為實際貢獻？", "前線督察點參與？"],
-  "概念解釋 → 香港優勢 → 海關貢獻 → 督察理解",
-  "", ""),
-
-q("national",
-  "香港海關點樣參與「一帶一路」貿易便利？",
-  "長官，香港海關可以透過與沿線海關機構嘅合作安排，"
-  "促進貿易便利。\n\n"
-  "香港海關已同多個海外海關機構簽訂合作安排，"
-  "涵蓋不同地區。\n\n"
-  "具體工作可以包括交流最佳做法、"
-  "探討互認安排同協助企業了解不同市場要求。\n\n"
-  "我認為督察可以透過準確執行本地程序，"
-  "維護香港作為可靠貿易夥伴嘅信譽。",
-  ["合作安排有咩實際作用？", "企業點樣受益？", "點樣確保合作唔影響本地執法標準？"],
-  "合作網絡 → 具體工作 → 企業效益 → 督察角色",
-  "香港海關各地海關合作頁面",
-  ""),
-
-q("national",
-  "你點理解經濟安全同海關工作嘅關係？",
-  "長官，經濟安全涉及市場穩定、"
-  "公平競爭同供應鏈可靠性。\n\n"
-  "海關透過保障知識產權、"
-  "打擊冒牌貨品同不良營商手法，"
-  "維護公平營商環境。\n\n"
-  "海關亦透過監管金錢服務同貴金屬交易，"
-  "支持打擊洗錢。\n\n"
-  "我認為經濟安全唔係抽象概念，"
-  "而係體現喺日常執法同監管工作。",
-  ["冒牌貨點影響經濟安全？", "洗錢同經濟安全有咩關係？", "督察點確保團隊理解呢個連結？"],
-  "定義 → 知識產權 → 營商環境 → 洗錢監管 → 日常體現",
-  "", ""),
-
-q("national",
-  "香港海關點樣保護生態安全？",
-  "長官，海關透過堵截瀕危物種、"
-  "有害廢品同非法進口動物嘅走私活動，"
-  "參與保護生態安全。\n\n"
-  "前線工作包括檢查旅客行李同貨物，"
-  "識別懷疑受管制物品。\n\n"
-  "海關亦與漁農自然護理署等部門合作跟進個案。\n\n"
-  "我認為督察需要確保團隊了解常見嘅受管制物種同偽裝方式，"
-  "並重視跨部門合作。",
-  ["點樣識別偽裝嘅瀕危物種？", "生態安全同公共衛生有咩關係？", "點樣加強公眾教育？"],
-  "職責範圍 → 前線檢查 → 跨部門 → 督察培訓角色",
-  "香港海關抱負使命信念",
-  ""),
-
-q("national",
-  "你點看待公務員嘅政治中立同愛國情懷？",
-  "長官，我認為兩者可以並存。\n\n"
-  "政治中立係指公務員喺執行職務時，"
-  "唔會因為個人政治立場而偏袒任何一方，"
-  "並忠誠執行合法政策。\n\n"
-  "愛國情懷係指對國家嘅認同同承擔，"
-  "體現喺維護國家安全、"
-  "遵守法律同服務社會。\n\n"
-  "海關信念中嘅「愛國和忠誠」"
-  "正正反映呢種價值。\n\n"
-  "我認為督察需要以身作則，"
-  "同時確保團隊明白專業執行同個人信念嘅界線。",
-  ["如果政策涉及政治爭議呢？", "愛國同批評政府有冇衝突？", "督察點處理下屬嘅政治表達？"],
-  "中立定義 → 愛國定義 → 海關信念 → 督察以身作則",
-  "香港海關抱負使命信念",
-  ""),
-
-q("national",
-  "香港海關點樣配合國家反走私戰略？",
-  "長官，香港海關透過邊境執法、"
-  "情報交流同聯合行動配合國家反走私工作。\n\n"
-  "例如海關與內地海關緝私局及公安部門"
-  "曾展開聯合行動打擊海上走私。\n\n"
-  "我認為合作嘅關鍵係情報共享同行動協調，"
-  "同時尊重兩地法律同程序要求。\n\n"
-  "督察需要確保團隊了解聯合行動嘅指揮同紀錄要求。",
-  ["聯合行動點樣協調？", "情報交流有咩限制？", "點樣確保行動安全？"],
-  "邊境執法 → 情報交流 → 聯合行動 → 法律尊重 → 督察協調",
-  "香港海關聯合行動新聞公報",
-  ""),
-
-q("national",
-  "你點理解香港海關喺維護國際貿易信譽方面嘅角色？",
-  "長官，香港作為國際貿易中心，"
-  "信譽建立在可靠嘅制度同執法之上。\n\n"
-  "海關透過保障知識產權、"
-  "打擊不良營商手法同便利合法貿易，"
-  "維護市場秩序。\n\n"
-  "海關亦透過國際合作同互認安排，"
-  "提升香港作為貿易夥伴嘅可信度。\n\n"
-  "我認為督察需要確保前線執法一致同專業，"
-  "因為個別個案嘅處理方式可能影響整體觀感。",
-  ["個別個案點影響整體信譽？", "點樣平衡執法同便利？", "督察點確保團隊一致性？"],
-  "信譽基礎 → 執法保障 → 國際合作 → 前線一致性",
-  "", ""),
-
-q("national",
-  "香港海關點樣支持中小企適應貿易新規？",
-  "長官，中小企資源有限，"
-  "對新規嘅適應能力可能較弱。\n\n"
-  "海關可以透過簡明指引、"
-  "專題講座同網上資訊，"
-  "協助中小企了解要求。\n\n"
-  "貿易單一窗口等電子服務亦可以降低行政負擔。\n\n"
-  "我認為督察可以透過前線接觸，"
-  "反映中小企常見困難，"
-  "協助改善支援措施。",
-  ["中小企最常犯咩錯誤？", "點樣接觸唔活躍嘅中小企？", "支援同執法點平衡？"],
-  "中小企限制 → 支援措施 → 電子服務 → 督察反饋",
-  "", ""),
-
-# ── NEWS (新增 18 题) ─────────────────────────────────────
-
-q("news",
-  "2026年12月海關打擊藥店不良營商手法。你點睇喬裝試購嘅執法方式？",
-  "長官，根據2026年12月10日新聞公報，"
-  "海關人員喬裝顧客喺尖沙咀藥店試購，"
-  "拘捕一名涉嫌應用虛假商品說明銷售影射藥物嘅店員。\n\n"
-  "我認為喬裝試購係針對特定類型違規嘅有效方法，"
-  "因為不良營商手法往往喺顧客不知情下發生，"
-  "常規巡查未必能夠發現。\n\n"
-  "同時，呢種方式需要嚴格按程序進行，"
-  "確保證據嘅可靠性同公平性。\n\n"
-  "督察需要確保團隊了解試購行動嘅程序要求同紀錄責任。",
-  ["喬裝執法有咩風險？", "點樣確保試購過程公平？", "點樣向公眾解釋呢種執法方式？"],
-  "新聞事實 → 方法有效性 → 程序要求 → 督察角色",
-  "2026-12-10",
-  "https://www.customs.gov.hk/tc/customs-announcement/press-release/index_id_5826.html"),
-
-q("news",
-  "海關喺黃金周期間加強巡查購物熱點。你認為呢種預防性工作有咩價值？",
-  "長官，根據2026年4月新聞公報，"
-  "海關喺內地勞動節黃金周前加強巡查購物熱點，"
-  "提醒商戶遵守《商品說明條例》。\n\n"
-  "我認為預防性工作嘅價值在於：\n"
-  "第一，喺旅客集中來港前減少不良營商機會；\n"
-  "第二，向商戶傳達執法部門關注嘅信息；\n"
-  "第三，透過宣傳教育提醒消費者。\n\n"
-  "呢種工作未必即時產生檢控數字，"
-  "但對維護香港購物環境有長期作用。\n\n"
-  "督察可以透過前線經驗，"
-  "協助識別需要重點巡查嘅區域同手法。",
-  ["預防性工作點衡量成效？", "巡查會唔會擾民？", "點樣針對性選擇巡查地點？"],
-  "新聞事實 → 預防價值 → 長期作用 → 督察貢獻",
-  "2026-04-30",
-  "https://www.customs.gov.hk/tc/customs-announcement/press-release/index_id_5267.html"),
-
-q("news",
-  "2026年12月海關與內地聯合行動檢獲私煙同未完稅汽油。你點睇跨境合作嘅重要性？",
-  "長官，根據2026年12月11日新聞公報，"
-  "香港海關聯同內地海關緝私局及廣東省公安廳展開聯合行動，"
-  "檢獲約二百九十三萬支懷疑私煙同約七百三十五升未完稅汽油，"
-  "估計市值約一千三百萬元。\n\n"
-  "我認為跨境合作對打擊走私至關重要，"
-  "因為走私活動往往涉及多個司法管轄區，"
-  "單靠一個地方嘅執法難以全面堵截。\n\n"
-  "聯合行動可以實現情報共享同協調行動，"
-  "提升整體效果。\n\n"
-  "督察需要確保團隊了解聯合行動嘅指揮同安全要求。",
-  ["聯合行動點樣協調指揮？", "情報共享有咩限制？", "點樣防止走私集團轉移路線？"],
-  "新聞事實 → 跨境必要性 → 合作效益 → 督察協調",
-  "2026-12-11",
-  "https://www.customs.gov.hk/tc/customs-announcement/press-release/index_id_5833.html"),
-
-q("news",
-  "2026年12月海關偵破非法進口活兔子案件。你點睇海關喺動物福利方面嘅角色？",
-  "長官，根據2026年12月14日新聞公報，"
-  "海關喺羅湖管制站截查一名抵港旅客，"
-  "喺其行李內檢獲一隻懷疑非法進口活兔子，"
-  "案件轉交漁農自然護理署跟進。\n\n"
-  "我認為事件反映海關工作同動物福利及公共衛生有關。\n\n"
-  "非法進口動物可能帶來疾病傳播風險，"
-  "亦涉及動物在運輸過程中嘅福利問題。\n\n"
-  "督察需要確保團隊謹慎處理動物，"
-  "並了解轉介漁護署嘅程序。",
-  ["點樣處理檢獲動物嘅安全？", "點樣向旅客解釋規定？", "點樣加強公眾教育？"],
-  "新聞事實 → 動物福利公共衛生 → 督察謹慎處理",
-  "2026-12-14",
-  "https://www.customs.gov.hk/tc/customs-announcement/press-release/index_id_5837.html"),
-
-q("news",
-  "2026年11月海關學員結業會操提及智慧口岸。你認為前線人員需要咩新技能？",
-  "長官，根據2026年11月4日新聞公報，"
-  "結業會操提及皇崗口岸智慧化升級、"
-  "大灣區口岸「軟硬聯通」同人工智能、大數據應用。\n\n"
-  "我認為前線人員需要：\n"
-  "第一，基本數碼素養，能夠使用同理解新科技工具；\n"
-  "第二，適應能力，面對流程同工具變化；\n"
-  "第三，判斷力，唔會盲目依賴科技。\n\n"
-  "督察需要確保團隊獲得適當培訓同支援，"
-  "並反映實際使用問題。",
-  ["年長同事點適應科技？", "科技故障點維持服務？", "點樣確保科技唔會取代判斷？"],
-  "新聞背景 → 新技能 → 督察支援角色",
-  "2026-11-04",
-  "https://www.info.gov.hk/gia/general/202611/04/P2026110400628.htm"),
-
-q("news",
-  "2026年9月香港海關與國家海關總署業務聯繫會議。你點睇兩地培訓交流嘅價值？",
-  "長官，根據2026年9月24日新聞公報，"
-  "會議回顧兩地海關合作計劃，"
-  "涉及通關便利、執法合作及培訓交流。\n\n"
-  "我認為培訓交流嘅價值包括：\n"
-  "第一，讓人員了解對方嘅工作方式同要求；\n"
-  "第二，建立互信同人際網絡；\n"
-  "第三，促進最佳做法嘅分享。\n\n"
-  "呢啲交流未必即時產生具體成果，"
-  "但對長期合作有基礎作用。\n\n"
-  "督察可以鼓勵團隊參與交流後分享所學。",
-  ["培訓交流點衡量成效？", "點樣將所學應用喺前線？", "兩地要求差異點處理？"],
-  "會議背景 → 培訓價值 → 長期作用 → 督察鼓勵分享",
-  "2026-09-24",
-  "https://www.info.gov.hk/gia/general/202609/24/P2026092200286.htm"),
-
-q("news",
-  "2026年3月香港海關主辦亞太區智慧海關會議。你點睇香港喺國際海關事務嘅角色？",
-  "長官，根據2026年3月新聞公報，"
-  "香港海關以世界海關組織亞太區副主席身份主辦智慧海關會議，"
-  "匯聚超過二百位來自世界海關組織、各地海關機構同創科界代表。\n\n"
-  "我認為呢個角色反映香港喺國際海關事務中有一定影響力，"
-  "亦顯示香港可以作為區域合作平台。\n\n"
-  "會議聚焦智能數據、貿易單一窗口、智能查驗同多邊互聯，"
-  "呢啲都係海關發展方向。\n\n"
-  "督察可以透過前線經驗，"
-  "協助將國際最佳做法落實到本地工作。",
-  ["副主席角色有咩實際工作？", "會議成果點樣落實？", "前線點參與智慧海關發展？"],
-  "會議背景 → 香港角色 → 會議主題 → 督察落實角色",
-  "2026-03-13",
-  "https://www.customs.gov.hk/tc/customs-announcement/press-release/index_id_5145.html"),
-
-q("news",
-  "海關喺2026年加強打擊藥店影射藥物。你認為呢類手法點解持續出現？",
-  "長官，根據2026年12月新聞公報，"
-  "海關拘捕一名涉嫌以影射藥物冒充品牌產品嘅店員。\n\n"
-  "我認為呢類手法持續出現嘅原因包括：\n"
-  "第一，利潤高而風險相對較低；\n"
-  "第二，旅客對本地品牌認識有限；\n"
-  "第三，影射手法不斷變化，增加識別難度。\n\n"
-  "海關嘅快速行動隊同加強巡查有助應對，"
-  "但長遠需要消費者教育同業界合規推廣配合。\n\n"
-  "督察可以確保團隊了解常見影射手法。",
-  ["點樣識別影射藥物？", "旅客點保護自己？", "點樣加強藥店合規？"],
-  "新聞事實 → 原因分析 → 應對措施 → 督察培訓角色",
-  "2026-12-10",
-  "https://www.customs.gov.hk/tc/customs-announcement/press-release/index_id_5826.html"),
-
-q("news",
-  "海關喺2026年黃金周期間派發宣傳單張提醒旅客。你認為旅客教育應聚焦咩重點？",
-  "長官，根據2026年4月新聞公報，"
-  "海關喺陸路口岸派發宣傳單張，"
-  "提醒旅客光顧信譽良好商戶、"
-  "留意規格、確認價格同保留單據。\n\n"
-  "我認為旅客教育應聚焦：\n"
-  "第一，購物前確認計價單位同總價；\n"
-  "第二，保留單據同交易紀錄；\n"
-  "第三，對貨品真偽有懷疑時向商標持有人查詢；\n"
-  "第四，知道舉報渠道。\n\n"
-  "呢啲信息簡單直接，"
-  "適合喺旅客短暫停留期間傳達。",
-  ["單張效果點衡量？", "點樣接觸唔取單張嘅旅客？", "旅客最常忽略邊項？"],
-  "新聞事實 → 教育重點 → 簡潔信息 → 督察支持",
-  "2026-04-30",
-  "https://www.customs.gov.hk/tc/customs-announcement/press-release/index_id_5267.html"),
-
-q("news",
-  "2026年12月海關檢獲大量私煙同汽油。你點睇私煙活動對社會嘅影響？",
-  "長官，根據2026年12月新聞公報，"
-  "聯合行動檢獲約二百九十三萬支私煙同未完稅汽油。\n\n"
-  "私煙活動嘅影響包括：\n"
-  "第一，政府稅收損失；\n"
-  "第二，守法零售商面對不公平競爭；\n"
-  "第三，私煙可能涉及其他犯罪活動。\n\n"
-  "我認為海關嘅執法工作有助維護公平市場同保障稅收。\n\n"
-  "督察需要確保團隊了解私煙活動嘅常見模式同情報收集方法。",
-  ["私煙同完稅煙點分辨？", "點樣追查私煙來源？", "點樣鼓勵市民舉報？"],
-  "新聞事實 → 社會影響 → 執法價值 → 督察培訓",
-  "2026-12-11",
-  "https://www.customs.gov.hk/tc/customs-announcement/press-release/index_id_5833.html"),
-
-q("news",
-  "海關喺2026年與內地聯合行動中檢獲配備四個舷外引擎嘅快艇。你點睇走私集團嘅裝備升級？",
-  "長官，根據2026年12月新聞公報，"
-  "聯合行動中檢獲一艘配備四個舷外引擎嘅大馬力快艇。\n\n"
-  "我認為走私集團裝備升級反映執法工作面臨嘅挑戰，"
-  "包括速度同機動性方面嘅優勢。\n\n"
-  "海關需要透過情報主導、"
-  "科技輔助同跨部門合作應對。\n\n"
-  "督察需要確保團隊了解風險評估同安全程序，"
-  "唔會因為追截而忽略人員安全。",
-  ["點樣應對高速快艇？", "情報點樣協助堵截？", "追截行動嘅安全界線係咩？"],
-  "新聞事實 → 裝備升級挑戰 → 應對策略 → 督察安全角色",
-  "2026-12-11",
-  "https://www.customs.gov.hk/tc/customs-announcement/press-release/index_id_5833.html"),
-
-q("news",
-  "2026年12月海關打擊藥店行動中提及「快速行動隊」。你認為呢個機制點樣運作最有效？",
-  "長官，根據新聞公報，"
-  "海關設有快速行動隊處理短期留港旅客嘅緊急投訴，"
-  "並即時轉介個案俾調查人員作優先處理。\n\n"
-  "我認為機制有效運作嘅關鍵包括：\n"
-  "第一，清晰嘅轉介標準，令前線知道邊啲個案優先；\n"
-  "第二，快速嘅內部溝通渠道；\n"
-  "第三，足夠嘅調查人手配合。\n\n"
-  "督察可以確保團隊了解標準同流程，"
-  "並反映實際運作中嘅瓶頸。",
-  ["點決定邊啲個案優先？", "如果投訴唔成立點跟進？", "點樣避免濫用快速行動隊？"],
-  "機制功能 → 有效關鍵 → 督察協調角色",
-  "2026-12-10",
-  "https://www.customs.gov.hk/tc/customs-announcement/press-release/index_id_5826.html"),
-
-q("news",
-  "海關喺2026年強調聖誕及元旦假期加強巡查。你點睇節日期間嘅執法重點？",
-  "長官，根據2026年12月新聞公報，"
-  "海關表示聖誕及元旦假期將至，"
-  "會繼續加強巡查及執法，嚴厲打擊不良營商。\n\n"
-  "我認為節日期間嘅執法重點包括：\n"
-  "第一，旅客購物高峰期嘅不良營商手法；\n"
-  "第二，涉及節日禮品嘅冒牌貨品；\n"
-  "第三，應課稅品嘅違規活動。\n\n"
-  "呢啲重點反映海關根據風險同季節性調整資源。\n\n"
-  "督察需要確保團隊了解節日期間嘅工作優先次序。",
-  ["節日執法點樣分配人手？", "點樣避免過度針對旅客？", "節日後點檢視成效？"],
-  "新聞事實 → 節日重點 → 風險調整 → 督察資源分配角色",
-  "2026-12-10",
-  "https://www.customs.gov.hk/tc/customs-announcement/press-release/index_id_5826.html"),
-
-q("news",
-  "2026年12月海關非法進口動物案件涉及旅客行李。你點睇口岸檢查嘅挑戰？",
-  "長官，根據2026年12月新聞公報，"
-  "海關喺羅湖管制站截查一名旅客，"
-  "喺其行李內檢獲一隻活兔子。\n\n"
-  "我認為口岸檢查嘅挑戰包括：\n"
-  "第一，旅客流量大，難以逐一詳細檢查；\n"
-  "第二，動物可能被隱藏或鎮靜；\n"
-  "第三，旅客可能唔了解規定。\n\n"
-  "海關需要結合風險評估、情報同抽查。\n\n"
-  "督察需要確保團隊保持警覺，"
-  "同時以專業態度處理旅客。",
-  ["點樣識別可疑行李？", "點樣處理受驚動物？", "點樣向旅客解釋規定？"],
-  "新聞事實 → 檢查挑戰 → 應對方法 → 督察警覺角色",
-  "2026-12-14",
-  "https://www.customs.gov.hk/tc/customs-announcement/press-release/index_id_5837.html"),
-
-q("news",
-  "2026年海關智慧海關會議提及「多邊互聯」。你點理解呢個概念？",
-  "長官，根據2026年3月新聞公報，"
-  "智慧海關嘅四大支柱包括智能數據驅動、"
-  "貿易單一窗口、智能查驗同多邊互聯。\n\n"
-  "我理解「多邊互聯」係指不同海關機構之間"
-  "透過數碼標準協調同資訊交換，"
-  "提升跨境貿易嘅連通性。\n\n"
-  "呢個概念嘅前提係互信同標準協調。\n\n"
-  "我認為督察可以透過確保本地程序一致同可靠，"
-  "為互聯合作提供基礎。",
-  ["多邊互聯有咩實際例子？", "標準協調最大困難係咩？", "點樣保障資料安全？"],
-  "會議背景 → 概念解釋 → 前提條件 → 督察基礎角色",
-  "2026-03-13",
-  "https://www.customs.gov.hk/tc/customs-announcement/press-release/index_id_5145.html"),
-
-q("news",
-  "海關喺2026年提到人工智能同大數據應用。你認為前線人員點樣避免過度依賴科技？",
-  "長官，根據2026年11月新聞公報，"
-  "結業會操提及人工智能、大數據同智慧裝備嘅應用。\n\n"
-  "我認為避免過度依賴科技嘅方法包括：\n"
-  "第一，理解科技工具嘅原理同限制；\n"
-  "第二，保持基本判斷能力，唔會因為系統建議就唔思考；\n"
-  "第三，當系統出現異常時，知道如何按程序處理。\n\n"
-  "督察需要以身作則，"
-  "並確保團隊明白人員問責唔會因為使用科技而轉移。",
-  ["系統建議錯誤點處理？", "點樣培訓團隊嘅判斷力？", "科技同人手點分工？"],
-  "新聞背景 → 避免依賴方法 → 督察以身作則",
-  "2026-11-04",
-  "https://www.info.gov.hk/gia/general/202611/04/P2026110400628.htm"),
-
-q("news",
-  "2026年海關與內地合作會議提及「通關便利」。你點平衡便利同監管？",
-  "長官，根據2026年9月新聞公報，"
-  "兩地海關合作涉及通關便利。\n\n"
-  "我認為平衡嘅關鍵係風險為本：\n"
-  "對低風險貨物或旅客提供便利，"
-  "對高風險對象加強監管。\n\n"
-  "呢種做法需要可靠嘅情報同數據支持，"
-  "亦需要清晰嘅標準。\n\n"
-  "督察需要確保團隊理解風險評估嘅依據，"
-  "避免一刀切嘅處理方式。",
-  ["點決定風險高低？", "便利措施會唔會被濫用？", "督察點確保團隊一致應用風險標準？"],
-  "會議背景 → 風險為本 → 支持條件 → 督察一致性角色",
-  "2026-09-24",
-  "https://www.info.gov.hk/gia/general/202609/24/P2026092200286.htm"),
-
-q("news",
-  "2026年12月海關行動中提及「喬裝顧客」。你認為呢種執法方式點樣取得公眾理解？",
-  "長官，根據2026年12月新聞公報，"
-  "海關人員喬裝顧客進行試購行動。\n\n"
-  "我認為取得公眾理解嘅關鍵係：\n"
-  "第一，清楚說明呢種方式針對嘅係特定類型違規，"
-  "而唔係隨意針對商戶；\n"
-  "第二，確保程序公平同證據可靠；\n"
-  "第三，透過案例說明成效。\n\n"
-  "督察可以確保團隊了解程序要求，"
-  "並在合適時候向公眾解釋執法依據。",
-  ["喬裝會唔會令人覺得唔光明正大？", "點樣確保唔會誘導違規？", "點樣向業界解釋？"],
-  "新聞事實 → 公眾理解關鍵 → 督察程序角色",
-  "2026-12-10",
-  "https://www.customs.gov.hk/tc/customs-announcement/press-release/index_id_5826.html"),
-
-q("news",
-  "海關喺2026年黃金周前加強巡查。你認為呢種周期性工作點樣與日常執法配合？",
-  "長官，根據2026年4月新聞公報，"
-  "海關喺黃金周前加強巡查購物熱點。\n\n"
-  "我認為周期性工作同日常執法嘅配合可以體現喺：\n"
-  "第一，周期性工作針對特定風險時段集中資源；\n"
-  "第二，日常執法提供基礎情報同經驗；\n"
-  "第三，周期性行動後檢視成效，調整日常策略。\n\n"
-  "督察可以確保團隊了解兩者嘅關係，"
-  "唔會將周期性工作視為額外負擔。",
-  ["周期性行動會唔會令日常工作中斷？", "點樣評估周期性行動成效？", "點樣避免形式化？"],
-  "新聞事實 → 周期性與日常配合 → 督察團隊理解",
-  "2026-04-30",
-  "https://www.customs.gov.hk/tc/customs-announcement/press-release/index_id_5267.html"),
+{'section': 'intro',
+ 'question': '請用廣東話介紹自己，並分享一段令你決定投考海關督察嘅經歷。',
+ 'answer': '各位長官早晨，我叫［姓名］，畢業於［大學及學系］，\n'
+           '現時從事［工作］，主要負責［具體職責］。\n'
+           '\n'
+           '過去嘅工作令我培養咗一個習慣，就係遇到問題時，\n'
+           '唔會急於接受表面解釋，而係先了解事實，再作判斷。\n'
+           '\n'
+           '例如有一次［真實事件］，當時我負責［責任］。\n'
+           '我發現［問題］，於是主動核對相關資料，\n'
+           '同其他同事協調，並向主管提出處理建議。\n'
+           '最後［真實結果］。\n'
+           '\n'
+           '呢次經歷令我明白，做一個負責任嘅人，\n'
+           '除咗要完成自己嘅工作，亦要考慮決定對其他人嘅影響。\n'
+           '\n'
+           '我選擇投考香港海關，係因為部門嘅工作由邊境管制、\n'
+           '保障稅收，到保障消費者及知識產權，\n'
+           '都直接影響香港市民同守法商戶。\n'
+           '\n'
+           '至於選擇督察職位，係因為我希望除咗參與前線工作，\n'
+           '亦可以承擔管理團隊、培訓同事同作出判斷嘅責任。\n'
+           '\n'
+           '如果有機會加入海關，我會由基本功學起，\n'
+           '尊重有經驗嘅同事，透過持續學習建立專業能力，\n'
+           '逐步成為一位公平、可靠、有承擔嘅海關督察。\n'
+           '\n'
+           '多謝各位長官。',
+ 'follow': ['你所講嘅經歷，邊個決定係你自己作出？', '你認為自己仲欠缺邊項督察能力？', '點解呢段經歷令你選擇海關，而唔係其他部門？'],
+ 'framework': '【四段式自我介紹】\n1. 個人背景及工作職責\n2. 真實經歷及個人貢獻\n3. 香港海關的工作及投考動機\n4. 督察責任及長遠發展',
+ 'published': '',
+ 'source': ''},
+
+{'section': 'intro',
+ 'question': 'Please introduce yourself and explain why you want to become an Inspector of Customs and Excise.',
+ 'answer': 'Good morning, members of the interview panel.\n'
+           '\n'
+           'My name is [name]. I graduated from [university]\n'
+           'with a degree in [subject], and I currently work\n'
+           'as a [position].\n'
+           '\n'
+           'My experience has taught me the importance of\n'
+           'checking facts, communicating clearly and taking\n'
+           'responsibility for decisions.\n'
+           '\n'
+           'For example, during [real situation], I was responsible\n'
+           'for [task]. When I discovered [problem], I reviewed\n'
+           'the available information, consulted the appropriate\n'
+           'people and recommended [action].\n'
+           '\n'
+           'The outcome was [actual result]. More importantly,\n'
+           'I learned that effective leadership involves listening\n'
+           'to others while remaining accountable for the final decision.\n'
+           '\n'
+           'I am interested in Hong Kong Customs because its work\n'
+           'connects public safety with the integrity of international\n'
+           'trade. Protecting consumers and legitimate businesses\n'
+           'is a responsibility that I find particularly meaningful.\n'
+           '\n'
+           'I am applying for the Inspector position because I want\n'
+           'to develop the ability to supervise a team, support\n'
+           'colleagues and maintain professional standards.\n'
+           '\n'
+           'I understand that I still have a great deal to learn.\n'
+           'If selected, I will approach my training with discipline,\n'
+           'humility and a willingness to improve.\n'
+           '\n'
+           'Thank you.',
+ 'follow': ['What was the most difficult part of your decision?',
+            'How would your colleagues describe your leadership?',
+            'Which Customs responsibility interests you most?'],
+ 'framework': '【Introduction Framework】\nBackground → Evidence → Motivation → Leadership → Commitment',
+ 'published': '',
+ 'source': ''},
+
+{'section': 'intro',
+ 'question': '請用普通話介紹自己，並說明你希望加入香港海關的原因。',
+ 'answer': '各位考官，早上好。我叫［姓名］，\n'
+           '目前從事［工作］，主要負責［工作內容］。\n'
+           '\n'
+           '過去的學習和工作經歷，讓我逐漸建立了\n'
+           '分析問題、核實資料和協調團隊的能力。\n'
+           '\n'
+           '其中一次令我印象深刻的經歷是［真實事例］。\n'
+           '當時，我需要在有限的時間內處理［問題］。\n'
+           '我首先確認了相關資料，然後與同事商討可行方案，\n'
+           '並主動承擔［個人責任］，最終［實際結果］。\n'
+           '\n'
+           '這次經歷讓我體會到，良好的判斷力不僅在於\n'
+           '迅速作出決定，更在於決定是否有充分的事實依據。\n'
+           '\n'
+           '香港海關肩負保障社會利益、維護公平營商環境\n'
+           '及便利合法貿易等責任。\n'
+           '我希望能夠將自己的分析和溝通能力應用在公共服務上。\n'
+           '\n'
+           '我選擇投考海關督察，是因為我願意承擔團隊管理、\n'
+           '工作監督和人員培訓方面的責任。\n'
+           '\n'
+           '如果有機會加入香港海關，\n'
+           '我會認真接受培訓，虛心向同事學習，\n'
+           '並以誠信和專業態度服務市民。\n'
+           '\n'
+           '謝謝各位考官。',
+ 'follow': ['你認為自己最大的優勢是甚麼？', '你如何適應紀律部隊的工作環境？', '請分享一次你需要承擔責任的經歷。'],
+ 'framework': '【普通話自我介紹】\n個人背景 → 工作經歷 → 個人能力 → 投考動機 → 發展目標',
+ 'published': '',
+ 'source': ''},
+
+{'section': 'intro',
+ 'question': '如果只得一分鐘，你會點樣向我哋介紹自己？',
+ 'answer': '長官，我叫［姓名］，現時係［職位］，\n'
+           '主要負責［工作內容］。\n'
+           '\n'
+           '我認為自己最適合海關督察嘅特質，\n'
+           '係能夠喺時間壓力下保持冷靜同有條理。\n'
+           '\n'
+           '例如［真實事例］，我透過［具體行動］，\n'
+           '協助團隊完成［結果］。\n'
+           '\n'
+           '我希望加入香港海關，因為我認同部門\n'
+           '保障社會利益同維護公平商貿環境嘅工作。\n'
+           '\n'
+           '我亦希望透過督察崗位，\n'
+           '逐步建立帶領團隊同承擔決策責任嘅能力。',
+ 'follow': ['一分鐘版本你刻意刪走咗啲咩？', '你最想考官記得你邊個特點？', '有咩例子可以支持你嘅講法？'],
+ 'framework': '背景15秒 → 事例25秒 → 動機及展望20秒',
+ 'published': '',
+ 'source': ''},
+
+{'section': 'intro',
+ 'question': 'Introduce yourself without mentioning your academic qualifications.',
+ 'answer': 'Good morning. My name is [name].\n'
+           '\n'
+           'I would describe myself as someone who takes ownership\n'
+           'of problems and enjoys helping a team work more effectively.\n'
+           '\n'
+           'During [real experience], I noticed that [problem].\n'
+           'Rather than waiting for someone else to resolve it,\n'
+           'I took responsibility for [action] and coordinated\n'
+           'with [people involved].\n'
+           '\n'
+           'This resulted in [actual outcome].\n'
+           '\n'
+           'The experience strengthened my interest in a career\n'
+           'where sound judgement, integrity and teamwork are essential.\n'
+           '\n'
+           'I believe the Inspector role in Hong Kong Customs\n'
+           'would allow me to develop these qualities while\n'
+           'contributing to the community.',
+ 'follow': ['What did you personally contribute?',
+            'What would you do differently?',
+            'Why is integrity particularly important in Customs?'],
+ 'framework': 'Personal qualities → Evidence → Reflection → Customs motivation',
+ 'published': '',
+ 'source': ''},
+
+{'section': 'intro',
+ 'question': '你點樣用三個詞語形容自己？請舉例說明。',
+ 'answer': '長官，我會用三個詞語形容自己：有條理、肯承擔、識聽意見。\n\n'
+           '有條理：喺［工作崗位］，我負責［任務］時，會先訂立步驟同時間表，'
+           '確保唔會遺漏重要事項。\n\n'
+           '肯承擔：有一次［真實事件］，雖然唔係我直接造成，'
+           '但我主動跟進同處理，最後［結果］。\n\n'
+           '識聽意見：我曾經［事例］，當時同事提出唔同看法，'
+           '我聽完之後調整咗做法，效果更好。\n\n'
+           '我認為督察需要同時具備呢三種特質。',
+ 'follow': ['哪個詞語最難證明？', '同事會同意你嘅自我評價嗎？', '有冇例子顯示你唔夠有條理？'],
+ 'framework': '三個特質 → 各配一個真實例子 → 連結督察角色',
+ 'published': '', 'source': ''},
+
+{'section': 'intro',
+ 'question': '請分享一次你喺團隊中唔係領導角色，但仍然發揮影響力嘅經歷。',
+ 'answer': '長官，我曾經喺［真實情境］中，雖然唔係正式負責人，'
+           '但留意到［問題］。\n\n'
+           '我冇等到有人指示，而是主動向負責同事提出［具體建議］，'
+           '並協助［行動］。\n\n'
+           '最後［結果］。\n\n'
+           '呢次經歷令我明白，影響力唔一定來自職位，'
+           '而係來自願意觀察、提出同協作。\n\n'
+           '我認為督察也需要喺唔同層面發揮影響力，'
+           '而唔係只靠職級指揮。',
+ 'follow': ['如果負責同事唔接受你嘅建議呢？', '你點判斷幾時應該出聲？', '呢個經驗點樣應用喺督察工作？'],
+ 'framework': '情境 → 主動觀察 → 具體行動 → 結果 → 反思',
+ 'published': '', 'source': ''},
+
+{'section': 'intro',
+ 'question': 'Introduce a time you had to learn a new skill quickly. How did you approach it?',
+ 'answer': 'In [real situation], I was asked to [task] within [timeframe],\n'
+           'but I had no prior experience in [skill].\n\n'
+           'I broke the skill down into core components, identified\n'
+           'the most critical part, and sought guidance from [person].\n\n'
+           'I practised [specific method] and reviewed my progress\n'
+           'against [standard].\n\n'
+           'Within [time], I was able to [actual outcome].\n\n'
+           'I learned that rapid learning requires prioritisation,\n'
+           'not trying to master everything at once.\n\n'
+           'I believe this approach would help me during the\n'
+           'Inspector training programme.',
+ 'follow': ['What was the hardest part to learn?', 'How did you know you were ready?', 'What would you do differently?'],
+ 'framework': 'Situation → Decomposition → Guidance → Practice → Outcome → Application',
+ 'published': '', 'source': ''},
+
+{'section': 'intro',
+ 'question': '你點解認為自己適合做紀律部隊工作？',
+ 'answer': '長官，我認為紀律部隊工作要求嘅特質，'
+           '同我過去嘅經歷有幾方面吻合。\n\n'
+           '第一，我習慣遵守程序同期限。\n'
+           '喺［工作］中，我需要按［規則/標準］完成任務，'
+           '並對結果負責。\n\n'
+           '第二，我能夠喺壓力下保持冷靜。\n'
+           '例如［真實事件］，當時［壓力來源］，'
+           '我透過［方法］維持工作效率。\n\n'
+           '第三，我重視團隊合作。\n'
+           '我明白紀律部隊嘅工作唔係個人表現，'
+           '而係整體運作。\n\n'
+           '我唔會假設自己已經完全具備所有條件，'
+           '但我願意接受訓練同紀律要求。',
+ 'follow': ['你最大的不足是什麼？', '你有冇試過喺壓力下判斷失誤？', '紀律部隊最吸引你同最令你卻步嘅分別係咩？'],
+ 'framework': '特質對應 → 三個例子 → 謙虛態度',
+ 'published': '', 'source': ''},
+
+{'section': 'intro',
+ 'question': '請用一分鐘說明你點解唔選擇私人機構，而選擇投考海關督察。',
+ 'answer': '長官，我唔係否定私人機構嘅價值，'
+           '而係我對自己嘅職業方向有更清晰嘅理解。\n\n'
+           '喺私人機構工作期間，我累積咗［能力］，'
+           '但同時發現自己更希望工作成果直接服務社會。\n\n'
+           '香港海關嘅工作涉及保障消費者、'
+           '維護公平貿易同邊境安全，'
+           '呢啲責任對我而言更有意義。\n\n'
+           '督察職位亦提供團隊管理同決策責任嘅發展空間，'
+           '呢個係我希望長期投入嘅方向。\n\n'
+           '我明白薪酬同穩定係考慮因素，'
+           '但唔係我選擇海關嘅唯一原因。',
+ 'follow': ['私人機構有咩地方你唔想放棄？', '你點證明自己唔係一時衝動？', '如果私人機構升職加薪，你會點揀？'],
+ 'framework': '承認私人經驗 → 職業反思 → 海關意義 → 督察發展',
+ 'published': '', 'source': ''},
+
+{'section': 'intro',
+ 'question': 'What is one misconception people often have about Customs officers, and what is the reality?',
+ 'answer': 'A common misconception is that Customs work is mainly\n'
+           'about checking luggage at the airport.\n\n'
+           'In reality, Hong Kong Customs is responsible for a much\n'
+           'wider range of work, including revenue protection,\n'
+           'anti-smuggling, anti-narcotics, intellectual property\n'
+           'protection and consumer protection.\n\n'
+           'For example, the Department monitors money service\n'
+           'operators and precious metals dealers, and works on\n'
+           'trade facilitation through digital services.\n\n'
+           'I think the misconception exists because frontline\n'
+           'passenger clearance is the most visible part of the work.\n\n'
+           'As an Inspector, I would want my team to understand\n'
+           'the full scope of the Department\'s responsibilities\n'
+           'so that they can explain it accurately to the public.',
+ 'follow': ['Why does this misconception matter?', 'How would you correct it?', 'Which function is most overlooked?'],
+ 'framework': 'Misconception → Reality → Example → Explanation → Inspector role',
+ 'published': '', 'source': ''},
+
+{'section': 'intro',
+ 'question': '你過去有冇試過失敗？你點樣處理？',
+ 'answer': '長官，我有試過失敗。\n\n'
+           '有一次［真實事件］，我負責［任務］，'
+           '但因為［原因］，最終［負面結果］。\n\n'
+           '我冇將責任推俾其他人，'
+           '而係先確認問題出喺邊，'
+           '然後向受影響人士交代，'
+           '並提出補救方案。\n\n'
+           '事後我調整咗［做法］，'
+           '喺之後類似情況中冇再出現同樣問題。\n\n'
+           '我認為失敗本身唔可怕，'
+           '最重要係唔隱瞞、唔重犯，'
+           '並將經驗轉化為改進。',
+ 'follow': ['你當時有冇即時承認錯誤？', '如果有人因為你嘅失敗受影響呢？', '你點確保唔會重犯？'],
+ 'framework': '失敗事例 → 承擔 → 補救 → 調整 → 反思',
+ 'published': '', 'source': ''},
+
+{'section': 'intro',
+ 'question': '請說明你點樣理解「執法為民」呢個概念。',
+ 'answer': '長官，我理解「執法為民」唔係口號，'
+           '而係執法工作嘅目的同約束。\n\n'
+           '目的方面，執法係為咗保障市民安全、'
+           '維護公平環境同保護合法權益。\n\n'
+           '約束方面，執法者需要依法行事、'
+           '保持公正同尊重程序，'
+           '唔可以因為擁有權力就隨意決定。\n\n'
+           '例如喺處理旅客申報問題時，'
+           '督察需要確保同事既嚴格執行規定，'
+           '亦要向對方清楚解釋原因同權利。\n\n'
+           '我認為「為民」同「依法」唔係對立，'
+           '而係相輔相成。',
+ 'follow': ['如果市民唔理解法例呢？', '執法效率同市民感受有衝突時點處理？', '你點樣確保下屬明白呢個概念？'],
+ 'framework': '概念拆解 → 目的 → 約束 → 例子 → 統一性',
+ 'published': '', 'source': ''},
+
+# ============================================================
+# SECTION: PERSONAL (原 17 题 + 新增 18 题 = 35 题)
+# ============================================================
+
+{'section': 'personal',
+ 'question': '點解你想加入香港海關？點解要做督察？',
+ 'answer': '長官，我投考香港海關主要有兩個原因。\n'
+           '\n'
+           '第一，我認同海關嘅工作價值。\n'
+           '例如打擊冒牌貨品，既可以保障消費者，\n'
+           '亦可以保障正當經營嘅商戶。\n'
+           '而便利合法貿易，亦有助維持香港嘅商貿競爭力。\n'
+           '\n'
+           '第二，我希望承擔團隊管理責任。\n'
+           '過去我曾經喺［真實經驗］負責協調同事，\n'
+           '當時我需要了解各人能力、安排工作，\n'
+           '並跟進最終結果。\n'
+           '\n'
+           '呢段經歷令我發現，我對帶領團隊、\n'
+           '處理分歧同改善工作流程有興趣。\n'
+           '\n'
+           '我明白投考督察並唔代表一開始就具備所有能力。\n'
+           '相反，我需要接受專業培訓，\n'
+           '學習部門程序同管理技巧，\n'
+           '先可以有效履行督察嘅責任。',
+ 'follow': ['如果只可以揀一個原因，你會揀邊個？', '你對海關邊項工作最有興趣？', '你認為自己有咩領導潛質？'],
+ 'framework': '部門使命 → 個人經歷 → 督察責任 → 學習計劃',
+ 'published': '', 'source': ''},
+
+{'section': 'personal',
+ 'question': '你有冇投考其他紀律部隊？如果同時獲聘，你會點揀？',
+ 'answer': '長官，我有［按實際情況回答］。\n'
+           '\n'
+           '我認為考慮唔同公共服務職位，\n'
+           '可以令自己更加清楚了解各部門嘅工作，\n'
+           '亦有助作出負責任嘅職業選擇。\n'
+           '\n'
+           '對我而言，香港海關最吸引嘅地方，\n'
+           '係工作同時涉及邊境管制、知識產權、\n'
+           '消費者保障同商貿發展。\n'
+           '\n'
+           '如果同時獲得不同聘任，\n'
+           '我會根據自己真正嘅職業方向作決定。\n'
+           '如果海關督察係我嘅首選，\n'
+           '原因會係［個人原因及真實經歷］，\n'
+           '而唔係單純比較薪酬。',
+ 'follow': ['其他部隊有咩地方吸引你？', '你會點樣作出最終決定？', '點樣證明你對海關有長遠承諾？'],
+ 'framework': '如實回答 → 尊重其他職位 → 個人選擇準則 → 明確立場',
+ 'published': '', 'source': ''},
+
+{'section': 'personal',
+ 'question': '點解你報考海關督察，而唔係關員？',
+ 'answer': '長官，我認為關員同督察都係海關團隊重要嘅一部分，\n'
+           '兩者嘅分別主要在於工作責任同管理要求。\n'
+           '\n'
+           '我希望投考督察，係因為我對團隊管理、\n'
+           '工作協調同承擔判斷責任有興趣。\n'
+           '\n'
+           '過往我曾經［真實管理或協調經歷］，\n'
+           '當中學識咗點樣聽取意見、\n'
+           '按隊員能力分配工作同跟進進度。\n'
+           '\n'
+           '不過，我明白督察唔可以只識分配工作，\n'
+           '亦需要了解前線實際困難。\n'
+           '所以如果獲聘，我會尊重關員嘅專業經驗，\n'
+           '同團隊一齊完成工作。',
+ 'follow': ['如果資深關員比你更加熟悉工作，你點帶領佢？', '你有冇低估前線工作嘅難度？', '督察最重要嘅管理責任係咩？'],
+ 'framework': '尊重兩個職級 → 比較責任 → 個人能力 → 謙虛學習',
+ 'published': '', 'source': ''},
+
+{'section': 'personal',
+ 'question': '如果海關督察同關員都取錄你，你會點選擇？',
+ 'answer': '長官，如果兩個職位都獲聘，\n'
+           '而我嘅職業目標係督察，我會選擇督察職位。\n'
+           '\n'
+           '原因係我希望參與前線工作之餘，\n'
+           '亦承擔人員管理、工作監督同協調責任。\n'
+           '\n'
+           '我會尊重關員嘅工作，\n'
+           '因為督察嘅決定需要建立喺前線實際情況之上。\n'
+           '如果唔了解同事面對嘅困難，\n'
+           '就好難作出有效嘅工作安排。\n'
+           '\n'
+           '所以我選擇督察，係基於責任同職業方向，\n'
+           '唔係認為其他職級冇價值。',
+ 'follow': ['如果只有關員取錄你呢？', '你會唔會由關員做起？', '管理能力可以點樣培養？'],
+ 'framework': '選擇 → 理由 → 尊重團隊 → 職業方向',
+ 'published': '', 'source': ''},
+
+{'section': 'personal',
+ 'question': '你係咪因為政府工穩定、人工高先投考海關？',
+ 'answer': '長官，薪酬同工作穩定性係選擇職業時\n'
+           '合理嘅考慮因素，我唔會否認。\n'
+           '\n'
+           '但如果只係追求穩定，\n'
+           '其實都有其他工作可以選擇，\n'
+           '而且未必需要面對輪班、紀律要求同前線壓力。\n'
+           '\n'
+           '我選擇香港海關，\n'
+           '主要係因為［具體投考動機］。\n'
+           '例如我過去接觸過［真實經驗］，\n'
+           '令我對保障消費者同維護公平交易產生興趣。\n'
+           '\n'
+           '我亦明白呢份工作需要承擔相應責任，\n'
+           '所以投考前已經了解工作性質，\n'
+           '並作出［實際準備］。',
+ 'follow': ['如果私人市場提供更高薪酬，你會點揀？', '海關工作有咩地方令你卻步？', '你做過咩實際準備？'],
+ 'framework': '承認現實因素 → 工作代價 → 真實動機 → 具體準備',
+ 'published': '', 'source': ''},
+
+{'section': 'personal',
+ 'question': '大時大節有可能需要當值，你會點安排家庭生活？',
+ 'answer': '長官，我接受輪班同假日期間當值係工作要求之一。\n'
+           '\n'
+           '如果需要喺重要節日工作，\n'
+           '我會預先同家人商量，\n'
+           '例如改喺其他日子安排聚會，\n'
+           '並事先處理需要我負責嘅家庭事務。\n'
+           '\n'
+           '我亦會根據更表安排休息同運動，\n'
+           '避免因為私人生活安排影響當值表現。\n'
+           '\n'
+           '對我而言，負責任唔係口頭上話自己完全冇困難，\n'
+           '而係預先了解限制，\n'
+           '並且為可能出現嘅情況做好安排。',
+ 'follow': ['如果家人唔支持你點算？', '如果臨時需要加班，你點處理？', '如果你係督察，點樣公平安排假期？'],
+ 'framework': '接受要求 → 家庭溝通 → 實際安排 → 工作責任',
+ 'published': '', 'source': ''},
+
+{'section': 'personal',
+ 'question': '你已經有幾年工作經驗，點解依家先轉行做海關？',
+ 'answer': '長官，我認為過去幾年工作經驗，\n'
+           '令我更加清楚自己適合咩類型嘅工作。\n'
+           '\n'
+           '喺［工作崗位］期間，\n'
+           '我累積咗［相關能力］，\n'
+           '尤其係處理突發問題同協調不同人士方面。\n'
+           '\n'
+           '我亦發現，比起單純追求業務成果，\n'
+           '我更加希望自己嘅工作可以直接服務社會。\n'
+           '\n'
+           '因此，我開始認真了解香港海關，\n'
+           '並透過［實際準備］評估自己是否適合。\n'
+           '\n'
+           '我知道轉行代表需要重新學習，\n'
+           '但我願意接受呢個過程，\n'
+           '將過往經驗轉化為日後工作嘅基礎。',
+ 'follow': ['你會唔會唔適應由頭學起？', '你現時工作有咩值得帶入海關？', '點樣證明呢個決定唔係一時衝動？'],
+ 'framework': '過往經驗 → 職業反思 → 海關吸引力 → 轉職準備',
+ 'published': '', 'source': ''},
+
+{'section': 'personal',
+ 'question': '你大學讀嘅科目同海關冇直接關係，點解我哋要請你？',
+ 'answer': '長官，我同意自己嘅學科並唔等於海關專業訓練，\n'
+           '但當中培養嘅能力可以應用喺海關工作。\n'
+           '\n'
+           '例如喺［學術項目］入面，\n'
+           '我需要比較不同資料來源、\n'
+           '分析矛盾資訊同清楚交代結論。\n'
+           '\n'
+           '呢個過程訓練咗我嘅分析能力同表達能力。\n'
+           '\n'
+           '海關督察需要理解複雜資料、\n'
+           '作出有根據嘅判斷同向團隊解釋工作要求，\n'
+           '所以我相信呢啲能力有實際價值。\n'
+           '\n'
+           '至於專業知識方面，\n'
+           '我會透過正式培訓同持續學習補足。',
+ 'follow': ['請舉一個更加具體嘅學術例子。', '你覺得自己欠缺咩知識？', '你通常點掌握一個陌生範疇？'],
+ 'framework': '承認差距 → 可轉移能力 → 真實事例 → 補足不足',
+ 'published': '', 'source': ''},
+
+{'section': 'personal',
+ 'question': '你認為自己最大嘅弱點係咩？',
+ 'answer': '長官，我以前有一個弱點，\n'
+           '就係太習慣自己完成所有工作，\n'
+           '有時反而未能充分利用團隊嘅能力。\n'
+           '\n'
+           '例如［真實事例］，\n'
+           '我因為擔心工作質素，\n'
+           '將太多任務集中喺自己身上，\n'
+           '結果令整體進度受到影響。\n'
+           '\n'
+           '之後我開始喺工作前訂明完成標準，\n'
+           '將合適工作交俾同事處理，\n'
+           '並設定中途檢視時間。\n'
+           '\n'
+           '呢個改變令我明白，\n'
+           '管理唔係所有工作都由自己完成，\n'
+           '而係確保團隊能夠達到共同標準。',
+ 'follow': ['你最近一次重犯呢個問題係幾時？', '如果下屬做得比你慢，你會點？', '你點判斷自己已經改善？'],
+ 'framework': '真實弱點 → 影響 → 改善方法 → 成效及反思',
+ 'published': '', 'source': ''},
+
+{'section': 'personal',
+ 'question': '如果今次海關督察面試唔成功，你有咩打算？',
+ 'answer': '長官，如果今次唔成功，\n'
+           '我會先檢討自己可以改善嘅地方，\n'
+           '而唔會假設知道考官作出決定嘅原因。\n'
+           '\n'
+           '我會重新檢視自己嘅部門知識、\n'
+           '中英文表達、體能同情景題表現。\n'
+           '\n'
+           '例如我可以透過錄音比較前後表現，\n'
+           '請其他人指出答案入面唔清晰嘅部分，\n'
+           '並訂立定期練習目標。\n'
+           '\n'
+           '如果重新評估後仍然認為海關督察適合自己，\n'
+           '我會喺下次合適嘅招聘機會再作申請。',
+ 'follow': ['你認為今次最弱係邊一部分？', '你會點量度自己嘅進步？', '如果多次失敗，你會點重新評估？'],
+ 'framework': '接受結果 → 客觀檢討 → 具體改善 → 下一步',
+ 'published': '', 'source': ''},
+
+{'section': 'personal',
+ 'question': '講一次你需要帶領比自己更加有經驗嘅同事完成工作。',
+ 'answer': '長官，喺［真實情境］入面，\n'
+           '我曾經負責協調幾位工作經驗比我豐富嘅同事。\n'
+           '\n'
+           '我首先向佢哋了解以往做法同實際限制，\n'
+           '再根據工作目標整理出需要完成嘅項目。\n'
+           '\n'
+           '當中有一項安排出現分歧，\n'
+           '我比較咗不同方案嘅時間、資源同影響，\n'
+           '最後決定［真實決定］，\n'
+           '並向團隊解釋原因。\n'
+           '\n'
+           '最終［真實結果］。\n'
+           '\n'
+           '呢次經歷令我明白，\n'
+           '領導者唔需要假裝自己最有經驗，\n'
+           '但需要懂得整合意見、作出決定同承擔責任。',
+ 'follow': ['如果對方拒絕接受你嘅決定呢？', '你點樣建立威信？', '你有冇採納過同事嘅反對意見？'],
+ 'framework': '背景 → 尊重經驗 → 整合意見 → 決定 → 反思',
+ 'published': '', 'source': ''},
+
+{'section': 'personal',
+ 'question': 'What makes you suitable for a supervisory role in Customs?',
+ 'answer': 'I believe my strongest relevant quality is my ability\n'
+           'to give people clear expectations and follow up\n'
+           'on their work.\n'
+           '\n'
+           'For example, in [real assignment], I was responsible\n'
+           'for coordinating [team or task]. I agreed on the\n'
+           'required standard, assigned responsibilities and\n'
+           'reviewed progress before the deadline.\n'
+           '\n'
+           'When a colleague encountered a difficulty, I helped\n'
+           'identify the problem rather than simply taking\n'
+           'over the task.\n'
+           '\n'
+           'The result was [actual outcome].\n'
+           '\n'
+           'I learned that supervision is not only about checking\n'
+           'whether work has been completed. It also involves\n'
+           'helping people understand their responsibilities\n'
+           'and improving the quality of the team\'s work.',
+ 'follow': ['How would you deal with poor performance?',
+            'How would you earn the trust of experienced officers?',
+            'What is the difference between supervision and control?'],
+ 'framework': 'Quality → Real example → Supervisory action → Result → Reflection',
+ 'published': '', 'source': ''},
+
+{'section': 'personal',
+ 'question': '你會點樣形容自己嘅領導風格？',
+ 'answer': '長官，我嘅領導風格係先聽取意見，\n'
+           '再清楚作出決定，最後跟進結果。\n'
+           '\n'
+           '如果工作涉及不同專業範疇，\n'
+           '我會先向相關同事了解實際困難，\n'
+           '避免因為自己掌握資料不足而作出錯誤安排。\n'
+           '\n'
+           '但當方向已經確定，\n'
+           '我會清楚交代各人責任同完成時間，\n'
+           '並主動跟進。\n'
+           '\n'
+           '我認為海關督察需要保持開放態度，\n'
+           '但同時唔可以因為擔心有人唔滿意，\n'
+           '而逃避作出必要決定。',
+ 'follow': ['你係咪太重視其他人意見？', '如果時間唔夠你會點？', '你有咩例子證明自己果斷？'],
+ 'framework': '聆聽 → 判斷 → 明確指示 → 跟進',
+ 'published': '', 'source': ''},
+
+{'section': 'personal',
+ 'question': '你點樣處理工作上嘅壓力？請舉一個具體例子。',
+ 'answer': '長官，我處理壓力嘅方法分為事前同即時兩部分。\n\n'
+           '事前方面，我會將工作按重要同緊急程度排序，'
+           '並預留緩衝時間。\n\n'
+           '即時方面，如果壓力已經出現，'
+           '我會先確認最關鍵嘅任務，'
+           '集中處理，而唔係同時嘗試解決所有問題。\n\n'
+           '例如［真實事件］，當時［壓力來源］，'
+           '我透過［具體方法］，'
+           '最終［結果］。\n\n'
+           '我亦會注意休息同運動，'
+           '避免壓力累積影響判斷。',
+ 'follow': ['你試過壓力大到影響表現嗎？', '你點知道自己需要求助？', '督察壓力更大，你點準備？'],
+ 'framework': '事前管理 → 即時應對 → 例子 → 自我照顧',
+ 'published': '', 'source': ''},
+
+{'section': 'personal',
+ 'question': '你點樣看待規則同彈性之間嘅關係？',
+ 'answer': '長官，我認為規則係工作嘅基礎，'
+           '但執行規則時需要理解背後嘅目的。\n\n'
+           '如果規則清晰，我會嚴格遵守，'
+           '因為一致性係公平嘅前提。\n\n'
+           '但如果情況有特殊之處，'
+           '我會先確認自己嘅權限，'
+           '再按程序請示或記錄理由，'
+           '而唔係自行決定豁免。\n\n'
+           '例如［真實事例］，'
+           '當時［特殊情況］，'
+           '我選擇［做法］，'
+           '因為［理由］。\n\n'
+           '我認為彈性唔係繞過規則，'
+           '而係喺規則框架內作出合理判斷。',
+ 'follow': ['你試過因為守規則而被人話唔靈活嗎？', '如果規則明顯不合理呢？', '督察點平衡執法同彈性？'],
+ 'framework': '規則基礎 → 一致性 → 特殊情況處理 → 例子 → 彈性定義',
+ 'published': '', 'source': ''},
+
+{'section': 'personal',
+ 'question': '請分享一次你需要拒絕別人要求嘅經歷。',
+ 'answer': '長官，我曾經喺［真實情境］需要拒絕一個要求。\n\n'
+           '當時對方希望我［要求內容］，'
+           '但呢個要求同［規則/原則/工作優先次序］有衝突。\n\n'
+           '我冇直接說「唔得」，'
+           '而係先解釋原因，'
+           '再提出［替代方案］。\n\n'
+           '對方最後［結果］。\n\n'
+           '呢次經歷令我明白，'
+           '拒絕唔等於衝突，'
+           '關鍵係態度同理據。\n\n'
+           '海關督察需要喺唔少情況下拒絕唔合規嘅要求，'
+           '我相信呢種做法可以兼顧原則同關係。',
+ 'follow': ['如果對方係你上司呢？', '你試過拒絕之後關係變差嗎？', '拒絕同推卸責任點區分？'],
+ 'framework': '情境 → 衝突 → 解釋 + 替代 → 結果 → 應用',
+ 'published': '', 'source': ''},
+
+{'section': 'personal',
+ 'question': '你點樣確保自己嘅判斷唔會受個人偏見影響？',
+ 'answer': '長官，我唔會假設自己完全冇偏見，'
+           '而係透過方法減少偏見嘅影響。\n\n'
+           '第一，我會刻意尋找相反嘅資訊。\n'
+           '如果初步印象係［判斷］，'
+           '我會問自己：有咩證據可能支持另一個結論？\n\n'
+           '第二，我會同其他人討論。\n'
+           '唔同背景嘅同事可能留意到我忽略嘅角度。\n\n'
+           '第三，我會將事實同推論分開記錄，'
+           '避免將猜測當成證據。\n\n'
+           '例如［真實事例］，'
+           '我透過［方法］，'
+           '避免咗［可能嘅偏見結論］。',
+ 'follow': ['你試過發現自己有偏見嗎？', '如果團隊所有人都同意呢？', '督察點確保下屬判斷客觀？'],
+ 'framework': '承認偏見 → 三個方法 → 例子 → 督察應用',
+ 'published': '', 'source': ''},
+
+{'section': 'personal',
+ 'question': 'What would your previous supervisor say is your biggest area for improvement?',
+ 'answer': 'My previous supervisor would likely say that I sometimes\n'
+           'spend too much time ensuring a task is perfect before\n'
+           'sharing it with others.\n\n'
+           'For example, during [real project], I delayed seeking\n'
+           'feedback because I wanted the work to be complete.\n'
+           'As a result, I missed an opportunity to incorporate\n'
+           'a colleague\'s perspective earlier.\n\n'
+           'I have since started sharing draft work at defined\n'
+           'checkpoints rather than waiting until the end.\n\n'
+           'This has improved both the quality and speed of\n'
+           'my work.\n\n'
+           'I understand that in a supervisory role, timely\n'
+           'communication is more important than personal\n'
+           'perfection.',
+ 'follow': ['Why did you want it to be perfect?', 'How do you decide when a draft is ready?', 'What if your supervisor disagreed with this assessment?'],
+ 'framework': 'Area → Example → Impact → Change → Application',
+ 'published': '', 'source': ''},
+
+{'section': 'personal',
+ 'question': '你點樣看待「服從」同「獨立思考」之間嘅平衡？',
+ 'answer': '長官，我認為兩者唔係對立。\n\n'
+           '服從係紀律部隊嘅基礎。'
+           '上級作出決定後，'
+           '我需要確保自己同團隊按指示執行，'
+           '即使我個人有唔同意見。\n\n'
+           '但獨立思考體現喺執行之前同之後。\n'
+           '執行之前，如果發現指示有明顯問題，'
+           '我應該透過適當渠道提出，'
+           '並提供具體理由。\n\n'
+           '執行之後，如果發現實際情況同預期有出入，'
+           '我應該如實反映，'
+           '而唔係為咗掩飾而調整說法。\n\n'
+           '我認為督察需要同時具備執行力同判斷力。',
+ 'follow': ['如果上級堅持你認為錯誤嘅決定呢？', '你試過提出意見但被拒絕嗎？', '服從同盲從點區分？'],
+ 'framework': '服從基礎 → 執行前反映 → 執行後如實 → 督察特質',
+ 'published': '', 'source': ''},
+
+{'section': 'personal',
+ 'question': '你點樣建立同事對你嘅信任？',
+ 'answer': '長官，我認為信任唔係一次過建立，'
+           '而係透過持續一致嘅行為累積。\n\n'
+           '第一，我講嘅同我做嘅要一致。\n'
+           '如果我話會跟進，就一定會交代結果，'
+           '即使結果係未解決。\n\n'
+           '第二，我唔會將同事嘅功勞當成自己嘅。\n'
+           '團隊做得好，我會清楚指出邊個同事貢獻咗咩。\n\n'
+           '第三，如果出錯，我會承擔自己嘅部分，'
+           '而唔係先搵人負責。\n\n'
+           '例如［真實事例］，'
+           '我透過［做法］，'
+           '令同事願意同我合作。',
+ 'follow': ['你試過失去同事信任嗎？', '如果同事唔信任你，你點修補？', '督察點建立團隊信任？'],
+ 'framework': '信任累積 → 言行一致 → 共享功勞 → 承擔錯誤 → 例子',
+ 'published': '', 'source': ''},
+
+{'section': 'personal',
+ 'question': '你點解認為自己有能力管理比自己年長嘅下屬？',
+ 'answer': '長官，我唔認為年齡係管理能力嘅唯一標準，'
+           '但係我理解年長同事可能擁有更多前線經驗。\n\n'
+           '我嘅做法係先尊重佢哋嘅經驗。\n'
+           '喺作出安排之前，'
+           '我會了解佢哋對實際情況嘅看法，'
+           '避免因為自己資料不足而作出錯誤決定。\n\n'
+           '同時，我亦會清楚交代工作要求同標準，'
+           '確保雙方對責任有共識。\n\n'
+           '如果出現分歧，'
+           '我會以事實同工作目標為基礎討論，'
+           '而唔係以職級壓人。\n\n'
+           '我認為管理年長下屬嘅關鍵，'
+           '係專業表現同公平態度，而唔係年齡。',
+ 'follow': ['如果年長下屬公開質疑你嘅決定呢？', '你點處理下屬認為你唔夠經驗？', '尊重經驗同維持權威點平衡？'],
+ 'framework': '承認經驗差異 → 尊重 → 清晰標準 → 事實導向 → 專業而非年齡',
+ 'published': '', 'source': ''},
+
+{'section': 'personal',
+ 'question': '請分享一次你主動改善工作流程嘅經歷。',
+ 'answer': '長官，我曾經喺［工作崗位］發現［流程問題］，'
+           '例如［具體不便/重複/延誤］。\n\n'
+           '我冇只係抱怨，'
+           '而係先記錄問題出現嘅頻率同影響，'
+           '然後提出［具體改善建議］。\n\n'
+           '我向［負責人］解釋建議嘅好處同可能限制，'
+           '並協助試行。\n\n'
+           '最後［結果］。\n\n'
+           '呢次經歷令我明白，'
+           '改善流程唔一定需要大規模改變，'
+           '有時只需要針對一個具體痛點。\n\n'
+           '我認為督察可以透過類似方式，'
+           '協助團隊提升效率。',
+ 'follow': ['你嘅建議有冇被拒絕？', '點說服唔想改變嘅同事？', '改善後點衡量成效？'],
+ 'framework': '發現問題 → 記錄 → 建議 → 試行 → 結果 → 督察應用',
+ 'published': '', 'source': ''},
+
+{'section': 'personal',
+ 'question': '你點樣處理同事對你嘅負面評價？',
+ 'answer': '長官，我會先分清評價係具體定係籠統。\n\n'
+           '如果係具體，例如「你開會時太長氣」，'
+           '我會檢視實際情況，'
+           '了解對方嘅觀察係咪有道理。\n\n'
+           '如果係籠統，例如「你唔得」，'
+           '我會禮貌咁請對方舉例，'
+           '因為冇具體事例嘅評價好難改善。\n\n'
+           '我唔會即時反駁，'
+           '而係先聽完，'
+           '然後判斷邊部分需要跟進。\n\n'
+           '如果評價涉及誤解，'
+           '我會喺適當時候澄清。\n\n'
+           '我認為督察需要能夠接受建設性批評，'
+           '同時唔會因為惡意評價而動搖。',
+ 'follow': ['你試過收到唔公平嘅評價嗎？', '你會唔會反過來批評對方？', '點區分建設性同惡意批評？'],
+ 'framework': '具體 vs 籠統 → 檢視 → 請求例子 → 判斷 → 澄清',
+ 'published': '', 'source': ''},
+
+{'section': 'personal',
+ 'question': '你點樣看待工作同生活嘅平衡？',
+ 'answer': '長官，我認為工作同生活平衡唔係指兩者永遠各佔一半，'
+           '而係指長期能夠維持可持續嘅狀態。\n\n'
+           '海關督察需要不定時工作，'
+           '所以我理解某些時期工作會佔據較多時間。\n\n'
+           '我嘅做法係喺可行範圍內預先安排，'
+           '例如提前同家人溝通、'
+           '利用休息時間恢復體力、'
+           '避免將所有私人安排集中在同一時段。\n\n'
+           '我亦會注意自己嘅狀態，'
+           '如果長期感到過度疲勞，'
+           '會主動檢視工作安排同尋求支援。\n\n'
+           '我認為負責任嘅表現包括管理好自己嘅狀態。',
+ 'follow': ['你試過因為工作忽略家庭嗎？', '如果連續幾個月都很忙呢？', '督察點照顧下屬嘅平衡？'],
+ 'framework': '可持續定義 → 接受工作要求 → 預先安排 → 自我監察 → 責任',
+ 'published': '', 'source': ''},
+
+{'section': 'personal',
+ 'question': '你點解認為誠信對海關督察特別重要？',
+ 'answer': '長官，我認為誠信對海關督察重要，'
+           '因為督察嘅判斷直接影響他人權利同部門信譽。\n\n'
+           '第一，督察擁有酌情權同管理權。\n'
+           '如果唔誠實，呢啲權力可以被濫用。\n\n'
+           '第二，督察需要監督下屬。\n'
+           '如果自己唔遵守標準，'
+           '就冇立場要求下屬遵守。\n\n'
+           '第三，海關工作涉及敏感資料同執法決定。\n'
+           '公眾對部門嘅信任，'
+           '建立喺人員廉潔嘅基礎上。\n\n'
+           '我認為誠信唔係口號，'
+           '而係體現喺日常細節，'
+           '例如如實記錄、唔隱瞞錯誤、'
+           '唔利用職權獲取私人利益。',
+ 'follow': ['你試過面對誠信考驗嗎？', '如果同事唔誠實你點處理？', '誠信同服從上級有衝突時點算？'],
+ 'framework': '權力 → 監督角色 → 公眾信任 → 日常體現',
+ 'published': '', 'source': ''},
+
+{'section': 'personal',
+ 'question': 'What is the most difficult decision you have had to make?',
+ 'answer': 'The most difficult decision was when I had to choose\n'
+           'between [option A] and [option B] during [situation].\n\n'
+           'Option A offered [benefit] but required [trade-off].\n'
+           'Option B offered [different benefit] but had [different risk].\n\n'
+           'I gathered the relevant facts, considered the impact\n'
+           'on [people affected], and sought advice from [person].\n\n'
+           'I ultimately chose [decision] because [reason].\n\n'
+           'The outcome was [result].\n\n'
+           'I learned that difficult decisions often involve\n'
+           'trade-offs rather than a clearly correct answer.\n'
+           'What matters is making the decision based on available\n'
+           'evidence and being accountable for it.',
+ 'follow': ['What was the hardest trade-off?', 'Did you regret the decision?', 'How would you decide differently now?'],
+ 'framework': 'Situation → Options → Trade-offs → Process → Decision → Outcome → Learning',
+ 'published': '', 'source': ''},
+
+{'section': 'personal',
+ 'question': '你點樣向一個唔同意你嘅人解釋你嘅決定？',
+ 'answer': '長官，我會先了解對方唔同意嘅原因。\n\n'
+           '如果對方嘅反對基於誤解，'
+           '我會澄清事實。\n\n'
+           '如果對方有合理顧慮，'
+           '我會將顧慮納入考慮，'
+           '並解釋我嘅決定點樣處理呢啲顧慮。\n\n'
+           '如果最終決定唔變，'
+           '我會清楚說明理由同限制，'
+           '而唔係只講「這是決定」。\n\n'
+           '例如［真實事例］，'
+           '我透過［方法］，'
+           '令對方理解決定嘅依據。\n\n'
+           '我認為解釋決定唔係為咗說服所有人同意，'
+           '而係讓對方知道決定係經過考慮。',
+ 'follow': ['如果對方仍然不接受呢？', '你試過解釋後改變決定嗎？', '督察點向團隊解釋不受歡迎嘅決定？'],
+ 'framework': '了解原因 → 澄清/納入 → 說明理由 → 例子 → 解釋目的',
+ 'published': '', 'source': ''},
+
+{'section': 'personal',
+ 'question': '你點樣判斷自己係咪適合做督察？',
+ 'answer': '長官，我唔會單憑感覺判斷，'
+           '而係從幾方面評估。\n\n'
+           '第一，我檢視自己過去有冇類似督察嘅經驗。\n'
+           '例如［事例］，我需要協調他人、'
+           '作出決定同承擔結果。\n\n'
+           '第二，我了解督察嘅實際工作要求。\n'
+           '我透過［途徑］了解督察需要輪班、'
+           '管理團隊同處理紀律事宜。\n\n'
+           '第三，我接受自己仍有不足。\n'
+           '我認為適合唔等於已經完全勝任，'
+           '而係願意學習同接受要求。\n\n'
+           '我亦會請教有經驗嘅人，'
+           '聽取佢哋對我真實嘅評價。',
+ 'follow': ['如果有人話你唔適合呢？', '你點知自己唔係只係想像中適合？', '你做過咩實際行動去了解督察工作？'],
+ 'framework': '過去經驗 → 了解要求 → 接受不足 → 外部意見',
+ 'published': '', 'source': ''},
+
+{'section': 'personal',
+ 'question': '你點樣處理一個你唔喜歡但必須合作嘅同事？',
+ 'answer': '長官，我認為工作合作唔需要建立在私人好感之上。\n\n'
+           '首先，我會分清問題係工作表現定係個人風格。\n'
+           '如果係個人風格差異，'
+           '我會提醒自己專注工作目標。\n\n'
+           '如果對方嘅工作方式影響效率，'
+           '我會以具體事例提出，'
+           '而唔係評價對方性格。\n\n'
+           '例如［真實事例］，'
+           '我透過［做法］，'
+           '確保工作順利完成。\n\n'
+           '我認為督察需要能夠同唔同風格嘅人合作，'
+           '並將注意力放在共同目標上。',
+ 'follow': ['如果對方故意阻礙你呢？', '你會唔會向其他人抱怨？', '督察點處理團隊內嘅人際摩擦？'],
+ 'framework': '區分問題 → 專注目標 → 具體溝通 → 例子 → 督察應用',
+ 'published': '', 'source': ''},
+
+{'section': 'personal',
+ 'question': '你點樣確保自己持續學習同進步？',
+ 'answer': '長官，我嘅學習方法包括三部分。\n\n'
+           '第一，從工作反思。\n'
+           '每次完成重要任務後，'
+           '我會簡短檢視邊部分做得好、'
+           '邊部分可以改善。\n\n'
+           '第二，主動尋求意見。\n'
+           '我會請同事或上級指出我可以改善嘅地方，'
+           '而唔係只等年度評核。\n\n'
+           '第三，有系統咁學習。\n'
+           '例如［具體行動］，'
+           '我透過閱讀、課程或練習掌握新知識。\n\n'
+           '我認為督察需要帶頭學習，'
+           '因為部門嘅工作要求會隨時間變化。',
+ 'follow': ['你最近學咗咩新技能？', '你點知自己嘅學習方法有效？', '如果工作太忙點維持學習？'],
+ 'framework': '工作反思 → 外部意見 → 系統學習 → 督察角色',
+ 'published': '', 'source': ''},
+
+{'section': 'personal',
+ 'question': '請說明一次你喺資源不足嘅情況下完成任務嘅經歷。',
+ 'answer': '長官，我曾經喺［真實情境］面對［資源限制］，'
+           '例如時間、人手或預算不足。\n\n'
+           '我首先確認任務嘅核心要求，'
+           '分清必須完成同可以簡化嘅部分。\n\n'
+           '然後我重新分配資源，'
+           '並向［相關人士］解釋調整原因。\n\n'
+           '最後［結果］。\n\n'
+           '呢次經歷令我明白，'
+           '資源不足唔代表質素一定下降，'
+           '關鍵係優先次序同透明溝通。\n\n'
+           '我認為督察經常需要喺限制下作決定，'
+           '呢種思維有實際價值。',
+ 'follow': ['你試過因為資源不足而失敗嗎？', '點說服他人接受簡化方案？', '督察點樣喺人手不足時維持士氣？'],
+ 'framework': '限制 → 核心要求 → 重新分配 → 溝通 → 結果 → 督察應用',
+ 'published': '', 'source': ''},
+
+# ============================================================
+# SECTION: SITUATION (原 14 题 + 新增 22 题 = 36 题)
+# ============================================================
+
+{'section': 'situation',
+ 'question': '你係新調任嘅海關督察，一位資深總關員經常公開質疑你嘅工作安排，你會點處理？',
+ 'answer': '長官，我會先分辨對方提出嘅係專業意見，\n'
+           '定係已經影響團隊正常運作嘅行為。\n'
+           '\n'
+           '如果佢指出工作安排有實際問題，\n'
+           '我會認真聽取，並且喺需要時修正自己嘅決定。\n'
+           '我唔會因為對方職級較低，\n'
+           '就忽略佢多年累積嘅經驗。\n'
+           '\n'
+           '但如果佢多次喺公開場合以不恰當方式表達不滿，\n'
+           '我會安排私下面談，引用具體事例，\n'
+           '了解佢對安排有咩顧慮。\n'
+           '\n'
+           '我會清楚表明，團隊歡迎專業意見，\n'
+           '但亦需要保持互相尊重，\n'
+           '並按合法及適當嘅工作指示履行職責。\n'
+           '\n'
+           '之後我會訂明工作要求及跟進時間，\n'
+           '觀察合作情況有冇改善。\n'
+           '\n'
+           '如果問題持續，或者已經涉及嚴重紀律問題，\n'
+           '我會按部門程序向上級匯報。\n'
+           '\n'
+           '我認為建立威信唔係依靠職級，\n'
+           '而係透過公平、一致同願意承擔責任嘅表現。',
+ 'follow': ['如果佢當眾話你冇經驗，你會點回應？', '如果事後證明佢係啱嘅，你會點處理？', '你點樣避免其他隊員選邊站？'],
+ 'framework': '【管理成熟度框架】\n1. 分辨專業分歧和紀律問題\n2. 尊重同事經驗\n3. 私下了解及溝通\n4. 明確工作標準\n5. 持續跟進及按需要上報',
+ 'published': '', 'source': ''},
+
+{'section': 'situation',
+ 'question': '兩名關員長期不和，交更時互相推卸責任，已經影響其他同事。你會點做？',
+ 'answer': '長官，我會優先確保當前工作有人負責，\n'
+           '避免因為人事問題令服務受到影響。\n'
+           '\n'
+           '之後，我會分別同兩位關員面談，\n'
+           '了解最近幾次交更出現咩問題，\n'
+           '並核對相關工作紀錄。\n'
+           '\n'
+           '如果原因係分工唔清晰，\n'
+           '我會重新訂明交接內容、\n'
+           '負責人同確認方式。\n'
+           '\n'
+           '如果原因涉及私人矛盾，\n'
+           '我會提醒雙方唔需要成為朋友，\n'
+           '但必須保持專業合作。\n'
+           '\n'
+           '我亦會設定一段跟進期，\n'
+           '檢視交接質素同其他隊員嘅意見。\n'
+           '\n'
+           '若涉及欺凌、騷擾或者持續違反紀律，\n'
+           '我會按正式程序處理，\n'
+           '唔會單靠私人調解解決。',
+ 'follow': ['如果其中一位係你嘅朋友呢？', '如果雙方都認為自己冇錯呢？', '你點證明改善措施有效？'],
+ 'framework': '維持工作 → 分別了解 → 核對紀錄 → 明確分工 → 跟進',
+ 'published': '', 'source': ''},
+
+{'section': 'situation',
+ 'question': '有下屬近期經常請病假，其他同事認為佢濫用病假，要求你處分佢。',
+ 'answer': '長官，我唔會單憑請假次數或者其他同事嘅猜測，\n'
+           '就認定有人濫用病假。\n'
+           '\n'
+           '首先，我會處理人手安排，\n'
+           '確保團隊工作可以正常運作，\n'
+           '同時避免工作長期集中喺少數同事身上。\n'
+           '\n'
+           '其次，我會喺權限範圍內了解相關出勤資料，\n'
+           '並安排私下面談，\n'
+           '了解同事有冇需要支援嘅地方。\n'
+           '\n'
+           '我會尊重佢嘅個人私隱，\n'
+           '唔會要求佢向其他隊員公開健康資料。\n'
+           '\n'
+           '如果有客觀資料顯示可能涉及違規，\n'
+           '我會按照人事管理程序交由適當人員跟進。\n'
+           '\n'
+           '最後，我會向團隊交代工作安排，\n'
+           '但唔會披露個別同事嘅私人情況。',
+ 'follow': ['如果有人認為你偏幫佢呢？', '如果同事唔願意透露健康情況呢？', '你點平衡人手需要同員工權益？'],
+ 'framework': '客觀事實 → 人手安排 → 關懷私隱 → 正式程序 → 團隊公平',
+ 'published': '', 'source': ''},
+
+{'section': 'situation',
+ 'question': '另一更同事多次投訴你嘅隊員交更資料唔完整，你會點改善？',
+ 'answer': '長官，我會先向接更同事了解具體例子，\n'
+           '例如欠缺咗邊項資料、\n'
+           '造成咩影響及問題出現嘅頻率。\n'
+           '\n'
+           '對於仍然未完成嘅工作，\n'
+           '我會即時安排核實同補充，\n'
+           '唔會等到調查完成先處理。\n'
+           '\n'
+           '然後，我會私下同涉事隊員討論，\n'
+           '了解係工作量、理解不足，\n'
+           '定係程序本身有改善空間。\n'
+           '\n'
+           '我會考慮使用清晰嘅交更清單，\n'
+           '列明未完成事項、負責人、\n'
+           '重要期限同下一步安排。\n'
+           '\n'
+           '之後我會定期了解接更同事嘅意見，\n'
+           '確認問題係咪真正改善。\n'
+           '\n'
+           '如果隊員明白要求後仍然反覆忽略，\n'
+           '我會按管理程序跟進。',
+ 'follow': ['如果下屬話冇時間交更呢？', '你會唔會當眾批評佢？', '你會用咩指標評估成效？'],
+ 'framework': '了解事例 → 即時補救 → 分析原因 → 改善工具 → 監督成效',
+ 'published': '', 'source': ''},
+
+{'section': 'situation',
+ 'question': '旅客投訴關員態度惡劣，並表示會將片段上載社交平台，你會點處理？',
+ 'answer': '長官，我會先表明自己係負責跟進嘅主管，\n'
+           '並以平靜態度邀請旅客喺合適地方說明情況。\n'
+           '\n'
+           '我會聆聽事件經過，\n'
+           '了解佢認為受到不公平對待嘅具體原因，\n'
+           '並對佢不愉快嘅經歷表示理解。\n'
+           '\n'
+           '我唔會未了解事實就認定同事有錯，\n'
+           '亦唔會因為對方提及社交媒體而拒絕處理投訴。\n'
+           '\n'
+           '如果旅客有相關片段，\n'
+           '我會向佢說明正式提交資料嘅方法，\n'
+           '同時提醒佢注意其他人士嘅私隱。\n'
+           '\n'
+           '之後我會按投訴程序作出紀錄及匯報，\n'
+           '確保相關資料得到妥善保存，\n'
+           '並向旅客交代可以跟進嘅渠道。\n'
+           '\n'
+           '事後如發現服務有不足，\n'
+           '我會安排適當改善，\n'
+           '包括溝通技巧同服務態度方面嘅培訓。',
+ 'follow': ['你會唔會即場要求關員道歉？', '如果旅客話你哋歧視佢呢？', '如果片段已經公開，你點回應傳媒？'],
+ 'framework': '尊重 → 聆聽 → 不預判 → 正式投訴渠道 → 跟進改善',
+ 'published': '', 'source': ''},
+
+{'section': 'situation',
+ 'question': '一名旅客表示唔識中文同英文，亦聽唔明有關申報要求，你會點協助？',
+ 'answer': '長官，我會先確認旅客能夠使用嘅語言，\n'
+           '並安排合適翻譯或傳譯支援。\n'
+           '\n'
+           '喺等候期間，我會使用簡單圖示、\n'
+           '已核實嘅多語言資料同清晰短句，\n'
+           '協助旅客了解目前情況。\n'
+           '\n'
+           '我唔會單憑對方點頭就假設佢已經明白，\n'
+           '而係會請佢用自己嘅說話講返下一步。\n'
+           '\n'
+           '如果內容涉及重要權利或正式程序，\n'
+           '我會確保有合適嘅語言支援，\n'
+           '避免因誤解影響個案處理。\n'
+           '\n'
+           '整個過程會保持耐性同尊重，\n'
+           '並按需要記錄已提供嘅協助。',
+ 'follow': ['如果旅客趕時間呢？', '可唔可以叫另一名陌生旅客翻譯？', '點確認對方真正理解？'],
+ 'framework': '確認語言 → 合適支援 → 簡單解釋 → 確認理解 → 紀錄',
+ 'published': '', 'source': ''},
+
+{'section': 'situation',
+ 'question': '有商戶送禮俾你，話只係多謝你之前提供協助，你會點做？',
+ 'answer': '長官，我會清楚而有禮貌咁拒絕接受禮物。\n'
+           '\n'
+           '我會向對方解釋，\n'
+           '提供合適嘅公共服務係我嘅職責，\n'
+           '唔需要任何私人回報。\n'
+           '\n'
+           '即使對方聲稱冇其他目的，\n'
+           '接受禮物亦可能令人質疑我日後處理相關事務\n'
+           '是否能夠保持公平。\n'
+           '\n'
+           '我會按照部門誠信及利益申報要求，\n'
+           '記錄有關情況並向適當主管匯報。\n'
+           '\n'
+           '如果對方堅持送禮，\n'
+           '或者情況涉及不當要求，\n'
+           '我會透過正式渠道處理。',
+ 'follow': ['如果只係一盒餅呢？', '如果對方係你認識多年嘅朋友呢？', '如果禮物已經寄到辦公室呢？'],
+ 'framework': '拒絕 → 解釋 → 避免利益衝突 → 紀錄及匯報',
+ 'published': '', 'source': ''},
+
+{'section': 'situation',
+ 'question': '你收到一宗懷疑冒牌貨投訴，但涉事攤位由學生經營，你會點樣處理？',
+ 'answer': '長官，我會以客觀事實為基礎，\n'
+           '唔會因為參與者係學生而忽略投訴，\n'
+           '亦唔會未經核實就認定所有參與者有責任。\n'
+           '\n'
+           '我會先了解投訴內容及相關資料，\n'
+           '按部門程序交由合適人員核實。\n'
+           '\n'
+           '由於涉及未成年人，\n'
+           '我會特別注意保障私隱、\n'
+           '適齡溝通同相關程序要求，\n'
+           '避免公開指責或令學生受到不必要嘅標籤。\n'
+           '\n'
+           '我亦會區分實際負責採購、\n'
+           '管理同一般協助嘅人士，\n'
+           '避免將所有責任簡單歸於同一群人。\n'
+           '\n'
+           '後續應根據證據及適用程序處理，\n'
+           '而唔係預先承諾任何結果。\n'
+           '\n'
+           '長遠而言，我會建議加強校園知識產權教育，\n'
+           '協助學生了解採購及使用原創作品時嘅責任。',
+ 'follow': ['如果校方要求低調處理呢？', '如果學生表示完全唔知情呢？', '你點樣平衡教育同公平執法？'],
+ 'framework': '客觀核實 → 未成年人保障 → 區分責任 → 公平處理 → 預防教育',
+ 'published': '', 'source': ''},
+
+{'section': 'situation',
+ 'question': '一間健身中心突然結業，大批會員要求海關即時幫佢哋取回全部款項。',
+ 'answer': '長官，我會先理解會員蒙受損失嘅感受，\n'
+           '並清楚說明海關能夠處理嘅範圍。\n'
+           '\n'
+           '商戶結業本身唔代表一定涉及刑事罪行，\n'
+           '需要根據實際交易情況及相關證據作判斷。\n'
+           '\n'
+           '我會建議會員妥善保存合約、收據、\n'
+           '付款紀錄、廣告及同商戶嘅通訊，\n'
+           '並透過正式渠道提交資料。\n'
+           '\n'
+           '同時，我會解釋海關跟進懷疑不良營商手法，\n'
+           '同消費者追討私人款項係不同程序。\n'
+           '\n'
+           '我唔會向會員保證一定能夠退款，\n'
+           '但會協助佢哋了解可以尋求協助嘅途徑。\n'
+           '\n'
+           '最後，我會將共通問題整理及匯報，\n'
+           '以便相關部門進一步跟進。',
+ 'follow': ['商戶結業係咪一定違反商品說明條例？', '如果會員情緒非常激動呢？', '你會點向傳媒解釋海關角色？'],
+ 'framework': '理解損失 → 澄清職權 → 保存資料 → 正式跟進 → 不作不實承諾',
+ 'published': '', 'source': ''},
+
+{'section': 'situation',
+ 'question': '你發現一名關員將含有市民個人資料嘅文件留喺公共地方，你會點做？',
+ 'answer': '長官，我會即時安排妥善保管文件，\n'
+           '避免更多未獲授權人士接觸。\n'
+           '\n'
+           '之後我會確認文件性質及可能受影響範圍，\n'
+           '按照資料事故處理程序通知上級及相關人員。\n'
+           '\n'
+           '我唔會因為同事話應該冇人睇到，\n'
+           '就自行認定事件毋須跟進。\n'
+           '\n'
+           '我亦會私下了解事件原因，\n'
+           '例如交接安排、工作環境或保管習慣，\n'
+           '並提出具體改善措施。\n'
+           '\n'
+           '如果需要進一步處理，\n'
+           '我會配合正式調查及紀錄要求。',
+ 'follow': ['如果涉事同事係你上司呢？', '如果文件已經被人拍攝呢？', '你會點改善團隊保密意識？'],
+ 'framework': '控制影響 → 確認事實 → 正式匯報 → 檢討原因 → 預防重犯',
+ 'published': '', 'source': ''},
+
+{'section': 'situation',
+ 'question': 'Several members of your team are deliberately delaying routine assignments. How would you respond?',
+ 'answer': 'I would first establish whether the delays are deliberate\n'
+           'or whether there are problems with workload, resources\n'
+           'or communication.\n'
+           '\n'
+           'My immediate responsibility would be to ensure that\n'
+           'essential duties continue without disruption.\n'
+           '\n'
+           'I would then speak to the officers individually and\n'
+           'review specific examples of delayed work.\n'
+           '\n'
+           'If my instructions were unclear, I would correct them\n'
+           'and explain the expected standard. If the problem\n'
+           'involved a lack of training, I would arrange support.\n'
+           '\n'
+           'However, if there were evidence of deliberate\n'
+           'non-compliance, I would document the facts and follow\n'
+           'the appropriate management procedures.\n'
+           '\n'
+           'I would also review progress with the team and report\n'
+           'significant developments to my supervisor.\n'
+           '\n'
+           'My aim would be to restore effective cooperation without\n'
+           'compromising fairness or discipline.',
+ 'follow': ['What if the team believes your workload allocation is unfair?',
+            'How would you maintain morale?',
+            'When would you involve senior management?'],
+ 'framework': 'Maintain service → Establish facts → Listen → Set standards → Follow up',
+ 'published': '', 'source': ''},
+
+{'section': 'situation',
+ 'question': '海關電子服務突然出現故障，大量業界人士未能提交文件，你會點處理？',
+ 'answer': '長官，我會先確認影響範圍，\n'
+           '通知上級同技術支援，\n'
+           '並安排同事向受影響人士提供一致資訊。\n'
+           '\n'
+           '如果部門有正式應變安排，\n'
+           '我會按已批准嘅程序協助業界處理，\n'
+           '而唔會自行免除必要要求。\n'
+           '\n'
+           '我會安排指定同事負責更新資訊、\n'
+           '記錄查詢同跟進緊急個案，\n'
+           '避免多人同時提供矛盾答案。\n'
+           '\n'
+           '如果未有確實恢復時間，\n'
+           '我會如實說明，\n'
+           '並提供下一次更新安排。\n'
+           '\n'
+           '系統恢復後，\n'
+           '我會跟進未完成事項，\n'
+           '避免重複提交或漏處理，\n'
+           '再檢討今次應變安排。',
+ 'follow': ['如果業界要求你保證唔會延誤呢？', '如果技術支援未能提供恢復時間呢？', '你會點處理重複提交嘅情況？'],
+ 'framework': '確認影響 → 通知支援 → 正式應變 → 一致溝通 → 恢復及檢討',
+ 'published': '', 'source': ''},
+
+{'section': 'situation',
+ 'question': '你發現一名下屬經常遲到，但佢嘅工作表現好好。你會點處理？',
+ 'answer': '長官，我會分開處理表現同紀律兩件事。\n\n'
+           '工作表現好值得肯定，'
+           '但準時出勤係基本紀律要求，'
+           '唔可以因為表現好就忽略。\n\n'
+           '我會私下同佢了解遲到原因。\n'
+           '如果係交通、家庭或健康問題，'
+           '我會睇下有冇可行嘅支援或調整空間。\n\n'
+           '如果冇合理原因，'
+           '我會清楚說明出勤要求同團隊影響，'
+           '並訂明改善期限。\n\n'
+           '之後我會記錄同跟進。\n\n'
+           '如果情況持續，'
+           '我會按管理程序處理，'
+           '確保對其他準時同事公平。',
+ 'follow': ['如果佢話因為工作太累呢？', '其他同事投訴點算？', '你點避免打擊佢嘅積極性？'],
+ 'framework': '分開處理 → 了解原因 → 支援或要求 → 跟進 → 公平',
+ 'published': '', 'source': ''},
+
+{'section': 'situation',
+ 'question': '兩名下屬就工作分配問題發生激烈爭執，你會點處理？',
+ 'answer': '長官，我會先分開雙方，'
+           '確保工作場所秩序同安全。\n\n'
+           '然後分別了解各自嘅說法，'
+           '並核對工作分配紀錄。\n\n'
+           '如果爭執源於分配唔清晰，'
+           '我會重新訂明各人責任同完成標準。\n\n'
+           '如果涉及態度或溝通問題，'
+           '我會指出具體行為對團隊嘅影響，'
+           '並要求雙方保持專業。\n\n'
+           '我唔會強迫雙方「和好」，'
+           '但會要求佢哋能夠合作完成工作。\n\n'
+           '之後我會觀察一段時間，'
+           '如果持續影響運作，'
+           '會按程序跟進。',
+ 'follow': ['如果其中一方係你信任嘅人呢？', '如果爭執涉及歧視言論呢？', '你點重建團隊氣氛？'],
+ 'framework': '分開 → 分別了解 → 核對 → 清晰化 → 專業要求 → 跟進',
+ 'published': '', 'source': ''},
+
+{'section': 'situation',
+ 'question': '你嘅團隊有人泄露咗內部工作安排俾外部人士，你會點做？',
+ 'answer': '長官，我會先確認泄露嘅內容、'
+           '影響範圍同可能嘅來源。\n\n'
+           '如果涉及敏感資料或可能影響執法，'
+           '我會即時向上級匯報，'
+           '並按程序保存相關紀錄。\n\n'
+           '我唔會未經調查就指控任何同事。\n\n'
+           '同時，我會提醒團隊保密要求，'
+           '但唔會披露調查細節。\n\n'
+           '如果上級決定進行正式調查，'
+           '我會配合。\n\n'
+           '事後我會檢視團隊嘅資料處理流程，'
+           '例如文件存放、通訊方式同權限設定，'
+           '減少同類風險。',
+ 'follow': ['如果泄露嘅係你信任嘅下屬呢？', '如果外界已經報道咗呢？', '點樣唔令團隊互相猜疑？'],
+ 'framework': '確認事實 → 匯報 → 不預判 → 提醒 → 配合調查 → 流程檢討',
+ 'published': '', 'source': ''},
+
+{'section': 'situation',
+ 'question': '一名市民喺海關辦公室情緒激動，大聲投訴，你會點處理？',
+ 'answer': '長官，我會先確保現場安全同秩序。\n\n'
+           '如果對方情緒激動但冇暴力行為，'
+           '我會以平靜態度邀請佢到一個較安靜嘅地方，'
+           '並表示願意聆聽。\n\n'
+           '我會先讓對方講完，'
+           '唔會中途打斷或即時反駁。\n\n'
+           '然後我會確認佢嘅具體訴求，'
+           '並解釋海關可以處理嘅範圍同程序。\n\n'
+           '如果涉及其他部門，'
+           '我會協助轉介。\n\n'
+           '如果對方出現暴力或威脅行為，'
+           '我會按安全程序處理並尋求支援。',
+ 'follow': ['如果對方拒絕冷靜呢？', '如果佢開始錄影呢？', '你點保護其他同事？'],
+ 'framework': '安全 → 平靜態度 → 聆聽 → 確認訴求 → 解釋範圍 → 安全程序',
+ 'published': '', 'source': ''},
+
+{'section': 'situation',
+ 'question': '你發現下屬喺社交媒體發表咗可能影響部門形象嘅言論，你會點做？',
+ 'answer': '長官，我會先確認言論嘅具體內容同公開程度。\n\n'
+           '如果言論涉及泄露內部資料、'
+           '歧視或明顯不當內容，'
+           '我會向上級匯報，'
+           '並按程序處理。\n\n'
+           '如果言論只係個人意見但可能引起誤解，'
+           '我會私下提醒下屬注意公務員身份嘅公開言論要求。\n\n'
+           '我唔會要求佢刪除言論作為掩飾，'
+           '而係了解原因同提醒可能後果。\n\n'
+           '同時我會檢視團隊有冇需要澄清嘅地方。',
+ 'follow': ['如果言論係針對你嘅管理呢？', '如果已經被傳媒報道呢？', '公務員私人言論嘅界線係咩？'],
+ 'framework': '確認內容 → 分級處理 → 匯報或提醒 → 不掩飾 → 檢視需要',
+ 'published': '', 'source': ''},
+
+{'section': 'situation',
+ 'question': '你被指派處理一宗涉及你認識嘅人嘅個案，你會點做？',
+ 'answer': '長官，我會即時申報利益衝突。\n\n'
+           '即使我認為自己可以公平處理，'
+           '但外界可能質疑，'
+           '而且個人關係可能影響判斷。\n\n'
+           '我會向上級說明情況，'
+           '並請求安排其他人處理或調整我嘅角色。\n\n'
+           '如果上級決定我仍然可以參與部分工作，'
+           '我會嚴格遵守任何附加條件，'
+           '並確保所有決定有紀錄依據。\n\n'
+           '我認為避免利益衝突唔係不信任自己，'
+           '而係維護程序公正同部門信譽。',
+ 'follow': ['如果上級話冇問題呢？', '如果只係好疏遠嘅認識呢？', '你點判斷幾時需要申報？'],
+ 'framework': '即時申報 → 理由 → 請求調整 → 遵守條件 → 程序公正',
+ 'published': '', 'source': ''},
+
+{'section': 'situation',
+ 'question': '團隊中有人經常將自己嘅工作推俾其他人，你會點處理？',
+ 'answer': '長官，我會先確認事實。\n\n'
+           '我會檢視工作分配紀錄同實際完成情況，'
+           '了解係分工唔清晰，'
+           '定係有人刻意逃避責任。\n\n'
+           '如果係分工問題，'
+           '我會重新明確各人責任。\n\n'
+           '如果係個人行為，'
+           '我會私下同該同事討論，'
+           '指出具體事例同團隊影響，'
+           '並要求改善。\n\n'
+           '同時我會關注其他同事嘅負擔，'
+           '避免佢哋因為唔出聲而持續承受額外工作。\n\n'
+           '如果情況持續，'
+           '我會按管理程序跟進。',
+ 'follow': ['如果佢話自己唔識做呢？', '其他同事唔敢投訴點算？', '你點避免自己變成微管理？'],
+ 'framework': '確認事實 → 分清原因 → 明確責任 → 私下討論 → 關注團隊 → 程序跟進',
+ 'published': '', 'source': ''},
+
+{'section': 'situation',
+ 'question': '你發現一項沿用多年嘅工作程序可能已經過時，但同事都習慣咗。你會點做？',
+ 'answer': '長官，我會先了解程序嘅原意同實際運作。\n\n'
+           '我會記錄現時程序造成嘅具體問題，'
+           '例如時間、錯誤率或使用者不便。\n\n'
+           '然後我會提出改善建議，'
+           '但唔會假設新方法一定更好。\n\n'
+           '我會搵機會試行，'
+           '並收集同事嘅實際經驗。\n\n'
+           '如果試行結果正面，'
+           '我會按程序建議正式檢討。\n\n'
+           '如果同事反對，'
+           '我會了解佢哋嘅顧慮，'
+           '因為習慣背後可能有用戶未留意嘅理由。',
+ 'follow': ['如果試行失敗呢？', '點說服唔想改變嘅資深同事？', '你點判斷改變係咪值得？'],
+ 'framework': '了解原意 → 記錄問題 → 建議 → 試行 → 收集意見 → 正式檢討',
+ 'published': '', 'source': ''},
+
+{'section': 'situation',
+ 'question': '你嘅下屬同你嘅上級有私人過節，下屬向你抱怨。你會點處理？',
+ 'answer': '長官，我會先聆聽下屬嘅說法，'
+           '但唔會介入私人過節。\n\n'
+           '我會區分問題係私人關係定係工作安排。\n'
+           '如果係工作安排問題，'
+           '我會根據實際工作要求處理。\n\n'
+           '如果係私人過節，'
+           '我會提醒下屬工作場合需要保持專業，'
+           '並唔會因為私人關係而偏袒任何一方。\n\n'
+           '我唔會將下屬嘅抱怨直接轉述俾上級，'
+           '除非涉及工作權益或紀律問題。\n\n'
+           '我認為督察需要喺上下級之間保持中立同專業。',
+ 'follow': ['如果上級確實針對佢呢？', '如果下屬要求你選邊站呢？', '你點保護下屬嘅合理權益？'],
+ 'framework': '聆聽 → 區分 → 工作要求 → 專業提醒 → 中立 → 權益界線',
+ 'published': '', 'source': ''},
+
+{'section': 'situation',
+ 'question': '海關熱線接到大量重複投訴，但每宗都涉及唔同商戶。你會點處理？',
+ 'answer': '長官，我會先分析投訴嘅共通點。\n\n'
+           '如果重複嘅係同一類手法，'
+           '例如某種不良營商行為，'
+           '我會整理資料，'
+           '協助識別是否需要針對性行動或宣傳教育。\n\n'
+           '如果每宗個案獨立，'
+           '我會確保每宗投訴都按程序記錄同轉介，'
+           '唔會因為數量多而忽略個別差異。\n\n'
+           '我亦會留意熱線同事嘅工作量，'
+           '必要時調整資源或提供支援。\n\n'
+           '同時，我會透過合適渠道向公眾發布共通資訊，'
+           '減少重複查詢。',
+ 'follow': ['如果投訴涉及同一個集團呢？', '點樣唔令市民覺得被敷衍？', '你點衡量宣傳教育嘅成效？'],
+ 'framework': '分析共通 → 分類處理 → 個別記錄 → 資源調整 → 公眾資訊',
+ 'published': '', 'source': ''},
+
+{'section': 'situation',
+ 'question': '你發現一名同事經常喺工作時間處理私人事務，你會點做？',
+ 'answer': '長官，我會先觀察一段時間，'
+           '確認情況嘅頻率同影響。\n\n'
+           '如果只係偶爾短時間，'
+           '例如接聽緊急電話，'
+           '我未必需要介入。\n\n'
+           '但如果情況持續並影響工作，'
+           '我會私下提醒對方，'
+           '指出具體觀察同工作要求。\n\n'
+           '我唔會一開始就向上級匯報，'
+           '除非涉及嚴重問題或對方拒絕改善。\n\n'
+           '如果對方有困難，'
+           '我會了解係咪需要支援。\n\n'
+           '我認為管理需要兼顧工作要求同對同事嘅理解。',
+ 'follow': ['如果佢係你朋友呢？', '如果影響到其他人嘅工作量呢？', '幾時應該升級處理？'],
+ 'framework': '觀察 → 判斷影響 → 私下提醒 → 支援或要求 → 升級界線',
+ 'published': '', 'source': ''},
+
+{'section': 'situation',
+ 'question': '一名市民要求你提供一啲你無權限處理嘅資料，並表示「之前有人都係咁俾我」。你會點回應？',
+ 'answer': '長官，我會禮貌咁說明我嘅職權範圍。\n\n'
+           '我唔會因為對方話「之前有人咁做」'
+           '就假設自己有權限。\n\n'
+           '我會解釋邊部分我可以協助，'
+           '邊部分需要透過正式渠道申請或由其他部門處理。\n\n'
+           '如果對方堅持，'
+           '我會建議佢提出書面查詢或投訴，'
+           '讓部門正式回覆。\n\n'
+           '我唔會評論「之前有人」嘅做法是否正確，'
+           '而係專注於現行程序同我嘅權限。',
+ 'follow': ['如果對方話要投訴你呢？', '如果之前確實有人違規呢？', '你點拒絕而唔令對方覺得被刁難？'],
+ 'framework': '說明職權 → 不假設 → 解釋可協助範圍 → 正式渠道 → 專注程序',
+ 'published': '', 'source': ''},
+
+{'section': 'situation',
+ 'question': '你嘅團隊需要喺短時間內完成一項臨時任務，但有人表示唔願意加班。你會點處理？',
+ 'answer': '長官，我會先了解唔願意加班嘅原因。\n\n'
+           '如果係家庭、健康或其他合理困難，'
+           '我會睇下有冇調整空間，'
+           '例如重新分配工作或調整時段。\n\n'
+           '如果只係意願問題，'
+           '我會說明任務嘅緊急性同團隊影響，'
+           '並請求佢考慮。\n\n'
+           '我唔會強迫，'
+           '但會確保願意加班嘅同事唔會因為其他人唔參與而承受不合理負擔。\n\n'
+           '如果最終人手不足，'
+           '我會向上級反映實際限制。\n\n'
+           '我認為督察需要兼顧任務要求同同事嘅實際情況。',
+ 'follow': ['如果任務涉及緊急執法呢？', '如果唔願意加班嘅同事平時表現好好呢？', '你點避免團隊分化？'],
+ 'framework': '了解原因 → 調整空間 → 說明影響 → 保護願意者 → 反映限制',
+ 'published': '', 'source': ''},
+
+{'section': 'situation',
+ 'question': '你發現下屬之間流傳一些關於你嘅不實傳言，你會點處理？',
+ 'answer': '長官，我會先判斷傳言嘅性質同影響。\n\n'
+           '如果只係無傷大雅嘅閒聊，'
+           '我可能唔需要直接回應，'
+           '而係繼續以一致嘅表現建立信任。\n\n'
+           '如果傳言影響團隊運作或涉及嚴重指控，'
+           '我會喺合適場合澄清事實，'
+           '但唔會逐個同事追問來源。\n\n'
+           '如果傳言涉及歧視、騷擾或誠信問題，'
+           '我會按程序處理。\n\n'
+           '我認為督察需要能夠承受一定嘅誤解，'
+           '但同時唔可以放任不實資訊破壞團隊信任。',
+ 'follow': ['你試過被下屬誤解嗎？', '如果傳言係真嘅一部分呢？', '你點區分閒聊同惡意散播？'],
+ 'framework': '判斷性質 → 分級回應 → 澄清或程序 → 承受誤解 → 維護信任',
+ 'published': '', 'source': ''},
+
+{'section': 'situation',
+ 'question': '你被要求執行一項你個人唔認同嘅政策，你會點做？',
+ 'answer': '長官，我會先確保自己清楚理解政策嘅內容同理由。\n\n'
+           '如果只係我個人偏好唔同，'
+           '我會按要求執行，'
+           '因為公務員需要服從合法政策。\n\n'
+           '但如果我發現政策執行上有明顯問題，'
+           '例如同現行法例衝突或造成不合理後果，'
+           '我會透過適當渠道向上級反映，'
+           '並提供具體事例。\n\n'
+           '喺政策未改變之前，'
+           '我仍然會專業咁執行，'
+           '唔會因為個人唔認同而消極對待。\n\n'
+           '我認為督察需要區分個人意見同專業責任。',
+ 'follow': ['如果政策涉及道德爭議呢？', '你試過反映意見但冇改變嗎？', '點樣唔令下屬覺得你唔支持政策？'],
+ 'framework': '理解政策 → 服從合法要求 → 適當渠道反映 → 專業執行 → 區分個人與責任',
+ 'published': '', 'source': ''},
+
+{'section': 'situation',
+ 'question': '你發現一名下屬嘅工作錯誤可能導致市民損失，但錯誤係你之前批准嘅。你會點做？',
+ 'answer': '長官，我會即時處理市民可能損失嘅問題，'
+           '優先確保影響受到控制。\n\n'
+           '然後我會向上級如實報告，'
+           '包括我批准嘅部分。\n\n'
+           '我唔會將責任全部推俾下屬，'
+           '因為批准係我嘅決定。\n\n'
+           '同時我會同下屬檢視錯誤原因，'
+           '了解係程序問題、溝通問題定係判斷問題，'
+           '並提出改善。\n\n'
+           '我認為督察需要承擔自己嘅決定，'
+           '即使後果唔理想。',
+ 'follow': ['如果下屬隱瞞咗部分資訊呢？', '市民已經受損點補救？', '你點避免類似錯誤？'],
+ 'framework': '控制影響 → 如實報告 → 承擔批准責任 → 檢視原因 → 改善',
+ 'published': '', 'source': ''},
+
+{'section': 'situation',
+ 'question': '你嘅團隊有人提出一個你認為不可行嘅建議，但佢好堅持。你會點處理？',
+ 'answer': '長官，我會先讓對方完整說明建議同理由。\n\n'
+           '然後我會指出我認為不可行嘅具體原因，'
+           '例如資源、時間、法規或風險。\n\n'
+           '我唔會只講「唔得」，'
+           '而係會問對方有冇考慮某啲限制，'
+           '或者建議佢修改方案。\n\n'
+           '如果對方仍然堅持，'
+           '我會建議進行小規模試行或收集更多資料，'
+           '讓事實決定。\n\n'
+           '如果最終決定唔採用，'
+           '我會清楚解釋原因，'
+           '並肯定對方提出建議嘅積極性。',
+ 'follow': ['如果對方越級上報呢？', '如果建議其實有你睇唔到嘅好處呢？', '你點鼓勵團隊繼續提意見？'],
+ 'framework': '聆聽 → 具體原因 → 對話 → 試行或資料 → 清楚解釋 → 肯定積極性',
+ 'published': '', 'source': ''},
+
+{'section': 'situation',
+ 'question': '你發現有同事喺工作場所飲酒後返回崗位，你會點做？',
+ 'answer': '長官，我會即時處理安全風險。\n\n'
+           '如果同事明顯受酒精影響，'
+           '我會確保佢唔會繼續執行可能涉及安全或執法嘅工作，'
+           '並通知上級。\n\n'
+           '我唔會自行判斷佢是否適合繼續工作，'
+           '而係按程序交由合適人員評估。\n\n'
+           '同時我會留意對方是否需要醫療協助。\n\n'
+           '事後我會按程序記錄同配合跟進。\n\n'
+           '我認為工作場所安全同紀律唔可以妥協，'
+           '但處理方式需要專業同尊重。',
+ 'follow': ['如果佢係你朋友呢？', '如果佢話只係飲咗少少呢？', '你點保護其他同事？'],
+ 'framework': '即時安全 → 停止相關工作 → 通知上級 → 醫療考慮 → 記錄配合',
+ 'published': '', 'source': ''},
+
+{'section': 'situation',
+ 'question': '你收到匿名投訴，指你嘅團隊有人歧視某類市民。你會點處理？',
+ 'answer': '長官，我會認真對待投訴，'
+           '但唔會未經調查就認定任何人違規。\n\n'
+           '我會先了解投訴嘅具體內容，'
+           '包括所指嘅行為、時間、對象同頻率。\n\n'
+           '如果投訴涉及嚴重指控，'
+           '我會向上級匯報並按程序處理。\n\n'
+           '同時我會提醒團隊專業操守要求，'
+           '但唔會披露投訴細節或指控任何人。\n\n'
+           '如果調查發現問題屬實，'
+           '我會按要求跟進改善。\n\n'
+           '如果投訴不實，'
+           '我也會檢視有冇制度上需要澄清嘅地方。',
+ 'follow': ['如果投訴針對你信任嘅下屬呢？', '如果團隊因此氣氛緊張呢？', '點樣保護投訴人同被投訴人？'],
+ 'framework': '認真對待 → 了解具體 → 匯報程序 → 提醒操守 → 跟進 → 制度檢視',
+ 'published': '', 'source': ''},
+
+{'section': 'situation',
+ 'question': '你嘅團隊需要執行一項不受市民歡迎嘅檢查行動，有市民開始圍觀同起哄。你會點做？',
+ 'answer': '長官，我會優先確保現場安全同秩序。\n\n'
+           '我會指示團隊保持冷靜，'
+           '繼續按程序執行工作，'
+           '但避免同市民發生不必要嘅言語衝突。\n\n'
+           '如果圍觀影響行動，'
+           '我會安排同事設置適當範圍，'
+           '並向上級報告現場情況。\n\n'
+           '如果有市民提出問題，'
+           '我會安排指定同事以簡潔方式解釋行動依據，'
+           '但唔會披露個別個案細節。\n\n'
+           '如果出現暴力或威脅，'
+           '我會按安全程序處理。',
+ 'follow': ['如果市民開始錄影呢？', '如果團隊有人情緒受影響呢？', '你點決定幾時需要撤退？'],
+ 'framework': '安全秩序 → 冷靜執行 → 設置範圍 → 報告 → 簡潔解釋 → 安全程序',
+ 'published': '', 'source': ''},
+
+{'section': 'situation',
+ 'question': '你發現自己嘅決定係錯誤嘅，但已經向團隊宣布咗。你會點做？',
+ 'answer': '長官，我會盡快更正。\n\n'
+           '我會向團隊清楚說明之前嘅決定有誤，'
+           '並解釋更正後嘅安排同原因。\n\n'
+           '我唔會因為擔心影響威信而拖延或掩飾，'
+           '因為錯誤嘅決定持續越久，'
+           '影響越大。\n\n'
+           '同時我會承擔責任，'
+           '唔會將錯誤歸咎於其他人或資訊不足。\n\n'
+           '事後我會檢視自己嘅決策過程，'
+           '了解邊個環節可以改善。\n\n'
+           '我認為承認錯誤唔會削弱領導，'
+           '反而建立可信度。',
+ 'follow': ['你試過因為認錯而被輕視嗎？', '如果更正會造成混亂呢？', '你點避免倉促決定？'],
+ 'framework': '盡快更正 → 說明原因 → 不掩飾 → 承擔 → 檢視過程 → 可信度',
+ 'published': '', 'source': ''},
+
+{'section': 'situation',
+ 'question': '你嘅下屬要求你為佢嘅錯誤保密，唔好向上級報告。你會點做？',
+ 'answer': '長官，我會視乎錯誤嘅性質同後果。\n\n'
+           '如果係輕微且已經糾正嘅問題，'
+           '而部門程序容許喺管理層面處理，'
+           '我可能會喺適當範圍內處理，'
+           '但唔會承諾完全保密。\n\n'
+           '如果錯誤涉及市民權益、'
+           '執法公正、安全或嚴重紀律問題，'
+           '我必須按程序報告，'
+           '唔可以因為私人關係而隱瞞。\n\n'
+           '我會向對方解釋點解我需要報告，'
+           '並確保報告內容準確同公平。\n\n'
+           '我認為督察嘅責任包括維護制度嘅完整性。',
+ 'follow': ['如果對方係你最好嘅朋友呢？', '如果錯誤只係一時疏忽呢？', '你點樣喺報告同時支持對方？'],
+ 'framework': '視乎性質 → 輕微管理處理 → 嚴重必須報告 → 解釋 → 準確公平',
+ 'published': '', 'source': ''},
+
+# ============================================================
+# SECTION: DEPARTMENT (原 13 题 + 新增 20 题 = 33 题)
+# ============================================================
+
+{'section': 'department',
+ 'question': '你可唔可以介紹香港海關嘅主要職能？',
+ 'answer': '長官，我會將香港海關嘅主要工作分為四個範疇。\n'
+           '\n'
+           '第一，保障社會安全，包括反走私、\n'
+           '緝毒及維護國家安全等職責。\n'
+           '\n'
+           '第二，保障政府收入，\n'
+           '包括應課稅品嘅稅收保障及徵收工作。\n'
+           '\n'
+           '第三，維護市場秩序，\n'
+           '例如保障知識產權、消費者權益，\n'
+           '以及監管指定行業。\n'
+           '\n'
+           '第四，便利合法商貿，\n'
+           '包括改善清關服務、推動貿易數字化，\n'
+           '以及加強同其他海關機構嘅合作。\n'
+           '\n'
+           '我認為香港海關嘅特色，\n'
+           '係需要同時兼顧公共安全、經濟發展同市民利益。\n'
+           '\n'
+           '作為督察，\n'
+           '除咗要了解各項工作，\n'
+           '亦需要確保團隊以專業同公平嘅態度履行責任。',
+ 'follow': ['邊一項工作最容易被市民忽略？', '點解便利商貿都係海關嘅工作？', '你最希望接觸邊個範疇？'],
+ 'framework': '社會安全 → 稅收保障 → 市場秩序 → 便利商貿 → 督察角色',
+ 'published': '', 'source': ''},
+
+{'section': 'department',
+ 'question': '海關督察嘅主要職責係咩？',
+ 'answer': '長官，海關督察嘅工作可以分為前線職責、\n'
+           '人員監督及行政管理三方面。\n'
+           '\n'
+           '前線方面，\n'
+           '督察需要帶領及參與相關執法工作，\n'
+           '例如保障稅收、反走私、緝毒同保護知識產權。\n'
+           '\n'
+           '管理方面，\n'
+           '需要監督轄下同事嘅工作，\n'
+           '確保工作質素、紀律同專業標準。\n'
+           '\n'
+           '行政方面，\n'
+           '需要協助高級督察處理人事及辦公室事務。\n'
+           '\n'
+           '我亦明白呢個職位涉及不定時工作，\n'
+           '需要具備適應能力同承擔精神。\n'
+           '\n'
+           '我認為督察最重要嘅責任，\n'
+           '係令團隊清楚知道工作目標，\n'
+           '並對自己作出嘅決定負責。',
+ 'follow': ['行政工作點解重要？', '督察同關員嘅責任有咩分別？', '你覺得最難適應係邊一方面？'],
+ 'framework': '前線工作 → 人員監督 → 行政管理 → 工作要求 → 個人理解',
+ 'published': '',
+ 'source': 'https://www.customs.gov.hk/tc/about-us/recruitment-information/inspector/index.html'},
+
+{'section': 'department',
+ 'question': 'What are the main responsibilities of an Inspector of Customs and Excise?',
+ 'answer': 'An Inspector is responsible for both frontline duties\n'
+           'and supervision.\n'
+           '\n'
+           'The role includes leading and participating in work\n'
+           'related to revenue protection, anti-smuggling,\n'
+           'anti-narcotics and intellectual property protection.\n'
+           '\n'
+           'Inspectors also supervise the work of their team\n'
+           'and assist Senior Inspectors with personnel matters\n'
+           'and office administration.\n'
+           '\n'
+           'In my view, these responsibilities are closely connected.\n'
+           'An Inspector must understand frontline difficulties\n'
+           'before making decisions about staffing and workload.\n'
+           '\n'
+           'The position therefore requires integrity, communication,\n'
+           'sound judgement and the ability to remain accountable\n'
+           'for the performance of a team.',
+ 'follow': ['Why is administrative work important?',
+            'Which responsibility would be most challenging for you?',
+            'How would you support an inexperienced officer?'],
+ 'framework': 'Frontline duties → Supervision → Administration → Leadership',
+ 'published': '',
+ 'source': 'https://www.customs.gov.hk/tc/about-us/recruitment-information/inspector/index.html'},
+
+{'section': 'department',
+ 'question': '香港海關嘅抱負、使命同信念有咩分別？',
+ 'answer': '長官，我理解抱負係部門希望達到嘅長遠方向，\n'
+           '使命係部門需要履行嘅具體責任，\n'
+           '而信念就係同事履行職責時應該遵守嘅價值觀。\n'
+           '\n'
+           '例如維護國家安全、\n'
+           '保障社會利益同促進合法貿易，\n'
+           '反映海關嘅整體發展方向。\n'
+           '\n'
+           '而保障稅收、知識產權同消費者權益，\n'
+           '就係實際工作例子。\n'
+           '\n'
+           '至於信念，\n'
+           '包括愛國和忠誠、專業和尊重、\n'
+           '合法和公正、問責和誠信、\n'
+           '遠見和創新。\n'
+           '\n'
+           '如果我成為督察，\n'
+           '我會將呢啲價值觀落實喺日常工作，\n'
+           '例如公平分配工作、\n'
+           '如實記錄問題同尊重不同服務對象。',
+ 'follow': ['你覺得邊一項信念最難實踐？', '點解遠見同創新對海關重要？', '如果效率同公平出現張力，你點處理？'],
+ 'framework': '抱負＝方向 → 使命＝責任 → 信念＝行事原則 → 實際例子',
+ 'published': '', 'source': ''},
+
+{'section': 'department',
+ 'question': '香港海關同入境事務處有咩分別？',
+ 'answer': '長官，簡單而言，\n'
+           '香港海關喺口岸主要處理貨物、\n'
+           '行李同相關物品嘅清關及管制事宜，\n'
+           '而入境事務處主要處理人員出入境、\n'
+           '旅行證件同逗留資格等事宜。\n'
+           '\n'
+           '例如一名旅客抵港，\n'
+           '入境處負責處理佢嘅入境手續，\n'
+           '海關就負責相關物品嘅申報及清關事宜。\n'
+           '\n'
+           '不過，兩個部門嘅職責並唔只限於口岸。\n'
+           '香港海關亦負責消費者保障、\n'
+           '知識產權同多項商貿監管工作。\n'
+           '\n'
+           '我認為前線人員需要清楚自己嘅職權，\n'
+           '亦要懂得將查詢轉介俾適當部門。',
+ 'follow': ['海關有冇市區工作？', '旅客問你簽證問題，你會點回答？', '兩個部門可以點樣改善協作？'],
+ 'framework': '主要職能 → 旅客例子 → 口岸以外工作 → 跨部門合作',
+ 'published': '', 'source': ''},
+
+{'section': 'department',
+ 'question': '點解香港係自由港，但係仍然需要香港海關？',
+ 'answer': '長官，自由港並唔代表完全冇進出口規管。\n'
+           '\n'
+           '香港一般唔對進出口貨物徵收關稅，\n'
+           '但仍然有應課稅品制度，\n'
+           '亦有不同類別貨物需要遵守相關規定。\n'
+           '\n'
+           '海關除咗保障稅收，\n'
+           '亦負責反走私、緝毒、\n'
+           '保障知識產權同消費者權益等工作。\n'
+           '\n'
+           '對國際貿易中心而言，\n'
+           '有效嘅監管有助建立一個公平、\n'
+           '可靠同可預期嘅營商環境。\n'
+           '\n'
+           '所以我認為自由貿易同有效監管\n'
+           '係可以互相配合嘅。',
+ 'follow': ['關稅同應課稅品稅款有咩分別？', '香港有邊幾類應課稅品？', '如果取消海關，會有咩影響？'],
+ 'framework': '自由港概念 → 規管需要 → 海關職能 → 商貿信譽',
+ 'published': '', 'source': ''},
+
+{'section': 'department',
+ 'question': '香港有邊四類應課稅品？',
+ 'answer': '長官，香港四類應課稅品分別係：\n'
+           '\n'
+           '第一，酒類；\n'
+           '第二，煙草；\n'
+           '第三，若干碳氫油類；\n'
+           '第四，甲醇。\n'
+           '\n'
+           '海關負責相關稅收保障及徵收工作。\n'
+           '\n'
+           '需要注意，屬於應課稅品類別，\n'
+           '唔代表所有相關產品都適用相同稅率，\n'
+           '部分產品可以有零稅率或其他適用安排。\n'
+           '\n'
+           '因此，向市民提供資料時，\n'
+           '我會以最新官方稅率表及適用規定為準。',
+ 'follow': ['點解應課稅品唔等於所有商品？', '邊啲酒類可以適用零稅率？', '保障稅收對守法商戶有咩意義？'],
+ 'framework': '四類貨品 → 稅收職責 → 稅率差異 → 官方核實',
+ 'published': '', 'source': ''},
+
+{'section': 'department',
+ 'question': '你點樣向第一次來港嘅旅客解釋紅綠通道？',
+ 'answer': '長官，我會用簡單語言解釋，\n'
+           '紅通道係申報通道，\n'
+           '綠通道係毋須申報通道。\n'
+           '\n'
+           '如果旅客攜有需要申報嘅物品，\n'
+           '例如受管制物品、\n'
+           '不符合免稅優惠或超出豁免數量嘅應課稅品，\n'
+           '就應該按要求使用紅通道。\n'
+           '\n'
+           '另外，經指明管制站抵港，\n'
+           '如果攜有總值高於十二萬港元或等值外幣\n'
+           '嘅現金類物品，亦需要按規定申報。\n'
+           '\n'
+           '如果旅客唔肯定自己嘅情況，\n'
+           '我會鼓勵佢主動向海關人員查詢，\n'
+           '而唔係自行猜測。',
+ 'follow': ['紅通道係咪代表旅客已經犯法？', '申報係咪等於一定可以攜帶有關物品？', '你點樣協助唔熟悉香港規定嘅旅客？'],
+ 'framework': '通道用途 → 申報情況 → 現金類物品 → 主動查詢',
+ 'published': '',
+ 'source': 'https://www.customs.gov.hk/tc/service-enforcement-information/passenger-clearance/red-green-channel-system/index.html'},
+
+{'section': 'department',
+ 'question': '十二萬港元係咪旅客可以攜帶現金入境嘅最高限額？',
+ 'answer': '長官，十二萬港元係相關申報制度嘅門檻，\n'
+           '唔應該簡單理解為攜帶現金嘅最高限額。\n'
+           '\n'
+           '經指明管制站抵達香港嘅人士，\n'
+           '如果管有總值高於十二萬港元\n'
+           '或等值外幣嘅現金類物品，\n'
+           '需要按照規定作出申報。\n'
+           '\n'
+           '制度涉及嘅物品亦唔只係紙幣，\n'
+           '仲包括符合相關定義嘅不記名可轉讓票據。\n'
+           '\n'
+           '我認為向旅客解釋時，\n'
+           '最重要係分清楚申報責任同禁止攜帶嘅分別，\n'
+           '避免令人誤以為申報本身代表違法。',
+ 'follow': ['現金類物品包括啲咩？', '外幣應唔應該計算在內？', '點解香港需要呢個制度？'],
+ 'framework': '門檻並非上限 → 適用情況 → 物品範圍 → 制度目的',
+ 'published': '',
+ 'source': 'https://www.customs.gov.hk/tc/service-enforcement-information/passenger-clearance/red-green-channel-system/index.html'},
+
+{'section': 'department',
+ 'question': '咩係香港認可經濟營運商計劃（AEO）？',
+ 'answer': '長官，AEO 即係 Authorized Economic Operator。\n'
+           '\n'
+           '香港認可經濟營運商計劃係一項自願參與嘅認證制度，\n'
+           '鼓勵參與國際供應鏈嘅企業\n'
+           '建立良好嘅管理及安全標準。\n'
+           '\n'
+           '符合相關要求嘅企業，\n'
+           '可以獲得認證及享有相應嘅貿易便利。\n'
+           '\n'
+           '我認為計劃嘅重要性，\n'
+           '係將海關同業界由單純監管關係，\n'
+           '發展成共同維護合法貿易嘅合作夥伴。\n'
+           '\n'
+           '對香港而言，\n'
+           '呢種合作有助提高物流效率，\n'
+           '亦有助維持國際商貿信譽。',
+ 'follow': ['中小企參與有咩困難？', 'AEO互認安排係咩意思？', '你會點樣向業界推廣呢項計劃？'],
+ 'framework': '英文全寫 → 自願認證 → 企業效益 → 香港競爭力',
+ 'published': '', 'source': ''},
+
+{'section': 'department',
+ 'question': '咩係內地與香港貨物「一單兩報」？',
+ 'answer': '長官，「一單兩報」係便利內地同香港\n'
+           '跨境貨運資料提交嘅安排。\n'
+           '\n'
+           '企業可以透過相關服務重用道路貨物資料，\n'
+           '減少兩地申報時重複輸入相同內容嘅需要。\n'
+           '\n'
+           '對業界而言，\n'
+           '可以節省行政時間，\n'
+           '減少重複輸入造成嘅錯誤，\n'
+           '亦有助降低處理文件嘅成本。\n'
+           '\n'
+           '不過，便利措施唔代表取消申報責任，\n'
+           '企業仍然需要確保資料準確，\n'
+           '並遵守兩地適用要求。\n'
+           '\n'
+           '我認為呢項安排體現咗\n'
+           '兩地透過制度銜接改善物流效率。',
+ 'follow': ['一單兩報同貿易單一窗口有咩分別？', '點解數據準確性仍然重要？', '對大灣區中小企有咩好處？'],
+ 'framework': '安排目的 → 減少重複 → 企業效益 → 合規責任',
+ 'published': '',
+ 'source': 'https://www.customs.gov.hk/tc/service-enforcement-information/trade-facilitation/single-submission-for-dual-declaration/index.html'},
+
+{'section': 'department',
+ 'question': '你可唔可以解釋『中轉易』對香港物流業嘅作用？',
+ 'answer': '長官，「中轉易」係自由貿易協定中轉貨物便利計劃。\n'
+           '\n'
+           '部分自由貿易協定對經第三地中轉嘅貨物，\n'
+           '設有特定運輸及未再加工要求。\n'
+           '\n'
+           '香港海關透過相關服務，\n'
+           '協助符合條件嘅貿易商取得中轉確認書，\n'
+           '以支持佢哋向有關進口地申請關稅優惠。\n'
+           '\n'
+           '呢項安排嘅價值，\n'
+           '係令企業選擇香港作為中轉地時，\n'
+           '仍然有機會符合相關優惠要求。\n'
+           '\n'
+           '我認為有助提升香港作為物流樞紐嘅吸引力，\n'
+           '但最終優惠資格仍然要視乎適用協定及進口地規定。',
+ 'follow': ['中轉確認書有咩作用？', '點解貨物有冇再加工咁重要？', '係咪取得確認書就一定享有優惠？'],
+ 'framework': '協定背景 → 中轉服務 → 確認書 → 經濟效益 → 限制',
+ 'published': '',
+ 'source': 'https://www.customs.gov.hk/tc/service-enforcement-information/trade-facilitation/fta/index.html'},
+
+{'section': 'department',
+ 'question': '咩係貿易單一窗口？點解對香港重要？',
+ 'answer': '長官，貿易單一窗口（Trade Single Window）\n'
+           '係一個方便業界向政府提交貿易文件嘅電子平台。\n'
+           '\n'
+           '傳統上，企業可能需要透過不同渠道處理文件，\n'
+           '增加行政時間同重複輸入資料嘅機會。\n'
+           '\n'
+           '透過一站式電子服務，\n'
+           '可以改善文件提交同處理流程，\n'
+           '亦有助企業掌握進度。\n'
+           '\n'
+           '我認為推動數字化除咗要考慮效率，\n'
+           '亦要重視系統穩定、資料保障、\n'
+           '用戶培訓同中小企嘅適應能力。\n'
+           '\n'
+           '作為督察，我會重視前線使用者嘅意見，\n'
+           '協助將實際問題反映俾相關單位。',
+ 'follow': ['如果中小企唔熟悉電子服務呢？', '電子化最大挑戰係咩？', '你會點衡量平台有冇改善效率？'],
+ 'framework': '平台定位 → 傳統困難 → 改善 → 風險 → 督察角色',
+ 'published': '', 'source': ''},
+
+{'section': 'department',
+ 'question': '《商品說明條例》涉及邊六類主要不良營商手法？',
+ 'answer': '長官，相關六類不良營商手法包括：\n'
+           '\n'
+           '一、就服務作出虛假商品說明；\n'
+           '二、誤導性遺漏；\n'
+           '三、具威嚇性的營業行為；\n'
+           '四、餌誘式廣告宣傳；\n'
+           '五、先誘後轉銷售行為；\n'
+           '六、不當地接受付款。\n'
+           '\n'
+           '例如商戶推廣服務時，\n'
+           '將重要限制隱藏喺消費者難以留意嘅位置，\n'
+           '就可能引起誤導性遺漏方面嘅問題。\n'
+           '\n'
+           '不過，實際個案需要根據完整事實、\n'
+           '證據同法例要求作出判斷，\n'
+           '唔可以單憑消費者不滿就認定商戶違法。\n'
+           '\n'
+           '我認為海關除咗依法跟進，\n'
+           '亦需要透過宣傳教育及合規推廣，\n'
+           '減少市民受到不良營商手法影響。',
+ 'follow': ['餌誘式廣告同先誘後轉有咩分別？', '健身中心結業係咪一定違法？', '點解消費者教育都重要？'],
+ 'framework': '六類行為 → 生活例子 → 證據要求 → 預防措施',
+ 'published': '',
+ 'source': 'https://www.customs.gov.hk/tc/service-enforcement-information/consumer-protection/trade-desc/unfair/index.html'},
+
+{'section': 'department',
+ 'question': '海關可以點樣保障預繳式消費嘅市民？',
+ 'answer': '長官，我認為可以從三方面理解。\n'
+           '\n'
+           '第一，依法跟進懷疑不良營商手法，\n'
+           '例如有關商戶接受付款時嘅實際情況。\n'
+           '\n'
+           '第二，向業界推廣合規經營，\n'
+           '鼓勵商戶清楚交代合約期限、\n'
+           '服務內容、收費及退款安排。\n'
+           '\n'
+           '第三，加強消費者教育，\n'
+           '提醒市民唔好單純因為折扣而購買\n'
+           '超出自己需要嘅長期服務。\n'
+           '\n'
+           '我亦認為需要分清楚刑事執法同私人追討。\n'
+           '即使海關跟進投訴，\n'
+           '亦唔代表消費者一定可以取回款項。\n'
+           '\n'
+           '長遠而言，提升交易透明度，\n'
+           '對消費者同守法商戶都有好處。',
+ 'follow': ['你贊唔贊成設立冷靜期？', '第三方託管有咩好處同限制？', '點平衡消費者保障同商戶營運需要？'],
+ 'framework': '執法 → 合規推廣 → 消費教育 → 制度限制',
+ 'published': '', 'source': ''},
+
+{'section': 'department',
+ 'question': '知識產權同版權有咩分別？',
+ 'answer': '長官，知識產權係一個較廣泛嘅概念，\n'
+           '包括版權、商標、專利及外觀設計等不同權利。\n'
+           '\n'
+           '版權係知識產權其中一種，\n'
+           '主要保障符合條件嘅原創作品，\n'
+           '例如文章、音樂、圖片及電腦程式。\n'
+           '\n'
+           '商標就主要涉及用作識別商品或服務來源嘅標記。\n'
+           '\n'
+           '例如一件球衣，\n'
+           '上面嘅品牌標誌可能涉及商標，\n'
+           '而印刷圖案亦可能涉及版權。\n'
+           '\n'
+           '我認為保障知識產權可以鼓勵創作，\n'
+           '亦可以避免守法商戶受到不公平競爭。',
+ 'follow': ['網上圖片係咪可以隨便使用？', '二次創作係咪一定侵權？', '侵權活動對香港商貿有咩影響？'],
+ 'framework': '上位概念 → 版權 → 商標 → 生活例子 → 公共利益',
+ 'published': '', 'source': ''},
+
+{'section': 'department',
+ 'question': '咩係智慧海關？你認為科技可以完全取代海關人員嗎？',
+ 'answer': '長官，我理解智慧海關係利用數碼科技\n'
+           '改善海關服務、行政管理、\n'
+           '案件管理同便利商貿等工作。\n'
+           '\n'
+           '例如電子文件提交同虛擬服務大使，\n'
+           '可以令市民更方便取得一般資訊，\n'
+           '亦減少同事重複處理相同查詢。\n'
+           '\n'
+           '不過，我唔認為科技可以完全取代海關人員。\n'
+           '\n'
+           '涉及複雜個案、查詢人特殊需要、\n'
+           '公平判斷同管理責任時，\n'
+           '仍然需要有經過培訓嘅人員負責。\n'
+           '\n'
+           '我認為科技應該協助人員提升工作質素，\n'
+           '而唔係成為逃避責任嘅理由。',
+ 'follow': ['如果人工智能提供錯誤答案呢？', '點樣保障市民個人資料？', '你認為邊類公共服務最值得電子化？'],
+ 'framework': '智慧海關概念 → 服務例子 → 科技限制 → 人員問責',
+ 'published': '', 'source': ''},
+
+{'section': 'department',
+ 'question': '你認識香港海關青年發展計劃 Customs YES 嗎？',
+ 'answer': '長官，Customs YES 係香港海關推動青年發展嘅計劃。\n'
+           '\n'
+           '計劃透過同海關工作相關嘅活動，\n'
+           '協助青年建立守法意識、團隊精神、\n'
+           '社會責任同更廣闊嘅視野。\n'
+           '\n'
+           '其中四個發展方向包括\n'
+           'Calibre、Customs、Community 同 Country，\n'
+           '分別涉及個人發展、海關、社會同國家。\n'
+           '\n'
+           '如果由我設計活動，\n'
+           '我會考慮安排模擬消費者投訴工作坊，\n'
+           '等青年學習分辨事實同意見，\n'
+           '並了解如何保障自己及尊重他人權益。\n'
+           '\n'
+           '我認為青年工作嘅價值，\n'
+           '唔單止係介紹海關職業，\n'
+           '亦係培養負責任嘅公民。',
+ 'follow': ['你有冇參加過相關活動？', '如果冇參加，點解？', '你會點樣吸引更多青年參加？'],
+ 'framework': '計劃目的 → 四個方向 → 活動建議 → 社會價值',
+ 'published': '', 'source': ''},
+
+{'section': 'department',
+ 'question': '香港海關點解需要參與國際合作？',
+ 'answer': '長官，香港係國際貿易同物流中心，\n'
+           '好多貨物同商業活動涉及多個司法管轄區。\n'
+           '\n'
+           '如果每個地方只考慮自己嘅程序，\n'
+           '企業可能需要面對大量重複行政工作，\n'
+           '亦較難有效處理跨境問題。\n'
+           '\n'
+           '因此，我認為海關可以透過國際交流、\n'
+           '人員培訓、合規合作同互認安排，\n'
+           '促進不同海關機構之間嘅理解。\n'
+           '\n'
+           '例如認可經濟營運商互認安排，\n'
+           '可以令符合要求嘅企業\n'
+           '喺不同地區享有相應便利。\n'
+           '\n'
+           '同時，國際合作需要尊重各地法律、\n'
+           '資料保密同授權範圍。',
+ 'follow': ['世界海關組織有咩作用？', '互認安排對中小企有咩幫助？', '如果兩地規定不同，你會點處理？'],
+ 'framework': '跨境背景 → 合作需要 → 合作例子 → 法律及保密界線',
+ 'published': '', 'source': ''},
+
+{'section': 'department',
+ 'question': '香港海關點樣監管金錢服務經營者？',
+ 'answer': '長官，海關負責監管金錢服務經營者，'
+           '包括匯款代理同貨幣兌換商。\n\n'
+           '監管工作包括發牌、'
+           '檢查經營者是否符合法定要求，'
+           '以及打擊無牌經營。\n\n'
+           '我認為呢項工作同打擊洗錢及恐怖分子資金籌集密切相關，'
+           '因為金錢服務可能被利用作資金轉移渠道。\n\n'
+           '對市民而言，'
+           '使用持牌經營者亦有一定保障。\n\n'
+           '如果成為督察，'
+           '我會確保團隊理解監管要求背後嘅目的，'
+           '而唔係只係檢查文件。',
+ 'follow': ['無牌經營有咩風險？', '點樣識別可疑交易？', '海關點樣向市民宣傳使用持牌經營者？'],
+ 'framework': '職責範圍 → 發牌檢查 → 打擊無牌 → 洗錢風險 → 市民保障',
+ 'published': '', 'source': ''},
+
+{'section': 'department',
+ 'question': '咩係貴金屬及寶石交易商監管制度？',
+ 'answer': '長官，香港海關負責監管貴金屬及寶石交易商，'
+           '相關制度涉及打擊洗錢及恐怖分子資金籌集。\n\n'
+           '制度要求符合指明交易嘅交易商註冊，'
+           '並遵守客戶盡職審查同紀錄保存等要求。\n\n'
+           '呢項監管嘅背景係貴金屬同寶石具有高價值同易攜帶嘅特點，'
+           '可能被利用作洗錢工具。\n\n'
+           '我認為海關透過監管維護香港珠寶貿易嘅信譽，'
+           '同時支持整體反洗錢工作。',
+ 'follow': ['點解珠寶業需要特別監管？', '註冊同發牌有咩分別？', '中小型交易商面對咩困難？'],
+ 'framework': '制度目的 → 要求 → 風險背景 → 香港利益',
+ 'published': '', 'source': ''},
+
+{'section': 'department',
+ 'question': '海關點樣打擊洗錢及恐怖分子資金籌集？',
+ 'answer': '長官，海關喺打擊洗錢方面嘅角色主要透過監管特定行業實現。\n\n'
+           '包括監管金錢服務經營者同貴金屬及寶石交易商，'
+           '要求佢哋進行客戶盡職審查同保存紀錄。\n\n'
+           '海關亦會與其他執法部門合作，'
+           '處理可疑交易報告同相關調查。\n\n'
+           '我認為前線督察需要理解，'
+           '合規檢查唔只係行政工作，'
+           '而係整體反洗錢體系嘅一部分。',
+ 'follow': ['海關同聯合財富情報組有咩分別？', '點樣平衡監管同業界便利？', '前線點識別可疑情況？'],
+ 'framework': '角色定位 → 監管行業 → 部門合作 → 督察理解',
+ 'published': '', 'source': ''},
+
+{'section': 'department',
+ 'question': '香港海關點樣處理應課稅品嘅「以罰款代替檢控」？',
+ 'answer': '長官，根據《應課稅品條例》，'
+           '海關關長或獲授權人員有法定酌情權，'
+           '可就特定輕微違例個案收取罰款及應繳稅款，'
+           '以代替正式檢控。\n\n'
+           '呢個安排適用於例如入境旅客攜帶超額免稅煙酒而未申報嘅情況。\n\n'
+           '我認為酌情權嘅行使需要一致同透明，'
+           '唔可以隨意決定。\n\n'
+           '督察需要確保下屬明白何時適用、'
+           '程序要求同紀錄責任。',
+ 'follow': ['點決定幾時用酌情權？', '以罰款代替檢控會唔會令人覺得執法鬆懈？', '督察點確保下屬一致行使酌情權？'],
+ 'framework': '法律依據 → 適用情況 → 一致性要求 → 督察監督角色',
+ 'published': '', 'source': ''},
+
+{'section': 'department',
+ 'question': '海關點樣保障消費者喺網購中嘅權益？',
+ 'answer': '長官，海關可以從執法同教育兩方面保障網購消費者。\n\n'
+           '執法方面，'
+           '《商品說明條例》涵蓋網上交易中嘅虛假商品說明、'
+           '誤導性遺漏等不良營商手法。\n\n'
+           '海關會根據投訴同情報跟進懷疑違規個案。\n\n'
+           '教育方面，'
+           '海關提醒消費者保留交易紀錄、'
+           '留意賣家身份同條款，'
+           '並光顧信譽良好嘅商戶。\n\n'
+           '我認為網購涉及跨境元素，'
+           '消費者需要特別注意賣家所在地同適用法律。',
+ 'follow': ['跨境網購點監管？', '平台有咩責任？', '點樣令消費者知道舉報渠道？'],
+ 'framework': '執法依據 → 投訴跟進 → 消費者教育 → 跨境限制',
+ 'published': '', 'source': ''},
+
+{'section': 'department',
+ 'question': '咩係「快速行動隊」？',
+ 'answer': '長官，海關設有快速行動隊處理短期留港旅客嘅緊急投訴，'
+           '特別係涉及不良營商手法嘅個案。\n\n'
+           '行動隊會即時轉介個案俾調查人員作優先處理。\n\n'
+           '我認為呢個安排嘅價值，'
+           '係針對旅客停留時間短嘅特點，'
+           '避免投訴因為程序需時而無法跟進。\n\n'
+           '督察需要確保團隊了解轉介標準同紀錄要求，'
+           '令行動隊同調查人員之間嘅銜接順暢。',
+ 'follow': ['點決定邊啲個案優先？', '如果投訴唔成立呢？', '行動隊同一般調查有咩分別？'],
+ 'framework': '功能 → 旅客特殊性 → 轉介機制 → 督察協調角色',
+ 'published': '', 'source': ''},
+
+{'section': 'department',
+ 'question': '海關點樣向業界推廣合規？',
+ 'answer': '長官，我認為合規推廣可以分為事前同事後兩部分。\n\n'
+           '事前方面，'
+           '海關可以透過研討會、指引、'
+           '現場諮詢同網上資訊，'
+           '協助業界了解要求。\n\n'
+           '事後方面，'
+           '當發現常見問題，'
+           '海關可以發布針對性提醒，'
+           '減少同類違規重複出現。\n\n'
+           '例如喺珠寶展設立服務櫃枱，'
+           '就係事前推廣嘅例子。\n\n'
+           '我認為督察可以透過前線經驗，'
+           '反映業界常見困難，'
+           '協助改善推廣內容。',
+ 'follow': ['合規推廣會唔會削弱執法？', '點衡量推廣成效？', '中小企點樣先願意參與？'],
+ 'framework': '事前推廣 → 事後提醒 → 例子 → 督察貢獻',
+ 'published': '', 'source': ''},
+
+{'section': 'department',
+ 'question': '海關點樣處理瀕危物種走私？',
+ 'answer': '長官，海關根據《保護瀕危動植物物種條例》'
+           '管制瀕危物種嘅進出口。\n\n'
+           '前線工作包括檢查旅客行李同貨物，'
+           '識別懷疑受管制物種。\n\n'
+           '當發現懷疑個案，'
+           '海關會檢取相關物品，'
+           '並轉交漁農自然護理署跟進。\n\n'
+           '我認為海關嘅角色係邊境把關，'
+           '而跨部門合作同公眾教育同樣重要。\n\n'
+           '督察需要確保團隊了解常見嘅瀕危物種品種同偽裝方式。',
+ 'follow': ['點樣識別偽裝嘅瀕危物種？', '網購渠道點監管？', '點樣同漁護署協作？'],
+ 'framework': '法律依據 → 前線檢查 → 轉介漁護署 → 跨部門 → 督察培訓角色',
+ 'published': '', 'source': ''},
+
+{'section': 'department',
+ 'question': '海關點樣處理非法進口動物？',
+ 'answer': '長官，非法進口動物可能涉及《狂犬病規例》等法例。\n\n'
+           '海關喺口岸檢查旅客行李同貨物，'
+           '截查懷疑非法進口嘅動物。\n\n'
+           '發現個案後，'
+           '海關會拘捕相關人士，'
+           '並將動物轉交漁農自然護理署跟進。\n\n'
+           '我認為呢類案件涉及動物福利同公共衛生風險，'
+           '督察需要確保團隊謹慎處理動物，'
+           '同時按程序保存證據。',
+ 'follow': ['點樣處理動物嘅安全？', '如果動物有病徵呢？', '點樣向旅客解釋規定？'],
+ 'framework': '法例 → 口岸檢查 → 拘捕轉介 → 動物福利公共衛生 → 督察要求',
+ 'published': '', 'source': ''},
+
+{'section': 'department',
+ 'question': '海關點樣參與國際海關組織嘅工作？',
+ 'answer': '長官，香港海關係世界海關組織嘅成員，'
+           '亦參與亞太經濟合作組織嘅相關事務。\n\n'
+           '香港海關於2024年獲選出任世界海關組織亞太區副主席，'
+           '並於2026年成功連任。\n\n'
+           '參與國際組織嘅工作包括協調區域合作、'
+           '交流最佳做法同推動貿易便利。\n\n'
+           '我認為呢啲工作有助香港維持國際商貿中心地位，'
+           '亦令部門人員接觸到不同海關嘅經驗。',
+ 'follow': ['副主席角色有咩實際工作？', '國際合作對前線有咩幫助？', '點樣將國際經驗帶回本地？'],
+ 'framework': '組織成員 → 領導角色 → 工作內容 → 香港利益',
+ 'published': '', 'source': ''},
+
+{'section': 'department',
+ 'question': '海關點樣利用科技改善服務？',
+ 'answer': '長官，海關運用科技嘅例子包括電子文件驗證平台同影像分析系統。\n\n'
+           '電子服務可以減少業界重複提交資料，'
+           '影像分析可以協助前線識別可疑情況。\n\n'
+           '我認為科技嘅價值在於提升效率同準確性，'
+           '但唔可以取代人員嘅判斷同問責。\n\n'
+           '督察需要確保團隊懂得使用科技工具，'
+           '同時理解其限制同資料保障要求。',
+ 'follow': ['科技故障點算？', '點樣保障個人資料？', '前線點反映科技工具嘅問題？'],
+ 'framework': '科技例子 → 效益 → 限制 → 督察角色',
+ 'published': '', 'source': ''},
+
+{'section': 'department',
+ 'question': '咩係「慧盾」同「ValidAP」？',
+ 'answer': '長官，根據香港海關資料，'
+           '「慧盾」係影像分析系統，'
+           '協助前線分析影像資料。\n\n'
+           '「ValidAP」係電子文件驗證平台，'
+           '用於驗證相關文件嘅真確性。\n\n'
+           '我認為呢兩項工具反映海關推動智慧海關嘅方向，'
+           '即利用科技提升查驗效率同可靠性。\n\n'
+           '督察需要了解呢啲工具嘅用途同限制，'
+           '並確保團隊正確使用。',
+ 'follow': ['呢啲工具取代咗咩人手工作？', '驗證失敗點處理？', '點樣防止系統被濫用？'],
+ 'framework': '工具功能 → 智慧海關方向 → 督察理解',
+ 'published': '', 'source': ''},
+
+{'section': 'department',
+ 'question': '海關點樣處理貿易單一窗口嘅用戶支援？',
+ 'answer': '長官，貿易單一窗口係電子平台，'
+           '讓業界提交貿易文件。\n\n'
+           '用戶支援可以包括指引、常見問題、'
+           '技術協助同培訓。\n\n'
+           '我認為支援嘅重點係令不同規模嘅企業都能使用，'
+           '特別係資源較少嘅中小企。\n\n'
+           '督察可以透過前線接觸使用者，'
+           '反映平台嘅實際問題同改善建議。',
+ 'follow': ['中小企最常遇到咩困難？', '點樣支援唔熟悉科技嘅用戶？', '平台故障時點維持服務？'],
+ 'framework': '平台功能 → 支援範圍 → 中小企需要 → 督察反饋角色',
+ 'published': '', 'source': ''},
+
+{'section': 'department',
+ 'question': '海關點樣處理跨境電商帶嚟嘅執法挑戰？',
+ 'answer': '長官，跨境電商涉及大量小包裹，'
+           '對海關嘅風險管理同查驗能力帶來挑戰。\n\n'
+           '我認為海關需要以風險為本，'
+           '結合情報同數據分析，'
+           '識別高風險貨物，'
+           '同時便利低風險貿易。\n\n'
+           '平台亦可以提供可辨識資料，'
+           '協助海關區分正常交易同可疑活動。\n\n'
+           '督察需要理解呢種平衡，'
+           '避免一刀切嘅執法思維。',
+ 'follow': ['點樣決定邊啲包裹查驗？', '平台責任同海關責任點分工？', '低價值貨物點監管？'],
+ 'framework': '挑戰 → 風險為本 → 平台資料 → 平衡思維 → 督察格局',
+ 'published': '', 'source': ''},
+
+{'section': 'department',
+ 'question': '海關點樣保障知識產權喺網上市場嘅執法？',
+ 'answer': '長官，網上市場嘅知識產權執法涉及監察、'
+           '投訴處理同與平台合作。\n\n'
+           '海關可以根據情報同投訴，'
+           '跟進懷疑侵權活動。\n\n'
+           '與平台合作可以包括要求提供資料、'
+           '移除侵權內容或協助調查。\n\n'
+           '我認為督察需要了解網上執法嘅限制，'
+           '例如跨境因素同匿名賣家，'
+           '並確保團隊按程序收集證據。',
+ 'follow': ['平台唔合作點算？', '網上證據點保存？', '點樣向消費者宣傳正版意識？'],
+ 'framework': '執法範圍 → 情報投訴 → 平台合作 → 限制 → 督察證據要求',
+ 'published': '', 'source': ''},
+
+{'section': 'department',
+ 'question': '海關點樣處理涉及未成年人嘅執法個案？',
+ 'answer': '長官，處理涉及未成年人嘅個案需要特別謹慎。\n\n'
+           '海關會注意保障未成年人嘅私隱同權益，'
+           '並按適用程序通知適當人士。\n\n'
+           '溝通方式需要適齡，'
+           '避免令未成年人感到過度壓力或不必要嘅標籤。\n\n'
+           '我認為督察需要確保團隊了解相關程序要求，'
+           '並喺執法同時考慮長遠影響。',
+ 'follow': ['幾時需要通知家長？', '未成年人有冇緘默權？', '點樣避免校園標籤效應？'],
+ 'framework': '特別謹慎 → 私隱權益 → 程序通知 → 適齡溝通 → 督察監督',
+ 'published': '', 'source': ''},
+
+{'section': 'department',
+ 'question': '海關點樣處理涉及精神健康狀況人士嘅個案？',
+ 'answer': '長官，處理涉及精神健康狀況人士嘅個案，'
+           '需要兼顧執法程序同當事人嘅實際需要。\n\n'
+           '前線人員應該保持冷靜，'
+           '避免刺激對方，'
+           '並在適當時候尋求醫療或專業支援。\n\n'
+           '海關亦需要按程序記錄同轉介。\n\n'
+           '我認為督察需要確保團隊知道幾時應該優先處理安全同醫療需要，'
+           '而唔係只顧程序。',
+ 'follow': ['點判斷對方有精神健康狀況？', '如果對方拒絕合作呢？', '點樣保障其他在場人士安全？'],
+ 'framework': '兼顧執法與需要 → 冷靜 → 尋求支援 → 記錄轉介 → 督察判斷',
+ 'published': '', 'source': ''},
+
+{'section': 'department',
+ 'question': '海關點樣處理傳媒查詢？',
+ 'answer': '長官，傳媒查詢需要按部門既定程序處理。\n\n'
+           '前線人員通常唔應該自行回應，'
+           '而係轉交指定發言人或新聞組。\n\n'
+           '如果涉及正在調查嘅個案，'
+           '更加需要避免披露影響調查或侵犯私隱嘅資料。\n\n'
+           '我認為督察需要確保團隊清楚傳媒應對界線，'
+           '並喺需要時協助提供準確事實。',
+ 'follow': ['如果傳媒已經拍到片段呢？', '點樣回應唔准確嘅報道？', '前線人員可以講咩？'],
+ 'framework': '既定程序 → 轉交發言人 → 調查保密 → 私隱 → 督察提醒角色',
+ 'published': '', 'source': ''},
+
+{'section': 'department',
+ 'question': '海關點樣處理市民嘅表揚或感謝？',
+ 'answer': '長官，市民表揚可以係對團隊嘅正面反饋，'
+           '但需要按部門程序處理。\n\n'
+           '如果表揚涉及禮物或金錢，'
+           '必須拒絕並按利益申報要求處理。\n\n'
+           '如果只係口頭或書面感謝，'
+           '可以按程序記錄或轉達。\n\n'
+           '我認為督察需要確保團隊明白，'
+           '接受表揚唔等於可以接受利益，'
+           '界線需要清晰。',
+ 'follow': ['表揚信應唔應該公開？', '如果市民堅持送禮呢？', '點樣用表揚鼓勵團隊？'],
+ 'framework': '正面反饋 → 程序處理 → 禮物拒絕 → 界線清晰',
+ 'published': '', 'source': ''},
+
+{'section': 'department',
+ 'question': '海關點樣確保前線人員嘅安全？',
+ 'answer': '長官，前線安全涉及裝備、培訓、程序同風險評估。\n\n'
+           '海關會提供必要裝備同訓練，'
+           '並訂明不同情況嘅安全程序。\n\n'
+           '督察嘅角色係確保團隊了解程序、'
+           '唔會因為趕時間或習慣而忽略安全步驟。\n\n'
+           '我認為安全唔係阻止執法，'
+           '而係令執法可以持續同專業咁進行。',
+ 'follow': ['如果安全程序影響效率呢？', '點樣鼓勵人員報告安全隱患？', '督察點處理違反安全程序嘅行為？'],
+ 'framework': '裝備培訓程序 → 督察確保 → 安全與效率 → 報告文化',
+ 'published': '', 'source': ''},
+
+# ============================================================
+# SECTION: NATIONAL (原 4 题 + 新增 12 题 = 16 题)
+# ============================================================
+
+{'section': 'national',
+ 'question': '香港海關可以點樣配合粵港澳大灣區發展？',
+ 'answer': '長官，我認為香港海關可以從三方面配合大灣區發展。\n'
+           '\n'
+           '第一，便利跨境物流。\n'
+           '例如改善貿易文件提交安排，\n'
+           '減少業界重複處理相同資料嘅時間。\n'
+           '\n'
+           '第二，加強兩地及三地海關之間嘅溝通，\n'
+           '令企業同旅客更加容易了解不同地方嘅要求。\n'
+           '\n'
+           '第三，維護公平及可靠嘅商貿環境，\n'
+           '確保便利措施同合規責任可以同時落實。\n'
+           '\n'
+           '我認為大灣區發展唔單止係增加交通基建，\n'
+           '更加需要改善制度同服務之間嘅銜接。\n'
+           '\n'
+           '海關作為連接業界同政府嘅其中一個部門，\n'
+           '可以透過前線經驗提出改善建議。',
+ 'follow': ['一單兩報點樣配合大灣區發展？', '你認為制度銜接最大困難係咩？', '點樣避免中小企被忽略？'],
+ 'framework': '物流便利 → 區域合作 → 合規要求 → 制度銜接',
+ 'published': '', 'source': ''},
+
+{'section': 'national',
+ 'question': '你點樣理解『一國兩制』下香港維持單獨關稅區嘅意義？',
+ 'answer': '長官，我認為單獨關稅區嘅安排，\n'
+           '令香港能夠按照自身嘅經濟及貿易制度，\n'
+           '處理相關對外商貿事務。\n'
+           '\n'
+           '呢個安排有助香港維持國際貿易中心嘅角色，\n'
+           '亦令香港可以發揮連接內地同海外市場嘅優勢。\n'
+           '\n'
+           '對香港海關而言，\n'
+           '重要嘅地方係既要準確執行香港適用嘅規定，\n'
+           '亦需要同內地及海外合作夥伴保持溝通。\n'
+           '\n'
+           '我認為制度上嘅差異唔一定係障礙，\n'
+           '只要有清晰安排同有效合作，\n'
+           '就可以為守法企業提供更便利嘅服務。',
+ 'follow': ['單獨關稅區同自由港有咩分別？', '點解香港同內地仍然需要貨物申報？', '你會點向海外商人解釋？'],
+ 'framework': '制度定位 → 國際貿易 → 海關責任 → 合作價值',
+ 'published': '', 'source': ''},
+
+{'section': 'national',
+ 'question': '香港海關可以點樣配合國家『一帶一路』倡議？',
+ 'answer': '長官，我認為香港海關可以透過便利商貿、\n'
+           '國際合作同專業交流三方面作出貢獻。\n'
+           '\n'
+           '首先，可以協助企業了解不同市場嘅貿易要求，\n'
+           '減少因資料不足而造成嘅行政困難。\n'
+           '\n'
+           '其次，可以同合適嘅海關合作夥伴\n'
+           '探討互認安排及其他貿易便利措施。\n'
+           '\n'
+           '第三，可以透過培訓及專業交流，\n'
+           '加強不同地區之間嘅互信。\n'
+           '\n'
+           '我認為香港嘅優勢係擁有國際商貿經驗，\n'
+           '亦同內地市場有密切聯繫。\n'
+           '海關可以協助合法貨物更加順暢流動，\n'
+           '同時維持香港嘅商貿信譽。',
+ 'follow': ['你點理解香港嘅超級聯繫人角色？', '國際合作有咩實際困難？', '中轉易可以發揮咩作用？'],
+ 'framework': '國家發展 → 香港優勢 → 海關措施 → 實際效益',
+ 'published': '', 'source': ''},
+
+{'section': 'national',
+ 'question': '十五五規劃下，香港海關可以點支持經濟發展？',
+ 'answer': '長官，我認為可以從貿易數字化、\n'
+           '區域合作同經濟安全三個角度分析。\n'
+           '\n'
+           '貿易數字化方面，\n'
+           '香港可以透過電子貿易服務\n'
+           '降低企業處理文件所需嘅行政成本。\n'
+           '\n'
+           '區域合作方面，\n'
+           '可以進一步改善大灣區不同地方之間\n'
+           '嘅商貿資訊銜接。\n'
+           '\n'
+           '經濟安全方面，\n'
+           '保障知識產權、消費者權益同公平交易，\n'
+           '有助建立可靠嘅營商環境。\n'
+           '\n'
+           '我認為前線督察可以透過準確執行工作、\n'
+           '了解業界困難同反映改善建議，\n'
+           '將宏觀發展方向落實到日常公共服務。',
+ 'follow': ['你認為最值得優先推動邊一方面？', '點樣衡量貿易數字化成效？', '經濟發展同有效監管有冇矛盾？'],
+ 'framework': '國家方向 → 香港定位 → 海關工作 → 督察貢獻',
+ 'published': '', 'source': ''},
+
+{'section': 'national',
+ 'question': '維護國家安全同保障香港經濟安全有咩關係？',
+ 'answer': '長官，我理解經濟安全涉及市場穩定、\n'
+           '公平競爭、金融秩序同供應鏈可靠性等方面。\n'
+           '\n'
+           '例如冒牌貨品會損害品牌信譽，\n'
+           '亦會令正當商戶面對不公平競爭。\n'
+           '\n'
+           '而洗錢活動可能削弱市場誠信，\n'
+           '影響香港作為國際金融中心嘅信譽。\n'
+           '\n'
+           '香港海關可以喺自身職責範圍內，\n'
+           '透過依法履行監管責任、\n'
+           '保障知識產權同推動業界合規，\n'
+           '為維持穩定營商環境作出貢獻。\n'
+           '\n'
+           '我認為履行呢啲責任時，\n'
+           '同樣需要重視法律依據、\n'
+           '公平程序同專業操守。',
+ 'follow': ['可唔可以用一個生活例子解釋？', '保障知識產權點解同經濟安全有關？', '你認為公務員應該具備咩態度？'],
+ 'framework': '經濟安全定義 → 市場例子 → 海關職能 → 專業原則',
+ 'published': '', 'source': ''},
+
+{'section': 'national',
+ 'question': 'What role can Hong Kong Customs play in the development of the Greater Bay Area?',
+ 'answer': 'Hong Kong Customs can contribute by making legitimate\n'
+           'cross-boundary trade more efficient and predictable.\n'
+           '\n'
+           'For example, digital trade services can reduce repeated\n'
+           'data entry and help businesses manage their documentation\n'
+           'more effectively.\n'
+           '\n'
+           'Co-operation between Customs administrations can also\n'
+           'help traders understand requirements in different\n'
+           'jurisdictions.\n'
+           '\n'
+           'At the same time, trade facilitation should not remove\n'
+           'the responsibility of businesses to provide accurate\n'
+           'information and comply with applicable regulations.\n'
+           '\n'
+           'I believe Hong Kong can contribute its experience in\n'
+           'international trade while continuing to improve regional\n'
+           'connectivity and public service.',
+ 'follow': ['What difficulties might small businesses encounter?',
+            'How would you measure the success of digital services?',
+            'Why is international trading integrity important?'],
+ 'framework': 'Regional development → Facilitation → Cooperation → Compliance → Value',
+ 'published': '', 'source': ''},
+
+{'section': 'national',
+ 'question': '香港海關點樣維護國家安全？',
+ 'answer': '長官，根據海關嘅抱負使命信念，'
+           '維護國家安全係部門嘅重要職責。\n\n'
+           '具體工作包括喺口岸堵截槍械、武器及煽動物品流入香港，'
+           '打擊販運危險藥物，'
+           '以及配合其他部門制止有害廢品同瀕危物種走私。\n\n'
+           '海關亦透過保障知識產權同消費者權益，'
+           '鞏固經濟安全。\n\n'
+           '我認為督察需要確保團隊理解日常工作同國家安全嘅聯繫，'
+           '而唔係將國家安全視為抽象概念。',
+ 'follow': ['前線點識別危害國家安全嘅物品？', '經濟安全同國家安全有咩關係？', '督察點培訓團隊嘅國家安全意識？'],
+ 'framework': '部門職責 → 具體工作 → 經濟安全 → 督察培訓角色',
+ 'published': '', 'source': ''},
+
+{'section': 'national',
+ 'question': '香港海關嘅抱負、使命同信念新增咗咩元素？',
+ 'answer': '長官，香港海關近年修訂咗抱負、使命同信念。\n\n'
+           '抱負新增咗「致力維護國家安全」。\n\n'
+           '使命新增咗「維護國家安全」作為獨立項目。\n\n'
+           '信念新增咗「愛國和忠誠」。\n\n'
+           '我認為呢啲修訂反映部門對國家安全同國民身份認同嘅重視，'
+           '亦令前線人員更清楚工作嘅價值基礎。',
+ 'follow': ['點解要將國家安全放入抱負？', '愛國同專業有冇衝突？', '督察點將呢啲價值觀落實到日常工作？'],
+ 'framework': '修訂內容 → 意義 → 前線落實',
+ 'published': '', 'source': ''},
+
+{'section': 'national',
+ 'question': '你點理解香港海關喺「十五五」規劃下嘅角色？',
+ 'answer': '長官，根據香港海關新聞公報，'
+           '國家「十五五」規劃下嘅口岸發展賦予香港海關新使命。\n\n'
+           '包括皇崗口岸智慧化升級、'
+           '大灣區口岸「軟硬聯通」同通關機制優化，'
+           '以及人工智能、大數據同智慧裝備嘅應用。\n\n'
+           '我認為香港海關嘅角色係喺維護安全嘅同時，'
+           '透過科技同制度銜接提升通關效率。\n\n'
+           '督察需要確保團隊適應新科技同新流程，'
+           '並反映前線實際問題。',
+ 'follow': ['智慧口岸對前線有咩影響？', '點樣平衡效率同安全？', '督察點帶領團隊適應變化？'],
+ 'framework': '規劃背景 → 口岸發展 → 科技應用 → 督察適應角色',
+ 'published': '', 'source': ''},
+
+{'section': 'national',
+ 'question': '香港海關點樣支持香港融入大灣區？',
+ 'answer': '長官，香港海關可以透過貿易便利、'
+           '資訊互通同執法合作支持大灣區融合。\n\n'
+           '例如「一單兩報」減少企業重複提交資料，'
+           '「中轉易」協助企業利用香港中轉優勢。\n\n'
+           '海關亦可以同大灣區其他海關機構交流培訓同最佳做法。\n\n'
+           '我認為督察可以透過前線經驗，'
+           '反映跨境運作嘅實際困難，'
+           '協助改善制度銜接。',
+ 'follow': ['大灣區融合最大挑戰係咩？', '中小企點受惠？', '點樣避免規則差異造成混亂？'],
+ 'framework': '貿易便利 → 資訊互通 → 執法合作 → 督察反饋',
+ 'published': '', 'source': ''},
+
+{'section': 'national',
+ 'question': '你點理解「國家所需、香港所長」喺海關工作嘅體現？',
+ 'answer': '長官，我理解「國家所需、香港所長」'
+           '係指香港發揮自身優勢配合國家發展方向。\n\n'
+           '香港嘅優勢包括國際商貿經驗、'
+           '法治環境同連接內地與海外市場嘅角色。\n\n'
+           '海關可以透過貿易便利、'
+           '國際合作同專業培訓貢獻國家所需。\n\n'
+           '例如香港海關擔任世界海關組織亞太區副主席，'
+           '就係發揮國際聯繫優勢嘅例子。\n\n'
+           '我認為督察需要理解本地工作同國家發展嘅聯繫。',
+ 'follow': ['香港海關有咩獨特優勢？', '點樣將優勢轉化為實際貢獻？', '前線督察點參與？'],
+ 'framework': '概念解釋 → 香港優勢 → 海關貢獻 → 督察理解',
+ 'published': '', 'source': ''},
+
+{'section': 'national',
+ 'question': '香港海關點樣參與「一帶一路」貿易便利？',
+ 'answer': '長官，香港海關可以透過與沿線海關機構嘅合作安排，'
+           '促進貿易便利。\n\n'
+           '香港海關已同多個海外海關機構簽訂合作安排，'
+           '涵蓋不同地區。\n\n'
+           '具體工作可以包括交流最佳做法、'
+           '探討互認安排同協助企業了解不同市場要求。\n\n'
+           '我認為督察可以透過準確執行本地程序，'
+           '維護香港作為可靠貿易夥伴嘅信譽。',
+ 'follow': ['合作安排有咩實際作用？', '企業點樣受益？', '點樣確保合作唔影響本地執法標準？'],
+ 'framework': '合作網絡 → 具體工作 → 企業效益 → 督察角色',
+ 'published': '', 'source': ''},
+
+{'section': 'national',
+ 'question': '你點理解經濟安全同海關工作嘅關係？',
+ 'answer': '長官，經濟安全涉及市場穩定、'
+           '公平競爭同供應鏈可靠性。\n\n'
+           '海關透過保障知識產權、'
+           '打擊冒牌貨品同不良營商手法，'
+           '維護公平營商環境。\n\n'
+           '海關亦透過監管金錢服務同貴金屬交易，'
+           '支持打擊洗錢。\n\n'
+           '我認為經濟安全唔係抽象概念，'
+           '而係體現喺日常執法同監管工作。',
+ 'follow': ['冒牌貨點影響經濟安全？', '洗錢同經濟安全有咩關係？', '督察點確保團隊理解呢個連結？'],
+ 'framework': '定義 → 知識產權 → 營商環境 → 洗錢監管 → 日常體現',
+ 'published': '', 'source': ''},
+
+{'section': 'national',
+ 'question': '香港海關點樣保護生態安全？',
+ 'answer': '長官，海關透過堵截瀕危物種、'
+           '有害廢品同非法進口動物嘅走私活動，'
+           '參與保護生態安全。\n\n'
+           '前線工作包括檢查旅客行李同貨物，'
+           '識別懷疑受管制物品。\n\n'
+           '海關亦與漁農自然護理署等部門合作跟進個案。\n\n'
+           '我認為督察需要確保團隊了解常見嘅受管制物種同偽裝方式，'
+           '並重視跨部門合作。',
+ 'follow': ['點樣識別偽裝嘅瀕危物種？', '生態安全同公共衛生有咩關係？', '點樣加強公眾教育？'],
+ 'framework': '職責範圍 → 前線檢查 → 跨部門 → 督察培訓角色',
+ 'published': '', 'source': ''},
+
+{'section': 'national',
+ 'question': '你點看待公務員嘅政治中立同愛國情懷？',
+ 'answer': '長官，我認為兩者可以並存。\n\n'
+           '政治中立係指公務員喺執行職務時，'
+           '唔會因為個人政治立場而偏袒任何一方，'
+           '並忠誠執行合法政策。\n\n'
+           '愛國情懷係指對國家嘅認同同承擔，'
+           '體現喺維護國家安全、'
+           '遵守法律同服務社會。\n\n'
+           '海關信念中嘅「愛國和忠誠」'
+           '正正反映呢種價值。\n\n'
+           '我認為督察需要以身作則，'
+           '同時確保團隊明白專業執行同個人信念嘅界線。',
+ 'follow': ['如果政策涉及政治爭議呢？', '愛國同批評政府有冇衝突？', '督察點處理下屬嘅政治表達？'],
+ 'framework': '中立定義 → 愛國定義 → 海關信念 → 督察以身作則',
+ 'published': '', 'source': ''},
+
+{'section': 'national',
+ 'question': '香港海關點樣配合國家反走私戰略？',
+ 'answer': '長官，香港海關透過邊境執法、'
+           '情報交流同聯合行動配合國家反走私工作。\n\n'
+           '例如海關與內地海關緝私局及公安部門'
+           '曾展開聯合行動打擊海上走私。\n\n'
+           '我認為合作嘅關鍵係情報共享同行動協調，'
+           '同時尊重兩地法律同程序要求。\n\n'
+           '督察需要確保團隊了解聯合行動嘅指揮同紀錄要求。',
+ 'follow': ['聯合行動點樣協調？', '情報交流有咩限制？', '點樣確保行動安全？'],
+ 'framework': '邊境執法 → 情報交流 → 聯合行動 → 法律尊重 → 督察協調',
+ 'published': '', 'source': ''},
+
+{'section': 'national',
+ 'question': '你點理解香港海關喺維護國際貿易信譽方面嘅角色？',
+ 'answer': '長官，香港作為國際貿易中心，'
+           '信譽建立在可靠嘅制度同執法之上。\n\n'
+           '海關透過保障知識產權、'
+           '打擊不良營商手法同便利合法貿易，'
+           '維護市場秩序。\n\n'
+           '海關亦透過國際合作同互認安排，'
+           '提升香港作為貿易夥伴嘅可信度。\n\n'
+           '我認為督察需要確保前線執法一致同專業，'
+           '因為個別個案嘅處理方式可能影響整體觀感。',
+ 'follow': ['個別個案點影響整體信譽？', '點樣平衡執法同便利？', '督察點確保團隊一致性？'],
+ 'framework': '信譽基礎 → 執法保障 → 國際合作 → 前線一致性',
+ 'published': '', 'source': ''},
+
+{'section': 'national',
+ 'question': '香港海關點樣支持中小企適應貿易新規？',
+ 'answer': '長官，中小企資源有限，'
+           '對新規嘅適應能力可能較弱。\n\n'
+           '海關可以透過簡明指引、'
+           '專題講座同網上資訊，'
+           '協助中小企了解要求。\n\n'
+           '貿易單一窗口等電子服務亦可以降低行政負擔。\n\n'
+           '我認為督察可以透過前線接觸，'
+           '反映中小企常見困難，'
+           '協助改善支援措施。',
+ 'follow': ['中小企最常犯咩錯誤？', '點樣接觸唔活躍嘅中小企？', '支援同執法點平衡？'],
+ 'framework': '中小企限制 → 支援措施 → 電子服務 → 督察反饋',
+ 'published': '', 'source': ''},
+
+# ============================================================
+# SECTION: NEWS (原 13 题 + 新增 18 题 = 31 题)
+# ============================================================
+
+{'section': 'news',
+ 'question': '香港海關於2026年12月公布一宗涉及活龜嘅案件。你點睇海關喺生態保育方面嘅角色？',
+ 'answer': '長官，根據2026年12月9日嘅政府新聞公報，\n'
+           '香港海關喺機場檢獲二十隻\n'
+           '懷疑受管制屬瀕危物種嘅活龜，\n'
+           '案件交由漁農自然護理署跟進。\n'
+           '\n'
+           '我認為事件反映海關嘅工作\n'
+           '並唔只涉及傳統商貿同稅收，\n'
+           '亦同生態保育及動物福祉有關。\n'
+           '\n'
+           '香港作為國際物流中心，\n'
+           '需要履行相關保育責任，\n'
+           '同時協助公眾了解購買及運送野生動物\n'
+           '可能涉及嘅規管問題。\n'
+           '\n'
+           '除咗依法跟進，\n'
+           '我亦會建議透過網購平台及學校教育，\n'
+           '提醒市民唔好單憑網上賣家嘅說法\n'
+           '就假設動物來源合法。\n'
+           '\n'
+           '我認為跨部門合作同公眾教育，\n'
+           '對減少相關問題同樣重要。',
+ 'follow': ['漁護署同海關可以點樣合作？', '網購平台應該承擔咩責任？', '點解生態安全同香港有關？'],
+ 'framework': '新聞事實 → 生態影響 → 部門角色 → 公眾教育 → 建議',
+ 'published': '2026-12-09',
+ 'source': 'https://www.info.gov.hk/gia/general/202612/09/P2026120900825.htm'},
+
+{'section': 'news',
+ 'question': '香港海關喺2026年12月珠寶展提供現場諮詢服務，呢個安排有咩意義？',
+ 'answer': '長官，香港海關於2026年12月9日公布，\n'
+           '會喺香港國際珠寶節設立服務櫃枱，\n'
+           '向業界介紹貴金屬及寶石交易商監管制度，\n'
+           '並為相關交易商提供現場協助。\n'
+           '\n'
+           '我認為呢個安排值得支持，\n'
+           '因為監管工作唔應該只喺問題發生後先處理，\n'
+           '亦可以事先協助業界了解要求。\n'
+           '\n'
+           '對短期來港參展嘅海外商戶而言，\n'
+           '現場諮詢可以減少語言、\n'
+           '資訊同時間方面嘅困難。\n'
+           '\n'
+           '對香港而言，\n'
+           '有效合規有助維持珠寶貿易市場嘅信譽，\n'
+           '亦支持打擊洗錢方面嘅工作。\n'
+           '\n'
+           '如果由我提出改善建議，\n'
+           '我會考慮提供多語言簡介、\n'
+           '常見問題及展覽前網上簡介會，\n'
+           '令更多商戶可以預早準備。',
+ 'follow': ['點解珠寶業需要重視打擊洗錢？', '合規推廣同執法有咩關係？', '你會點評估現場服務成效？'],
+ 'framework': '事件 → 監管目的 → 業界需要 → 香港利益 → 改善建議',
+ 'published': '2026-12-09',
+ 'source': 'https://www.info.gov.hk/gia/general/202612/09/P2026120900567.htm'},
+
+{'section': 'news',
+ 'question': '2026年11月香港海關學員結業會操提到智慧口岸發展。你認為新一代督察需要具備咩能力？',
+ 'answer': '長官，2026年11月4日政府公布嘅海關學員結業會操消息，\n'
+           '提及大灣區口岸發展、\n'
+           '通關機制改善同科技應用。\n'
+           '\n'
+           '我認為新一代海關督察需要具備三方面能力。\n'
+           '\n'
+           '第一，數碼素養。\n'
+           '需要理解電子服務嘅用途同限制，\n'
+           '亦要懂得向同事提供適當支援。\n'
+           '\n'
+           '第二，跨部門溝通能力。\n'
+           '口岸服務涉及不同政府部門同業界，\n'
+           '督察需要清楚交代工作要求，\n'
+           '避免資訊不一致。\n'
+           '\n'
+           '第三，專業判斷同問責能力。\n'
+           '即使科技令工作更加方便，\n'
+           '人員仍然需要對自己嘅決定負責。\n'
+           '\n'
+           '我會透過持續學習、\n'
+           '實際工作反思同接受同事意見，\n'
+           '逐步建立相關能力。',
+ 'follow': ['你認為人工智能有咩限制？', '點樣協助唔熟悉科技嘅同事？', '科技發展會唔會削弱人員判斷力？'],
+ 'framework': '新聞背景 → 數碼素養 → 溝通能力 → 問責 → 個人準備',
+ 'published': '2026-11-04',
+ 'source': 'https://www.info.gov.hk/gia/general/202611/04/P2026110400628.htm'},
+
+{'section': 'news',
+ 'question': '2026年9月香港海關與國家海關總署舉行業務聯繫會議，兩地合作有咩重要性？',
+ 'answer': '長官，根據2026年9月24日政府新聞公報，\n'
+           '香港海關同國家海關總署\n'
+           '回顧咗兩地海關合作計劃嘅落實情況，\n'
+           '涉及通關便利、執法合作及培訓交流等範疇。\n'
+           '\n'
+           '我認為兩地合作有三方面重要性。\n'
+           '\n'
+           '第一，可以協助處理跨境商貿需要，\n'
+           '減少制度銜接方面嘅困難。\n'
+           '\n'
+           '第二，可以透過培訓交流，\n'
+           '提升人員對不同工作環境嘅理解。\n'
+           '\n'
+           '第三，可以令業界更加清楚兩地要求，\n'
+           '有助維持穩定同可靠嘅物流服務。\n'
+           '\n'
+           '不過，合作過程亦需要尊重兩地適用規定，\n'
+           '特別係資料使用、授權同責任分工。\n'
+           '\n'
+           '我認為前線督察可以透過收集實際工作意見，\n'
+           '協助部門持續改善合作安排。',
+ 'follow': ['你認為兩地合作最大挑戰係咩？', '培訓交流有咩實際價值？', '你會點樣向業界解釋兩地規定嘅差異？'],
+ 'framework': '會議背景 → 商貿需要 → 培訓交流 → 合作界線 → 前線角色',
+ 'published': '2026-09-24',
+ 'source': 'https://www.info.gov.hk/gia/general/202609/24/P2026092200286.htm'},
+
+{'section': 'news',
+ 'question': '2026年12月海關打擊藥店不良營商手法。你點睇喬裝試購嘅執法方式？',
+ 'answer': '長官，根據2026年12月10日新聞公報，'
+           '海關人員喬裝顧客喺尖沙咀藥店試購，'
+           '拘捕一名涉嫌應用虛假商品說明銷售影射藥物嘅店員。\n\n'
+           '我認為喬裝試購係針對特定類型違規嘅有效方法，'
+           '因為不良營商手法往往喺顧客不知情下發生，'
+           '常規巡查未必能夠發現。\n\n'
+           '同時，呢種方式需要嚴格按程序進行，'
+           '確保證據嘅可靠性同公平性。\n\n'
+           '督察需要確保團隊了解試購行動嘅程序要求同紀錄責任。',
+ 'follow': ['喬裝執法有咩風險？', '點樣確保試購過程公平？', '點樣向公眾解釋呢種執法方式？'],
+ 'framework': '新聞事實 → 方法有效性 → 程序要求 → 督察角色',
+ 'published': '2026-12-10',
+ 'source': 'https://www.customs.gov.hk/tc/customs-announcement/press-release/index_id_5826.html'},
+
+{'section': 'news',
+ 'question': '海關喺黃金周期間加強巡查購物熱點。你認為呢種預防性工作有咩價值？',
+ 'answer': '長官，根據2026年4月新聞公報，'
+           '海關喺內地勞動節黃金周前加強巡查購物熱點，'
+           '提醒商戶遵守《商品說明條例》。\n\n'
+           '我認為預防性工作嘅價值在於：\n'
+           '第一，喺旅客集中來港前減少不良營商機會；\n'
+           '第二，向商戶傳達執法部門關注嘅信息；\n'
+           '第三，透過宣傳教育提醒消費者。\n\n'
+           '呢種工作未必即時產生檢控數字，'
+           '但對維護香港購物環境有長期作用。\n\n'
+           '督察可以透過前線經驗，'
+           '協助識別需要重點巡查嘅區域同手法。',
+ 'follow': ['預防性工作點衡量成效？', '巡查會唔會擾民？', '點樣針對性選擇巡查地點？'],
+ 'framework': '新聞事實 → 預防價值 → 長期作用 → 督察貢獻',
+ 'published': '2026-04-30',
+ 'source': 'https://www.customs.gov.hk/tc/customs-announcement/press-release/index_id_5267.html'},
+
+{'section': 'news',
+ 'question': '2026年12月海關與內地聯合行動檢獲私煙同未完稅汽油。你點睇跨境合作嘅重要性？',
+ 'answer': '長官，根據2026年12月11日新聞公報，'
+           '香港海關聯同內地海關緝私局及廣東省公安廳展開聯合行動，'
+           '檢獲約二百九十三萬支懷疑私煙同約七百三十五升未完稅汽油，'
+           '估計市值約一千三百萬元。\n\n'
+           '我認為跨境合作對打擊走私至關重要，'
+           '因為走私活動往往涉及多個司法管轄區，'
+           '單靠一個地方嘅執法難以全面堵截。\n\n'
+           '聯合行動可以實現情報共享同協調行動，'
+           '提升整體效果。\n\n'
+           '督察需要確保團隊了解聯合行動嘅指揮同安全要求。',
+ 'follow': ['聯合行動點樣協調指揮？', '情報共享有咩限制？', '點樣防止走私集團轉移路線？'],
+ 'framework': '新聞事實 → 跨境必要性 → 合作效益 → 督察協調',
+ 'published': '2026-12-11',
+ 'source': 'https://www.customs.gov.hk/tc/customs-announcement/press-release/index_id_5833.html'},
+
+{'section': 'news',
+ 'question': '2026年12月海關偵破非法進口活兔子案件。你點睇海關喺動物福利方面嘅角色？',
+ 'answer': '長官，根據2026年12月14日新聞公報，'
+           '海關喺羅湖管制站截查一名抵港旅客，'
+           '喺其行李內檢獲一隻懷疑非法進口活兔子，'
+           '案件轉交漁農自然護理署跟進。\n\n'
+           '我認為事件反映海關工作同動物福利及公共衛生有關。\n\n'
+           '非法進口動物可能帶來疾病傳播風險，'
+           '亦涉及動物在運輸過程中嘅福利問題。\n\n'
+           '督察需要確保團隊謹慎處理動物，'
+           '並了解轉介漁護署嘅程序。',
+ 'follow': ['點樣處理檢獲動物嘅安全？', '點樣向旅客解釋規定？', '點樣加強公眾教育？'],
+ 'framework': '新聞事實 → 動物福利公共衛生 → 督察謹慎處理',
+ 'published': '2026-12-14',
+ 'source': 'https://www.customs.gov.hk/tc/customs-announcement/press-release/index_id_5837.html'},
+
+{'section': 'news',
+ 'question': '2026年11月海關學員結業會操提及智慧口岸。你認為前線人員需要咩新技能？',
+ 'answer': '長官，根據2026年11月4日新聞公報，'
+           '結業會操提及皇崗口岸智慧化升級、'
+           '大灣區口岸「軟硬聯通」同人工智能、大數據應用。\n\n'
+           '我認為前線人員需要：\n'
+           '第一，基本數碼素養，能夠使用同理解新科技工具；\n'
+           '第二，適應能力，面對流程同工具變化；\n'
+           '第三，判斷力，唔會盲目依賴科技。\n\n'
+           '督察需要確保團隊獲得適當培訓同支援，'
+           '並反映實際使用問題。',
+ 'follow': ['年長同事點適應科技？', '科技故障點維持服務？', '點樣確保科技唔會取代判斷？'],
+ 'framework': '新聞背景 → 新技能 → 督察支援角色',
+ 'published': '2026-11-04',
+ 'source': 'https://www.info.gov.hk/gia/general/202611/04/P2026110400628.htm'},
+
+{'section': 'news',
+ 'question': '2026年9月香港海關與國家海關總署業務聯繫會議。你點睇兩地培訓交流嘅價值？',
+ 'answer': '長官，根據2026年9月24日新聞公報，'
+           '會議回顧兩地海關合作計劃，'
+           '涉及通關便利、執法合作及培訓交流。\n\n'
+           '我認為培訓交流嘅價值包括：\n'
+           '第一，讓人員了解對方嘅工作方式同要求；\n'
+           '第二，建立互信同人際網絡；\n'
+           '第三，促進最佳做法嘅分享。\n\n'
+           '呢啲交流未必即時產生具體成果，'
+           '但對長期合作有基礎作用。\n\n'
+           '督察可以鼓勵團隊參與交流後分享所學。',
+ 'follow': ['培訓交流點衡量成效？', '點樣將所學應用喺前線？', '兩地要求差異點處理？'],
+ 'framework': '會議背景 → 培訓價值 → 長期作用 → 督察鼓勵分享',
+ 'published': '2026-09-24',
+ 'source': 'https://www.info.gov.hk/gia/general/202609/24/P2026092200286.htm'},
+
+{'section': 'news',
+ 'question': '2026年3月香港海關主辦亞太區智慧海關會議。你點睇香港喺國際海關事務嘅角色？',
+ 'answer': '長官，根據2026年3月新聞公報，'
+           '香港海關以世界海關組織亞太區副主席身份主辦智慧海關會議，'
+           '匯聚超過二百位來自世界海關組織、各地海關機構同創科界代表。\n\n'
+           '我認為呢個角色反映香港喺國際海關事務中有一定影響力，'
+           '亦顯示香港可以作為區域合作平台。\n\n'
+           '會議聚焦智能數據、貿易單一窗口、智能查驗同多邊互聯，'
+           '呢啲都係海關發展方向。\n\n'
+           '督察可以透過前線經驗，'
+           '協助將國際最佳做法落實到本地工作。',
+ 'follow': ['副主席角色有咩實際工作？', '會議成果點樣落實？', '前線點參與智慧海關發展？'],
+ 'framework': '會議背景 → 香港角色 → 會議主題 → 督察落實角色',
+ 'published': '2026-03-13',
+ 'source': 'https://www.customs.gov.hk/tc/customs-announcement/press-release/index_id_5145.html'},
+
+{'section': 'news',
+ 'question': '海關喺2026年加強打擊藥店影射藥物。你認為呢類手法點解持續出現？',
+ 'answer': '長官，根據2026年12月新聞公報，'
+           '海關拘捕一名涉嫌以影射藥物冒充品牌產品嘅店員。\n\n'
+           '我認為呢類手法持續出現嘅原因包括：\n'
+           '第一，利潤高而風險相對較低；\n'
+           '第二，旅客對本地品牌認識有限；\n'
+           '第三，影射手法不斷變化，增加識別難度。\n\n'
+           '海關嘅快速行動隊同加強巡查有助應對，'
+           '但長遠需要消費者教育同業界合規推廣配合。\n\n'
+           '督察可以確保團隊了解常見影射手法。',
+ 'follow': ['點樣識別影射藥物？', '旅客點保護自己？', '點樣加強藥店合規？'],
+ 'framework': '新聞事實 → 原因分析 → 應對措施 → 督察培訓角色',
+ 'published': '2026-12-10',
+ 'source': 'https://www.customs.gov.hk/tc/customs-announcement/press-release/index_id_5826.html'},
+
+{'section': 'news',
+ 'question': '海關喺2026年黃金周期間派發宣傳單張提醒旅客。你認為旅客教育應聚焦咩重點？',
+ 'answer': '長官，根據2026年4月新聞公報，'
+           '海關喺陸路口岸派發宣傳單張，'
+           '提醒旅客光顧信譽良好商戶、'
+           '留意規格、確認價格同保留單據。\n\n'
+           '我認為旅客教育應聚焦：\n'
+           '第一，購物前確認計價單位同總價；\n'
+           '第二，保留單據同交易紀錄；\n'
+           '第三，對貨品真偽有懷疑時向商標持有人查詢；\n'
+           '第四，知道舉報渠道。\n\n'
+           '呢啲信息簡單直接，'
+           '適合喺旅客短暫停留期間傳達。',
+ 'follow': ['單張效果點衡量？', '點樣接觸唔取單張嘅旅客？', '旅客最常忽略邊項？'],
+ 'framework': '新聞事實 → 教育重點 → 簡潔信息 → 督察支持',
+ 'published': '2026-04-30',
+ 'source': 'https://www.customs.gov.hk/tc/customs-announcement/press-release/index_id_5267.html'},
+
+{'section': 'news',
+ 'question': '2026年12月海關檢獲大量私煙同汽油。你點睇私煙活動對社會嘅影響？',
+ 'answer': '長官，根據2026年12月新聞公報，'
+           '聯合行動檢獲約二百九十三萬支私煙同未完稅汽油。\n\n'
+           '私煙活動嘅影響包括：\n'
+           '第一，政府稅收損失；\n'
+           '第二，守法零售商面對不公平競爭；\n'
+           '第三，私煙可能涉及其他犯罪活動。\n\n'
+           '我認為海關嘅執法工作有助維護公平市場同保障稅收。\n\n'
+           '督察需要確保團隊了解私煙活動嘅常見模式同情報收集方法。',
+ 'follow': ['私煙同完稅煙點分辨？', '點樣追查私煙來源？', '點樣鼓勵市民舉報？'],
+ 'framework': '新聞事實 → 社會影響 → 執法價值 → 督察培訓',
+ 'published': '2026-12-11',
+ 'source': 'https://www.customs.gov.hk/tc/customs-announcement/press-release/index_id_5833.html'},
+
+{'section': 'news',
+ 'question': '海關喺2026年與內地聯合行動中檢獲配備四個舷外引擎嘅快艇。你點睇走私集團嘅裝備升級？',
+ 'answer': '長官，根據2026年12月新聞公報，'
+           '聯合行動中檢獲一艘配備四個舷外引擎嘅大馬力快艇。\n\n'
+           '我認為走私集團裝備升級反映執法工作面臨嘅挑戰，'
+           '包括速度同機動性方面嘅優勢。\n\n'
+           '海關需要透過情報主導、'
+           '科技輔助同跨部門合作應對。\n\n'
+           '督察需要確保團隊了解風險評估同安全程序，'
+           '唔會因為追截而忽略人員安全。',
+ 'follow': ['點樣應對高速快艇？', '情報點樣協助堵截？', '追截行動嘅安全界線係咩？'],
+ 'framework': '新聞事實 → 裝備升級挑戰 → 應對策略 → 督察安全角色',
+ 'published': '2026-12-11',
+ 'source': 'https://www.customs.gov.hk/tc/customs-announcement/press-release/index_id_5833.html'},
+
+{'section': 'news',
+ 'question': '2026年12月海關打擊藥店行動中提及「快速行動隊」。你認為呢個機制點樣運作最有效？',
+ 'answer': '長官，根據新聞公報，'
+           '海關設有快速行動隊處理短期留港旅客嘅緊急投訴，'
+           '並即時轉介個案俾調查人員作優先處理。\n\n'
+           '我認為機制有效運作嘅關鍵包括：\n'
+           '第一，清晰嘅轉介標準，令前線知道邊啲個案優先；\n'
+           '第二，快速嘅內部溝通渠道；\n'
+           '第三，足夠嘅調查人手配合。\n\n'
+           '督察可以確保團隊了解標準同流程，'
+           '並反映實際運作中嘅瓶頸。',
+ 'follow': ['點決定邊啲個案優先？', '如果投訴唔成立點跟進？', '點樣避免濫用快速行動隊？'],
+ 'framework': '機制功能 → 有效關鍵 → 督察協調角色',
+ 'published': '2026-12-10',
+ 'source': 'https://www.customs.gov.hk/tc/customs-announcement/press-release/index_id_5826.html'},
+
+{'section': 'news',
+ 'question': '海關喺2026年強調聖誕及元旦假期加強巡查。你點睇節日期間嘅執法重點？',
+ 'answer': '長官，根據2026年12月新聞公報，'
+           '海關表示聖誕及元旦假期將至，'
+           '會繼續加強巡查及執法，嚴厲打擊不良營商。\n\n'
+           '我認為節日期間嘅執法重點包括：\n'
+           '第一，旅客購物高峰期嘅不良營商手法；\n'
+           '第二，涉及節日禮品嘅冒牌貨品；\n'
+           '第三，應課稅品嘅違規活動。\n\n'
+           '呢啲重點反映海關根據風險同季節性調整資源。\n\n'
+           '督察需要確保團隊了解節日期間嘅工作優先次序。',
+ 'follow': ['節日執法點樣分配人手？', '點樣避免過度針對旅客？', '節日後點檢視成效？'],
+ 'framework': '新聞事實 → 節日重點 → 風險調整 → 督察資源分配角色',
+ 'published': '2026-12-10',
+ 'source': 'https://www.customs.gov.hk/tc/customs-announcement/press-release/index_id_5826.html'},
+
+{'section': 'news',
+ 'question': '2026年12月海關非法進口動物案件涉及旅客行李。你點睇口岸檢查嘅挑戰？',
+ 'answer': '長官，根據2026年12月新聞公報，'
+           '海關喺羅湖管制站截查一名旅客，'
+           '喺其行李內檢獲一隻活兔子。\n\n'
+           '我認為口岸檢查嘅挑戰包括：\n'
+           '第一，旅客流量大，難以逐一詳細檢查；\n'
+           '第二，動物可能被隱藏或鎮靜；\n'
+           '第三，旅客可能唔了解規定。\n\n'
+           '海關需要結合風險評估、情報同抽查。\n\n'
+           '督察需要確保團隊保持警覺，'
+           '同時以專業態度處理旅客。',
+ 'follow': ['點樣識別可疑行李？', '點樣處理受驚動物？', '點樣向旅客解釋規定？'],
+ 'framework': '新聞事實 → 檢查挑戰 → 應對方法 → 督察警覺角色',
+ 'published': '2026-12-14',
+ 'source': 'https://www.customs.gov.hk/tc/customs-announcement/press-release/index_id_5837.html'},
+
+{'section': 'news',
+ 'question': '2026年海關智慧海關會議提及「多邊互聯」。你點理解呢個概念？',
+ 'answer': '長官，根據2026年3月新聞公報，'
+           '智慧海關嘅四大支柱包括智能數據驅動、'
+           '貿易單一窗口、智能查驗同多邊互聯。\n\n'
+           '我理解「多邊互聯」係指不同海關機構之間'
+           '透過數碼標準協調同資訊交換，'
+           '提升跨境貿易嘅連通性。\n\n'
+           '呢個概念嘅前提係互信同標準協調。\n\n'
+           '我認為督察可以透過確保本地程序一致同可靠，'
+           '為互聯合作提供基礎。',
+ 'follow': ['多邊互聯有咩實際例子？', '標準協調最大困難係咩？', '點樣保障資料安全？'],
+ 'framework': '會議背景 → 概念解釋 → 前提條件 → 督察基礎角色',
+ 'published': '2026-03-13',
+ 'source': 'https://www.customs.gov.hk/tc/customs-announcement/press-release/index_id_5145.html'},
+
+{'section': 'news',
+ 'question': '海關喺2026年提到人工智能同大數據應用。你認為前線人員點樣避免過度依賴科技？',
+ 'answer': '長官，根據2026年11月新聞公報，'
+           '結業會操提及人工智能、大數據同智慧裝備嘅應用。\n\n'
+           '我認為避免過度依賴科技嘅方法包括：\n'
+           '第一，理解科技工具嘅原理同限制；\n'
+           '第二，保持基本判斷能力，唔會因為系統建議就唔思考；\n'
+           '第三，當系統出現異常時，知道如何按程序處理。\n\n'
+           '督察需要以身作則，'
+           '並確保團隊明白人員問責唔會因為使用科技而轉移。',
+ 'follow': ['系統建議錯誤點處理？', '點樣培訓團隊嘅判斷力？', '科技同人手點分工？'],
+ 'framework': '新聞背景 → 避免依賴方法 → 督察以身作則',
+ 'published': '2026-11-04',
+ 'source': 'https://www.info.gov.hk/gia/general/202611/04/P2026110400628.htm'},
+
+{'section': 'news',
+ 'question': '2026年海關與內地合作會議提及「通關便利」。你點平衡便利同監管？',
+ 'answer': '長官，根據2026年9月新聞公報，'
+           '兩地海關合作涉及通關便利。\n\n'
+           '我認為平衡嘅關鍵係風險為本：\n'
+           '對低風險貨物或旅客提供便利，'
+           '對高風險對象加強監管。\n\n'
+           '呢種做法需要可靠嘅情報同數據支持，'
+           '亦需要清晰嘅標準。\n\n'
+           '督察需要確保團隊理解風險評估嘅依據，'
+           '避免一刀切嘅處理方式。',
+ 'follow': ['點決定風險高低？', '便利措施會唔會被濫用？', '督察點確保團隊一致應用風險標準？'],
+ 'framework': '會議背景 → 風險為本 → 支持條件 → 督察一致性角色',
+ 'published': '2026-09-24',
+ 'source': 'https://www.info.gov.hk/gia/general/202609/24/P2026092200286.htm'},
+
+{'section': 'news',
+ 'question': '2026年12月海關行動中提及「喬裝顧客」。你認為呢種執法方式點樣取得公眾理解？',
+ 'answer': '長官，根據2026年12月新聞公報，'
+           '海關人員喬裝顧客進行試購行動。\n\n'
+           '我認為取得公眾理解嘅關鍵係：\n'
+           '第一，清楚說明呢種方式針對嘅係特定類型違規，'
+           '而唔係隨意針對商戶；\n'
+           '第二，確保程序公平同證據可靠；\n'
+           '第三，透過案例說明成效。\n\n'
+           '督察可以確保團隊了解程序要求，'
+           '並在合適時候向公眾解釋執法依據。',
+ 'follow': ['喬裝會唔會令人覺得唔光明正大？', '點樣確保唔會誘導違規？', '點樣向業界解釋？'],
+ 'framework': '新聞事實 → 公眾理解關鍵 → 督察程序角色',
+ 'published': '2026-12-10',
+ 'source': 'https://www.customs.gov.hk/tc/customs-announcement/press-release/index_id_5826.html'},
+
+{'section': 'news',
+ 'question': '海關喺2026年黃金周前加強巡查。你認為呢種周期性工作點樣與日常執法配合？',
+ 'answer': '長官，根據2026年4月新聞公報，'
+           '海關喺黃金周前加強巡查購物熱點。\n\n'
+           '我認為周期性工作同日常執法嘅配合可以體現喺：\n'
+           '第一，周期性工作針對特定風險時段集中資源；\n'
+           '第二，日常執法提供基礎情報同經驗；\n'
+           '第三，周期性行動後檢視成效，調整日常策略。\n\n'
+           '督察可以確保團隊了解兩者嘅關係，'
+           '唔會將周期性工作視為額外負擔。',
+ 'follow': ['周期性行動會唔會令日常工作中斷？', '點樣評估周期性行動成效？', '點樣避免形式化？'],
+ 'framework': '新聞事實 → 周期性與日常配合 → 督察團隊理解',
+ 'published': '2026-04-30',
+ 'source': 'https://www.customs.gov.hk/tc/customs-announcement/press-release/index_id_5267.html'},
 
 ]
+
+
 # ============================================================
 # HELPER FUNCTIONS
 # ============================================================
@@ -3722,8 +3732,9 @@ def count_by_section():
     return counts
 
 
-
-
+if __name__ == "__main__":
+    print("Total questions:", len(BANK))
+    print("By section:", count_by_section())
 # ============================================================
 # DATABASE INITIALIZATION AND MIGRATION
 # ============================================================
