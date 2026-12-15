@@ -1,0 +1,7 @@
+flask>=3.0
+stripe>=8.0
+werkzeug>=3.0
+gunicorn>=21.0
+email-validator>=2.2,<3
+google-auth
+requests
