@@ -1,7 +1,7 @@
-flask>=3.0
-stripe>=8.0
-werkzeug>=3.0
-gunicorn>=21.0
-email-validator>=2.2,<3
-google-auth
-requests
+Flask>=3.1.0,<4.0
+Werkzeug>=3.1.0,<4.0
+gunicorn>=23.0.0,<28.0
+stripe>=12.0.0,<18.0
+requests>=2.32.0,<3.0
+google-auth[requests]>=2.38.0,<3.0
+email-validator>=2.2.0,<3.0
