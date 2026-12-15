@@ -355,82 +355,14 @@ def one(sql, args=()):
 def all_rows(sql, args=()):
     return db().execute(sql, args).fetchall()
 
-# ============================================================
-# DATABASE SCHEMA / INITIALIZATION
-# ============================================================
 
-SCHEMA = """
-CREATE TABLE IF NOT EXISTS settings (
-    key   TEXT PRIMARY KEY,
-    value TEXT
-);
-
-CREATE TABLE IF NOT EXISTS users (
-    id            INTEGER PRIMARY KEY AUTOINCREMENT,
-    name          TEXT NOT NULL,
-    email         TEXT UNIQUE,
-    password_hash TEXT NOT NULL,
-    is_admin      INTEGER NOT NULL DEFAULT 0,
-    email_verified INTEGER NOT NULL DEFAULT 0,
-    created_at    TEXT NOT NULL DEFAULT (datetime('now'))
-);
-
-CREATE TABLE IF NOT EXISTS email_codes (
-    id         INTEGER PRIMARY KEY AUTOINCREMENT,
-    email      TEXT NOT NULL,
-    code       TEXT NOT NULL,
-    purpose    TEXT NOT NULL,
-    attempts   INTEGER NOT NULL DEFAULT 0,
-    expires_at TEXT NOT NULL,
-    created_at TEXT NOT NULL DEFAULT (datetime('now'))
-);
-
-CREATE TABLE IF NOT EXISTS payments (
-    id         INTEGER PRIMARY KEY AUTOINCREMENT,
-    user_id    INTEGER,
-    amount     INTEGER NOT NULL,
-    status     TEXT NOT NULL DEFAULT 'pending',
-    proof_file TEXT,
-    note       TEXT,
-    created_at TEXT NOT NULL DEFAULT (datetime('now'))
-);
-
-CREATE TABLE IF NOT EXISTS attempts (
-    id         INTEGER PRIMARY KEY AUTOINCREMENT,
-    user_id    INTEGER NOT NULL,
-    section    TEXT NOT NULL,
-    question   TEXT,
-    answer     TEXT,
-    audio_file TEXT,
-    score      INTEGER,
-    feedback   TEXT,
-    created_at TEXT NOT NULL DEFAULT (datetime('now'))
-);
-"""
-
-
-def init_db():
-    """Create tables if they don't exist. Safe to call on every startup."""
-    conn = sqlite3.connect(DB, timeout=30)
-    conn.row_factory = sqlite3.Row
-    conn.execute("PRAGMA foreign_keys=ON")
-    conn.executescript(SCHEMA)
-    conn.commit()
-    conn.close()
-
-
-# Run once at import time so the tables exist before the first request.
-init_db()
 # ============================================================
 # SETTINGS HELPERS
 # ============================================================
 
 def setting(key, default=""):
-    try:
-        row = one("SELECT value FROM settings WHERE key=?", (key,))
-        return row["value"] if row else default
-    except sqlite3.OperationalError:
-        return default
+    row = one("SELECT value FROM settings WHERE key=?", (key,))
+    return row["value"] if row else default
 
 
 def save_setting(key, value):
@@ -4074,14 +4006,14 @@ def initialize_database():
                     "ADMIN_PASSWORD must be at least 12 characters."
                 )
 
-    conn.execute(
-            "INSERT INTO users(name,pwd) VALUES (?,?)",
-            (
-                ADMIN_USER,
-                generate_password_hash(ADMIN_PASSWORD),
-            ),
-        )
-          
+            conn.execute(
+                "INSERT INTO users(name,pwd) VALUES (?,?)",
+                (
+                    ADMIN_USER,
+                    generate_password_hash(ADMIN_PASSWORD)
+                )
+            )
+
 # ============================================================
 # EMAIL DATABASE UPGRADE
 # ============================================================
