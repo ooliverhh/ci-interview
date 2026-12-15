@@ -4074,16 +4074,14 @@ def initialize_database():
                     "ADMIN_PASSWORD must be at least 12 characters."
                 )
 
-            conn.execute(
-    "INSERT INTO users(name,password_hash) VALUES (?,?)",
-    (admin_user, admin_hash),
-)
-                (
-                    ADMIN_USER,
-                    generate_password_hash(ADMIN_PASSWORD)
-                )
-            )
-
+    conn.execute(
+            "INSERT INTO users(name,pwd) VALUES (?,?)",
+            (
+                ADMIN_USER,
+                generate_password_hash(ADMIN_PASSWORD),
+            ),
+        )
+          
 # ============================================================
 # EMAIL DATABASE UPGRADE
 # ============================================================
