@@ -4075,7 +4075,9 @@ def initialize_database():
                 )
 
             conn.execute(
-                "INSERT INTO users(name,pwd) VALUES (?,?)",
+    "INSERT INTO users(name,password_hash) VALUES (?,?)",
+    (admin_user, admin_hash),
+)
                 (
                     ADMIN_USER,
                     generate_password_hash(ADMIN_PASSWORD)
